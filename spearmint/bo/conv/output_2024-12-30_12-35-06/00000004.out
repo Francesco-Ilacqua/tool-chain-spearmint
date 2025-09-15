@@ -1,0 +1,36 @@
+Job launching after 0.29 seconds in submission.
+Running python job.
+Changed into dir /home/ilacqua/spearmint/examples/conv
+Importing conv.py
+Running conv.main()
+Got result None
+('\n----job_id----\n', 4, '\n---params---\n', {u'OUTCH': array([5]), u'lp_k_handw': array([3]), u'lp_ci': array([2]), u'lp_co': array([0]), u'FREQ': array([5]), u'lp_q': array([0]), u'lp_wb': array([0]), u'lp_init': array([0])}, '\n')
+generating new query
+{u'OUTCH': array([5]), u'lp_k_handw': array([3]), u'lp_ci': array([2]), u'lp_co': array([0]), u'FREQ': array([5]), u'lp_q': array([0]), u'lp_wb': array([0]), u'lp_init': array([0])}
+/home/ilacqua/spearmint/examples/conv/conv2d.json
+ok
+{u'catapult': {u's_cata': u'catapult_conv2d_reducedbitwidth_c.tcl', u'GOAL': u'latency', u'dc_int_rtl': 0, u'power_pro': 0, u'CatapultFreq': 600, u'lp_k_handw': 3, u'lp_ci': 3, u'lp_co': 2, u'lp_init': 1, u'lp_q': 4, u'lp_wb': 1}, u'DC_ext': {u'esw_dce': 0.2, u's_dce': u'concat_dc_base.tcl', u'saif_en': 0, u'netlist_DCE': u'rtl.vhdl'}, u'main': {u'CXX_NAME': u'conv2d_m4_v10_reconf_reducedbitwidth', u'OUTCH': 8, u'MUL_LIST': u'casu', u'INCH': 32, u'SRC_DIR': u'src_conv2d_m4_v10', u'FREQ': 600}, u'innovus': {u'inn_src': u'DC_ext', u'F_scale': 0.2, u'esw_inn': 0.2, u's_inn': u'dce', u'netlist_inn': u'gate.dc.vhdl'}, u'tool_chain': {u'status': u'catapult_ready', u'index': None}}
+ciao
+ok3
+final request
+{u'catapult': {u's_cata': u'catapult_conv2d_reducedbitwidth_c.tcl', u'GOAL': u'latency', u'dc_int_rtl': 0, u'power_pro': 0, u'CatapultFreq': 1000, u'lp_k_handw': 3, u'lp_ci': 2, u'lp_co': 0, u'lp_init': 0, u'lp_q': 0, u'lp_wb': 0}, u'DC_ext': {u'esw_dce': 0.2, u's_dce': u'concat_dc_base.tcl', u'saif_en': 0, u'netlist_DCE': u'rtl.vhdl'}, u'main': {u'CXX_NAME': u'conv2d_m4_v10_reconf_reducedbitwidth', u'OUTCH': 20, u'MUL_LIST': u'casu', u'INCH': 32, u'SRC_DIR': u'src_conv2d_m4_v10', u'FREQ': 1000}, u'innovus': {u'inn_src': u'DC_ext', u'F_scale': 0.2, u'esw_inn': 0.2, u's_inn': u'dce', u'netlist_inn': u'gate.dc.vhdl'}, u'tool_chain': {u'status': 'catapult_ready', u'index': None, 'spearmint_id_number': 4, 'spearmint_id': 'conv_2024-12-30-12-35-09x4'}}
+evaluating {u'OUTCH': array([5]), u'lp_k_handw': array([3]), u'lp_ci': array([2]), u'lp_co': array([0]), u'FREQ': array([5]), u'lp_q': array([0]), u'lp_wb': array([0]), u'lp_init': array([0])}
+----
+{u'catapult': {u's_cata': u'catapult_conv2d_reducedbitwidth_c.tcl', u'power_pro': 0, u'GOAL': u'latency', u'dc_int_rtl': 0, u'CatapultFreq': 1000, u'lp_k_handw': 3, u'lp_ci': 2, u'lp_co': 0, u'lp_init': 0, u'lp_q': 0, u'lp_wb': 0}, u'catapult_report': {u'time_start': 28926035.52}, u'tool_chain': {u'status': u'end', u'index': 6, u'spearmint_id_number': 4, u'notes': u"catapult : 'Error: Design'", u'catapult_dir': u'catapult/b5e050c88f263ab37c7ccc65a6305be9/a99a4033404eae4137ea6835c5a91079', u'req_name': u'Req_conv_2024-12-30-12-35-09x4.json', u'spearmint_id': u'conv_2024-12-30-12-35-09x4', u'hash_id': u'9b56e3f0da809d8ea531ab6bfc9b935538f409d26b895cf91c76d2029be464e3'}, u'innovus': {u'inn_src': u'DC_ext', u'F_scale': 0.2, u'esw_inn': 0.2, u's_inn': u'dce', u'netlist_inn': u'gate.dc.vhdl'}, u'DC_ext': {u'esw_dce': 0.2, u's_dce': u'concat_dc_base.tcl', u'saif_en': 0, u'netlist_DCE': u'rtl.vhdl'}, u'main': {u'CXX_NAME': u'conv2d_m4_v10_reconf_reducedbitwidth', u'OUTCH': 20, u'MUL_LIST': u'casu', u'INCH': 32, u'SRC_DIR': u'src_conv2d_m4_v10', u'FREQ': 1000}}
+----
+('info read :', u"catapult : 'Error: Design'")
+reading data from response
+('base area : ', 0, ' adj area : ', None)
+('adj power : ', 0)
+('lat0, lat1 : ', 0, 0)
+('adj latency [ns] : ', 0.0)
+ok8
+None found watch log to find issue
+An error occurred
+Traceback (most recent call last):
+  File "/opt/Spearmint/spearmint/launcher.py", line 254, in launch
+    if np.isnan(result):
+TypeError: ufunc 'isnan' not supported for the input types, and the inputs could not be safely coerced to any supported types according to the casting rule ''safe''
+Problem executing the function
+Job failed in 25.24 seconds.
+(<type 'exceptions.TypeError'>, TypeError("ufunc 'isnan' not supported for the input types, and the inputs could not be safely coerced to any supported types according to the casting rule ''safe''",), <traceback object at 0x7f8c36b72af0>)

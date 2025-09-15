@@ -1,0 +1,77 @@
+{
+  "language": "PYTHON",
+  "random_seed": 1,
+  "main_file": "fcmei",
+  "grid_size": 1000,
+  "max_finished_jobs": 9000,
+  "max_concurrent": 10,
+  "experiment-name": "branin_constraint_mulitobjective",
+  "moo_use_grid_only_to_solve_problem": true,
+  "moo_grid_size_to_solve_problem": 1000,
+  "pesm_use_grid_only_to_solve_problem": true,
+  "likelihood": "GAUSSIAN",
+  "acquisition": "PESMC",
+  "pesm_pareto_set_size": 5000,
+  "database": {
+    "address": "127.0.0.1:27012"
+  },
+  "pesm_not_constrain_predictions": false,
+  "variables": {
+    "FREQ": {
+      "type": "INT",
+      "size": 1,
+      "min": 1,
+      "max": 8
+    },
+    "OUTCH": {
+      "type": "INT",
+      "size": 1,
+      "min": 1,
+      "max": 8
+    },
+    "lp_init": {
+      "type": "INT",
+      "size": 1,
+      "min": 0,
+      "max": 3
+    },
+    "lp_c": {
+      "type": "INT",
+      "size": 1,
+      "min": 2,
+      "max": 4
+    },
+    "lp_k": {
+      "type": "INT",
+      "size": 1,
+      "min": 2,
+      "max": 4
+    },
+    "lp_wb": {
+      "type": "INT",
+      "size": 1,
+      "min": 0,
+      "max": 3
+    },
+    "lp_q": {
+      "type": "INT",
+      "size": 1,
+      "min": 0,
+      "max": 3
+    }
+  },
+  "tasks": {
+    "Area": {
+      "type": "OBJECTIVE"
+    },
+    "Latency": {
+      "type": "OBJECTIVE"
+    },
+    "Power": {
+      "type": "OBJECTIVE"
+    },
+    "error": {
+      "type": "CONSTRAINT"
+    }
+  }
+}

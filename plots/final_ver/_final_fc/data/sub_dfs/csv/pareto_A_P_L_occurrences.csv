@@ -1,0 +1,8 @@
+loop k_Val,loop k_Occ,LP c_Val,LP c_Occ,LP k handw_Val,LP k handw_Occ,LP init_Val,LP init_Occ,LP q_Val,LP q_Occ,LP wb_Val,LP wb_Occ,outch_Val,outch_Occ,inch_Val,inch_Occ,FREQ_Val,FREQ_Occ
+II-0,100.0,II-2,65.52,HU,56.9,II-2,56.9,II-0,67.24,HU,55.17,4.0,72.41,1024.0,100.0,200,27.59
+,,II-1,18.97,II-0,22.41,FU,20.69,II-2,31.03,II-2,27.59,8.0,24.14,,,600,24.14
+,,II-0,15.52,FU,20.69,HU,20.69,HU,1.72,FU,10.34,24.0,1.72,,,400,17.24
+,,,,,,II-0,1.72,,,II-0,6.9,32.0,1.72,,,800,15.52
+,,,,,,,,,,,,,,,,1600,8.62
+,,,,,,,,,,,,,,,,1200,5.17
+,,,,,,,,,,,,,,,,1000,1.72

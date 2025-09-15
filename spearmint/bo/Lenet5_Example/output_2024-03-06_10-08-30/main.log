@@ -1,0 +1,29 @@
+
+Getting suggestion for Latency, LUT, FF, Interval, error_meet, DSP, clk_meet, Hw_error, BRAM...
+
+
+Suggestion:     
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                NumFiltConv1  int        13          
+                NumFiltConv2  int        17          
+                KernelSize    int        2           
+                fc1           int        63          
+                fc2           int        123         
+                clk           float      16.355469   
+                fixed_total   int        19          
+                                         15          
+                                         12          
+                fixed_intege  int        9           
+                                         8           
+                USE_DATAFLOW  int        1           
+                ON_CHIP       int        1           
+                                         0           
+                                         1           
+                                         1           
+                                         1           
+                CV1_UNROLL_F  int        3           
+                CV2_UNROLL_F  int        0           
+Current time: 2024-03-06 10:08:31
+Status: 1 pending, 0 complete.
+ID(s) of pending job(s) for Latency, LUT, FF, Interval, error_meet, DSP, clk_meet, Hw_error, BRAM: 1

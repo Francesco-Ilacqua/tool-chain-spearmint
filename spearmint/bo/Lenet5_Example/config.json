@@ -1,0 +1,165 @@
+{
+  "language": "PYTHON",
+  "random_seed": 1,
+  "main_file": "BO",
+  "grid_size": 1000,
+  "max_finished_jobs": 1,
+  "experiment-name": "branin_constraint_mulitobjective",
+  "moo_use_grid_only_to_solve_problem": true,
+  "moo_grid_size_to_solve_problem": 1000,
+  "pesm_use_grid_only_to_solve_problem": true,
+  "likelihood": "GAUSSIAN",
+  "acquisition": "PESMC",
+  "pesm_pareto_set_size": 50,
+  "database": {
+    "address": "127.0.0.1:27012"
+  },
+  "pesm_not_constrain_predictions": false,
+  "variables": {
+    "NumFiltConv1": {
+      "type": "INT",
+      "size": 1,
+      "min": 2,
+      "max": 20
+    },
+    "NumFiltConv2": {
+      "type": "INT",
+      "size": 1,
+      "min": 2,
+      "max": 20
+    },
+    "KernelSize": {
+      "type": "INT",
+      "size": 1,
+      "min": 1,
+      "max": 4
+    },
+    "fc1": {
+      "type": "INT",
+      "size": 1,
+      "min": 50,
+      "max": 150
+    },
+    "fc2": {
+      "type": "INT",
+      "size": 1,
+      "min": 50,
+      "max": 150
+    },
+    "clk": {
+      "type": "FLOAT",
+      "size": 1,
+      "min": 8,
+      "max": 20
+    },
+    "fixed_total": {
+      "type": "INT",
+      "size": 3,
+      "min": 10,
+      "max": 20
+    },
+    "fixed_integer": {
+      "type": "INT",
+      "size": 2,
+      "min": 1,
+      "max": 9
+    },
+    "USE_DATAFLOW": {
+      "type": "INT",
+      "size": 1,
+      "min": 0,
+      "max": 1
+    },
+    "ON_CHIP": {
+      "type": "INT",
+      "size": 5,
+      "min": 0,
+      "max": 1
+    },
+    "CV1_UNROLL_FACTOR": {
+      "type": "INT",
+      "size": 1,
+      "min": 0,
+      "max": 4
+    },
+    "CV2_UNROLL_FACTOR": {
+      "type": "INT",
+      "size": 1,
+      "min": 0,
+      "max": 4
+    }
+  },
+  "tasks": {
+    "Hw_error": {
+      "type": "OBJECTIVE",
+      "transformations": [
+        {
+          "IgnoreDims": {
+            "to_ignore": [
+              5,
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        }
+      ],
+      "fit_mean": false,
+      "group": 0
+    },
+    "Latency": {
+      "type": "OBJECTIVE",
+      "fit_mean": false,
+      "group": 0
+    },
+    "Interval": {
+      "type": "OBJECTIVE",
+      "fit_mean": false,
+      "group": 0
+    },
+    "clk_meet": {
+      "type": "CONSTRAINT",
+      "fit_mean": false,
+      "group": 0
+    },
+    "error_meet": {
+      "type": "CONSTRAINT",
+      "transformations": [
+        {
+          "IgnoreDims": {
+            "to_ignore": [
+              5,
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        }
+      ],
+      "fit_mean": false,
+      "group": 0
+    },
+    "BRAM": {
+      "type": "CONSTRAINT",
+      "fit_mean": false,
+      "group": 0
+    },
+    "DSP": {
+      "type": "CONSTRAINT",
+      "fit_mean": false,
+      "group": 0
+    },
+    "FF": {
+      "type": "CONSTRAINT",
+      "fit_mean": false,
+      "group": 0
+    },
+    "LUT": {
+      "type": "CONSTRAINT",
+      "fit_mean": false,
+      "group": 0
+    }
+  }
+}

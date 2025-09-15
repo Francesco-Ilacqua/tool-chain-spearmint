@@ -1,0 +1,6 @@
+Job launching after 0.76 seconds in submission.
+Running python job.
+Changed into dir /home/ilacqua/spearmint/examples/conv
+Importing conv.py
+Running conv.main()
+Killed

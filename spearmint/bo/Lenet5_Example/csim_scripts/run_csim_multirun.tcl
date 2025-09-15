@@ -1,0 +1,1 @@
+conda run -n training python csim_scripts/csim_multirun.py

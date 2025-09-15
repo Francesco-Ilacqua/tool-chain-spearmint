@@ -1,0 +1,219 @@
+Initialized Resource "Main"
+  scheduler         : local
+  max concurrent    : 1
+  max finished jobs : 50
+  tasks             : branin_1, branin_2
+
+Initialized Resource "Main"
+  scheduler         : local
+  max concurrent    : 1
+  max finished jobs : 50
+  tasks             : branin_1, branin_2
+
+
+
+Getting suggestion for branin_1, branin_2...
+
+
+Suggestion:     
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                X             float      3.803711    
+                Y             float      12.583008   
+Current time: 2023-03-06 15:00:30
+Status: 1 pending, 0 complete.
+ID(s) of pending job(s) for branin_1, branin_2: 1
+
+
+
+Initialized GP for task branin_1
+  kernel            : Matern52
+  random_seed       : 1
+  verbose           : False
+  num_fantasies     : 1
+  max_finished_jobs : 50
+  stability_jitter  : 1e-06
+  group             : 0
+  max_cache_mb      : 256
+  experiment-name   : branin_mulitobjective
+  cost              : 1.0
+  initial_mean      : 0.0
+  mcmc_diagnostics  : False
+  main_file_path    : /home/urbinati/Spearmint/examples/moo
+  scale-duration    : False
+  pesm_use_grid_only_to_solve_problem: True
+  fit_amp2          : True
+  likelihood        : GAUSSIAN
+  model             : GP
+  initial_ls        : 0.1
+  grid_size         : 1000
+  initial_noise     : 0.0001
+  fit_mean          : False
+  burnin            : 20
+  transformations   : []
+  language          : PYTHON
+  priors            : []
+  initial_amp2      : 1.0
+  moo_use_grid_only_to_solve_problem: True
+  constraint_tol    : 1e-08
+  type              : OBJECTIVE
+  thinning          : 0
+  moo_grid_size_to_solve_problem: 1000
+  mcmc_iters        : 10
+  main_file         : branin_con
+  caching           : True
+  pesm_not_constrain_predictions: False
+  pesm_pareto_set_size: 50
+  config            : config.json
+  acquisition       : PESM
+
+Fitting GP to 1 data for branin_1 task...
+  Burning 20 samples...
+  Sampling 10 samples of ls(2) with SliceSampler
+  Sampling 10 samples of amp2(1), noise(1) with SliceSampler
+
+
+Initialized GP for task branin_2
+  kernel            : Matern52
+  random_seed       : 1
+  verbose           : False
+  num_fantasies     : 1
+  max_finished_jobs : 50
+  stability_jitter  : 1e-06
+  group             : 0
+  max_cache_mb      : 256
+  experiment-name   : branin_mulitobjective
+  cost              : 1.0
+  initial_mean      : 0.0
+  mcmc_diagnostics  : False
+  main_file_path    : /home/urbinati/Spearmint/examples/moo
+  scale-duration    : False
+  pesm_use_grid_only_to_solve_problem: True
+  fit_amp2          : True
+  likelihood        : GAUSSIAN
+  model             : GP
+  initial_ls        : 0.1
+  grid_size         : 1000
+  initial_noise     : 0.0001
+  fit_mean          : False
+  burnin            : 20
+  transformations   : []
+  language          : PYTHON
+  priors            : []
+  initial_amp2      : 1.0
+  moo_use_grid_only_to_solve_problem: True
+  constraint_tol    : 1e-08
+  type              : OBJECTIVE
+  thinning          : 0
+  moo_grid_size_to_solve_problem: 1000
+  mcmc_iters        : 10
+  main_file         : branin_con
+  caching           : True
+  pesm_not_constrain_predictions: False
+  pesm_pareto_set_size: 50
+  config            : config.json
+  acquisition       : PESM
+
+Fitting GP to 1 data for branin_2 task...
+  Burning 20 samples...
+  Sampling 10 samples of ls(2) with SliceSampler
+  Sampling 10 samples of amp2(1), noise(1) with SliceSampler
+
+GP covariance hyperparameters:
+branin_1
+   amp2: 1.437331231926477
+   noise: 0.3406292391727815
+   ls: [1.72607594 0.68571637]
+branin_2
+   amp2: 1.3225087543988252
+   noise: 0.010614277984934334
+   ls: [0.62523605 0.61570744]
+
+
+Solving Multi-objective global optimization of posterior means!
+
+Global Optimization finished. Size of the pareto set: 1 opt. 1 observed.
+
+
+Getting suggestion for branin_1, branin_2...
+
+Computing PESM for branin_1, branin_2
+successfully sampled pareto set
+
+Getting suggestion for branin_1, branin_2...
+
+
+Suggestion:     
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                X             float      3.803711    
+                Y             float      12.583008   
+Current time: 2023-03-06 15:59:47
+Status: 1 pending, 0 complete.
+ID(s) of pending job(s) for branin_1, branin_2: 1
+
+
+Fitting GP to 1 data for branin_1 task...
+Fitting GP to 1 data for branin_2 task...
+
+Solving Multi-objective global optimization of posterior means!
+
+Global Optimization finished. Size of the pareto set: 1 opt. 1 observed.
+
+
+Getting suggestion for branin_1, branin_2...
+
+Computing PESM for branin_1, branin_2
+
+Getting suggestion for branin_1, branin_2...
+
+
+Suggestion:     
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                X             float      3.803711    
+                Y             float      12.583008   
+Current time: 2023-03-06 16:17:28
+Status: 1 pending, 0 complete.
+ID(s) of pending job(s) for branin_1, branin_2: 1
+
+
+Fitting GP to 1 data for branin_1 task...
+Fitting GP to 1 data for branin_2 task...
+
+Solving Multi-objective global optimization of posterior means!
+
+Global Optimization finished. Size of the pareto set: 1 opt. 1 observed.
+
+
+Getting suggestion for branin_1, branin_2...
+
+Computing PESM for branin_1, branin_2
+Optimizing PESM with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) branin_1,branin_2 at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                X             float      0.960160    
+                Y             float      0.000000    
+Current time: 2023-03-06 16:19:16
+Status: 1 pending, 1 complete.
+ID(s) of pending job(s) for branin_1, branin_2: 2
+Fitting GP to 2 data for branin_1 task...
+Fitting GP to 2 data for branin_2 task...
+
+**All resources have run the maximum number of jobs.**
+Final recommendation:
+
+Solving Multi-objective global optimization of posterior means!
+Fitting GP to 2 data for branin_1 task...
+Fitting GP to 2 data for branin_2 task...
+
+**All resources have run the maximum number of jobs.**
+Final recommendation:
+
+Solving Multi-objective global optimization of posterior means!
+
+Global Optimization finished. Size of the pareto set: 195 opt. 2 observed.
+
+Maximum number of jobs completed. Have a nice day.

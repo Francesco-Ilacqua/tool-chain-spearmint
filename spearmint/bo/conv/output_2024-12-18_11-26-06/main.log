@@ -1,0 +1,156 @@
+
+Getting suggestion for Latency, error, Power, Area...
+
+
+Suggestion:     
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        7           
+                lp_init       int        1           
+                lp_ci         int        2           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        3           
+                lp_q          int        1           
+Current time: 2024-12-18 11:26:08
+Status: 1 pending, 0 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1
+
+Getting suggestion for Latency, error, Power, Area...
+
+
+Suggestion:     
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        8           
+                lp_init       int        0           
+                lp_ci         int        3           
+                lp_k_handw    int        2           
+                lp_co         int        0           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2024-12-18 11:26:09
+Status: 2 pending, 0 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1, 2
+
+Getting suggestion for Latency, error, Power, Area...
+
+
+Suggestion:     
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        8           
+                OUTCH         int        3           
+                lp_init       int        1           
+                lp_ci         int        2           
+                lp_k_handw    int        4           
+                lp_co         int        0           
+                lp_wb         int        0           
+                lp_q          int        2           
+Current time: 2024-12-18 11:26:09
+Status: 3 pending, 0 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1, 2, 3
+
+Getting suggestion for Latency, error, Power, Area...
+
+
+Suggestion:     
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        5           
+                lp_init       int        0           
+                lp_ci         int        2           
+                lp_k_handw    int        3           
+                lp_co         int        0           
+                lp_wb         int        0           
+                lp_q          int        0           
+Current time: 2024-12-18 11:26:09
+Status: 4 pending, 0 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1, 2, 3, 4
+
+
+** Failed jobs(s) for Latency, error, Power, Area: 3
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+
+Suggestion:     
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        6           
+                OUTCH         int        5           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        3           
+                lp_co         int        0           
+                lp_wb         int        3           
+                lp_q          int        1           
+Current time: 2024-12-18 11:26:30
+Status: 4 pending, 0 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1, 2, 4, 5
+
+
+** Failed jobs(s) for Latency, error, Power, Area: 3, 4
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+
+Suggestion:     
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        8           
+                OUTCH         int        6           
+                lp_init       int        0           
+                lp_ci         int        3           
+                lp_k_handw    int        2           
+                lp_co         int        3           
+                lp_wb         int        2           
+                lp_q          int        0           
+Current time: 2024-12-18 11:26:33
+Status: 4 pending, 0 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1, 2, 5, 6
+
+
+** Failed jobs(s) for Latency, error, Power, Area: 3, 4, 5
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+
+Suggestion:     
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        1           
+                OUTCH         int        1           
+                lp_init       int        0           
+                lp_ci         int        3           
+                lp_k_handw    int        2           
+                lp_co         int        2           
+                lp_wb         int        3           
+                lp_q          int        0           
+Current time: 2024-12-18 11:26:54
+Status: 4 pending, 0 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1, 2, 6, 7
+
+
+** Failed jobs(s) for Latency, error, Power, Area: 3, 4, 5
+
+Fitting GP to 1 data for Latency task...
+Fitting GP to 1 data for error task...
+Fitting GP to 1 data for Power task...
+Fitting GP to 1 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 1 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...

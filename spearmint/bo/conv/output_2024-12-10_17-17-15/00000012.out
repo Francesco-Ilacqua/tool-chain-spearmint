@@ -1,0 +1,17 @@
+Job launching after 0.38 seconds in submission.
+Running python job.
+Changed into dir /home/ilacqua/spearmint/examples/conv
+Importing conv.py
+Running conv.main()
+('\n----job_id----\n', 12, '\n---params---\n', {u'OUTCH': array([3]), u'lp_k_handw': array([2]), u'lp_ci': array([2]), u'lp_co': array([3]), u'FREQ': array([2]), u'lp_q': array([2]), u'lp_wb': array([2]), u'lp_init': array([3])}, '\n')
+Traceback (most recent call last):
+  File "/opt/Spearmint/spearmint/launcher.py", line 245, in launch
+    result = python_launcher(job)
+  File "/opt/Spearmint/spearmint/launcher.py", line 330, in python_launcher
+    result = module.main(job['id'], params)
+  File "/home/ilacqua/spearmint/examples/conv/conv.py", line 205, in main
+    time.sleep( ttt )
+KeyboardInterrupt
+Problem executing the function
+Job failed in 0.48 seconds.
+(<type 'exceptions.KeyboardInterrupt'>, KeyboardInterrupt(), <traceback object at 0x7fe5fb451320>)

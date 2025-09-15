@@ -1,0 +1,36 @@
+[
+    {
+        "tool_chain": {
+            "status": "catapult_ready",
+            "index": null
+        },
+        "main": {
+            "SRC_DIR": "src_fcmei_v3",
+            "CXX_NAME": "fcmei_v3_reconf_reducedbitwidth",
+            "FREQ": 100,
+            "MUL_LIST": "casu",
+            "INCH": 256,
+            "OUTCH": 4
+        },
+        "catapult": {
+            "s_cata": "catapult_fcmei_reducedbitwidth.tcl",
+            "power_pro": 0,
+            "dc_int_rtl": 0,
+            "GOAL": "latency",
+            "CatapultFreq": 300
+        },
+        "DC_ext": {
+            "s_dce": "concat_dc_base.tcl",
+            "netlist_DCE": "rtl.vhdl",
+            "saif_en": 0,
+            "esw_dce": 0.2
+        },
+        "innovus": {
+            "s_inn": "dce",
+            "inn_src": "DC_ext",
+            "netlist_inn": "gate.dc.vhdl",
+            "F_scale": 0.25,
+            "esw_inn": 0.2
+        }
+    }
+]

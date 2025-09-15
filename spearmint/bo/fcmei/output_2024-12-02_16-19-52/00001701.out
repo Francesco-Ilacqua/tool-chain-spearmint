@@ -1,0 +1,33 @@
+Job launching after 0.30 seconds in submission.
+Running python job.
+Changed into dir /home/ilacqua/spearmint/examples/fcmei
+Importing fcmei.py
+Running fcmei.main()
+('\n----job_id----\n', 1701, '\n---params---\n', {u'lp_k': array([1]), u'OUTCH': array([1]), u'lp_c': array([3]), u'FREQ': array([3]), u'lp_q': array([3]), u'lp_wb': array([1]), u'lp_init': array([2])}, '\n')
+generating new query
+{u'lp_k': array([1]), u'OUTCH': array([1]), u'lp_c': array([3]), u'FREQ': array([3]), u'lp_q': array([3]), u'lp_wb': array([1]), u'lp_init': array([2])}
+/home/ilacqua/spearmint/examples/fcmei/fcmei.json
+ok
+{u'catapult': {u's_cata': u'catapult_fcmei_reducedbitwidth.tcl', u'GOAL': u'latency', u'lp_k': 4, u'dc_int_rtl': 0, u'power_pro': 0, u'lp_c': 4, u'lp_wb': 4, u'lp_init': 4, u'lp_q': 4, u'CatapultFreq': 100}, u'catapult_report': {u'power_pro': None, u'main': {u'latency': {u'en_quant_tb_0': u'14316', u'en_quant_tb_1': u'14356'}, u'slack': 0.009472999999999843, u'area': 8856.3}}, u'tool_chain': {u'status': u'end', u'index': 0}, u'innovus_report': {u'Gates': 24745.0, u'TNS': 0.0, u'power': {u'total': 0.9993, u'internal': 0.2826, u'switching': 0.6374, u'leakage': 0.0794}, u'Density': 0.29527, u'Violating Paths': 0.0, u'Cells': 8642.0, u'Area': 8908.4, u'WNS': 25.109, u'All Paths': 553.0}, u'innovus': {u'inn_src': u'DC_ext', u'F_scale': 0.25, u'esw_inn': 0.2, u'netlist_inn': u'gate.dc.vhdl', u's_inn': u'dce'}, u'DC_ext': {u'esw_dce': 0.2, u's_dce': u'concat_dc_base.tcl', u'saif_en': 0, u'netlist_DCE': u'rtl.vhdl'}, u'DC_ext_report': {u'dc_slack_status': u'MET', u'power': {u'total': 0.752, u'switch': 0.233, u'internal': 0.453, u'leakage': 0.066}, u'dc_slack_value': 2.41, u'area': 9051.88813}, u'main': {u'CXX_NAME': u'fcmei_v3_reconf_reducedbitwidth', u'OUTCH': 4, u'MUL_LIST': u'casu', u'INCH': 1024, u'SRC_DIR': u'src_fcmei_v3', u'FREQ': 100}}
+ciao
+ok3
+final request
+{u'catapult': {u's_cata': u'catapult_fcmei_reducedbitwidth.tcl', u'GOAL': u'latency', u'lp_k': 4, u'dc_int_rtl': 0, u'power_pro': 0, u'lp_c': 3, u'lp_wb': 1, u'lp_init': 2, 'lp_k_handw': 1, u'lp_q': 4, u'CatapultFreq': 600}, u'catapult_report': {u'power_pro': None, u'main': {u'latency': {u'en_quant_tb_0': u'14316', u'en_quant_tb_1': u'14356'}, u'slack': 0.009472999999999843, u'area': 8856.3}}, u'tool_chain': {u'status': 'catapult_ready', u'index': 0, 'spearmint_id_number': 1701, 'spearmint_id': 'fc_2024-10-02-09-46-20x1701'}, u'innovus_report': {u'Gates': 24745.0, u'TNS': 0.0, u'power': {u'total': 0.9993, u'internal': 0.2826, u'switching': 0.6374, u'leakage': 0.0794}, u'Density': 0.29527, u'Violating Paths': 0.0, u'Cells': 8642.0, u'Area': 8908.4, u'WNS': 25.109, u'All Paths': 553.0}, u'innovus': {u'inn_src': u'DC_ext', u'F_scale': 0.25, u'esw_inn': 0.2, u'netlist_inn': u'gate.dc.vhdl', u's_inn': u'dce'}, u'DC_ext': {u'esw_dce': 0.2, u's_dce': u'concat_dc_base.tcl', u'saif_en': 0, u'netlist_DCE': u'rtl.vhdl'}, u'DC_ext_report': {u'dc_slack_status': u'MET', u'power': {u'total': 0.752, u'switch': 0.233, u'internal': 0.453, u'leakage': 0.066}, u'dc_slack_value': 2.41, u'area': 9051.88813}, u'main': {u'CXX_NAME': u'fcmei_v3_reconf_reducedbitwidth', u'OUTCH': 4, u'MUL_LIST': u'casu', u'INCH': 1024, u'SRC_DIR': u'src_fcmei_v3', u'FREQ': 600}}
+evaluating {u'lp_k': array([1]), u'OUTCH': array([1]), u'lp_c': array([3]), u'FREQ': array([3]), u'lp_q': array([3]), u'lp_wb': array([1]), u'lp_init': array([2])}
+----
+{u'catapult': {u's_cata': u'catapult_fcmei_reducedbitwidth.tcl', u'GOAL': u'latency', u'lp_k': 4, u'dc_int_rtl': 0, u'CatapultFreq': 600, u'lp_c': 3, u'lp_k_handw': 1, u'power_pro': 0, u'lp_init': 2, u'lp_q': 4, u'lp_wb': 1}, u'tool_chain': {u'status': u'end', u'index': 63, u'spearmint_id_number': 1701, u'req_name': u'Req_fc_2024-10-02-09-46-20x1701.json', u'spearmint_id': u'fc_2024-10-02-09-46-20x1701', u'hash_id': u'db9212484fff2560b8b3d9d57f892d2bfd2115822fdc8c3c227d1ca871dbadfc'}, u'catapult_report': {u'power_pro': None, u'main': {u'latency': {u'en_quant_tb_0': u'1742', u'en_quant_tb_1': u'1758'}, u'slack': 0.007500666666666822, u'area': 9749.6}}, u'innovus_report': {u'Gates': 30425.0, u'TNS': -37.126, u'power': {u'total': 5.814, u'internal': 1.322, u'switching': 4.367, u'leakage': 0.125}, u'Density': 0.32283, u'Violating Paths': 81.0, uGot result {'Latency': 439500.0, 'error': 1, 'Power': 5.814, 'Area': 0.0206472032}
+Completed successfully in 11.02 seconds. [{'Latency': 439500.0, 'error': 1, 'Power': 5.814, 'Area': 0.0206472032}]
+'Cells': 10798.0, u'Area': 10953.2, u'WNS': -1.037, u'All Paths': 620.0}, u'innovus': {u'inn_src': u'DC_ext', u'F_scale': 0.25, u'esw_inn': 0.2, u's_inn': u'dce', u'netlist_inn': u'gate.dc.vhdl'}, u'DC_ext': {u'esw_dce': 0.2, u's_dce': u'concat_dc_base.tcl', u'saif_en': 0, u'netlist_DCE': u'rtl.vhdl'}, u'DC_ext_report': {u'dc_slack_status': u'MET', u'power': {u'total': 5.715, u'switch': 2.047, u'internal': 3.575, u'leakage': 0.0942}, u'dc_slack_value': 0.0, u'area': 10173.561784}, u'main': {u'CXX_NAME': u'fcmei_v3_reconf_reducedbitwidth', u'OUTCH': 4, u'MUL_LIST': u'casu', u'INCH': 1024, u'SRC_DIR': u'src_fcmei_v3', u'FREQ': 600}}
+----
+('--AREA: ', 10953.2)
+('adj area [mm^2] : ', 0.0206472032)
+('--power: ', 5.814)
+('adj power [mw]: ', 5.814)
+('lat0, lat1 : ', 1742, 1758)
+('ciaone : ', 250.0, 0.0)
+('adj latency [in ns]: ', 439500.0)
+ok4
+ok5
+ok6
+ok7
+ok8

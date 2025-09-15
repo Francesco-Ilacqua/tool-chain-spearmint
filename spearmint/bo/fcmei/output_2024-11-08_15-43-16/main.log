@@ -1,0 +1,13 @@
+Fitting GP to 900 data for Latency task...
+Fitting GP to 900 data for error task...
+Fitting GP to 900 data for Power task...
+Fitting GP to 900 data for Area task...
+
+**All resources have run the maximum number of jobs.**
+Final recommendation:
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 22 opt.
+
+Maximum number of jobs completed. Have a nice day.

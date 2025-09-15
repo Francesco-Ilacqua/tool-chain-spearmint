@@ -1,0 +1,47 @@
+
+Getting suggestion for Latency, LUT, FF, Interval, error_meet, DSP, clk_meet, Hw_error, BRAM...
+
+
+Suggestion:     
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                NumFiltConv1  int        13          
+                NumFiltConv2  int        17          
+                KernelSize    int        2           
+                fc1           int        63          
+                fc2           int        123         
+                clk           float      16.355469   
+                fixed_total   int        19          
+                                         15          
+                                         12          
+                fixed_intege  int        9           
+                                         8           
+                USE_DATAFLOW  int        1           
+                ON_CHIP       int        1           
+                                         0           
+                                         1           
+                                         1           
+                                         1           
+                CV1_UNROLL_F  int        3           
+                CV2_UNROLL_F  int        0           
+Current time: 2023-03-29 07:34:29
+Status: 1 pending, 0 complete.
+ID(s) of pending job(s) for Latency, LUT, FF, Interval, error_meet, DSP, clk_meet, Hw_error, BRAM: 1
+Fitting GP to 1 data for Latency task...
+Fitting GP to 1 data for LUT task...
+Fitting GP to 1 data for FF task...
+Fitting GP to 1 data for Interval task...
+Fitting GP to 1 data for error_meet task...
+Fitting GP to 1 data for DSP task...
+Fitting GP to 1 data for clk_meet task...
+Fitting GP to 1 data for Hw_error task...
+Fitting GP to 1 data for BRAM task...
+
+**All resources have run the maximum number of jobs.**
+Final recommendation:
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 1 opt.
+
+Maximum number of jobs completed. Have a nice day.

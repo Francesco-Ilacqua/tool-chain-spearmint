@@ -1,0 +1,31 @@
+Job launching after 0.27 seconds in submission.
+Running python job.
+Changed into dir /home/ilacqua/spearmint/examples/conv
+Importing conv.py
+Running conv.main()
+('\n----job_id----\n', 14, '\n---params---\n', {u'OUTCH': array([8]), u'lp_k_handw': array([2]), u'lp_ci': array([3]), u'lp_co': array([0]), u'FREQ': array([5]), u'lp_q': array([3]), u'lp_wb': array([2]), u'lp_init': array([0])}, '\n')
+generating new query
+{u'OUTCH': array([8]), u'lp_k_handw': array([2]), u'lp_ci': array([3]), u'lp_co': array([0]), u'FREQ': array([5]), u'lp_q': array([3]), u'lp_wb': array([2]), u'lp_init': array([0])}
+/home/ilacqua/spearmint/examples/conv/conv2d.json
+ok
+{u'catapult': {u's_cata': u'catapult_conv2d_reducedbitwidth_c.tcl', u'GOAL': u'latency', u'dc_int_rtl': 0, u'power_pro': 0, u'CatapultFreq': 600, u'lp_k_handw': 3, u'lp_ci': 3, u'lp_co': 2, u'lp_init': 1, u'lp_q': 4, u'lp_wb': 1}, u'DC_ext': {u'esw_dce': 0.2, u's_dce': u'concat_dc_base.tcl', u'saif_en': 0, u'netlist_DCE': u'rtl.vhdl'}, u'main': {u'CXX_NAME': u'conv2d_m4_v10_reconf_reducedbitwidth', u'OUTCH': 8, u'MUL_LIST': u'casu', u'INCH': 32, u'SRC_DIR': u'src_conv2d_m4_v10', u'FREQ': 600}, u'innovus': {u'inn_src': u'DC_ext', u'F_scale': 0.2, u'esw_inn': 0.2, u's_inn': u'dce', u'netlist_inn': u'gate.dc.vhdl'}, u'tool_chain': {u'status': u'catapult_ready', u'index': None}}
+ciao
+ok3
+final request
+{u'catapult': {u's_cata': u'catapult_conv2d_reducedbitwidth_c.tcl', u'GOAL': u'latency', u'dc_int_rtl': 0, u'power_pro': 0, u'CatapultFreq': 1000, u'lp_k_handw': 2, u'lp_ci': 3, u'lp_co': 0, u'lp_init': 0, u'lp_q': 4, u'lp_wb': 3}, u'DC_ext': {u'esw_dce': 0.2, u's_dce': u'concat_dc_base.tcl', u'saif_en': 0, u'netlist_DCE': u'rtl.vhdl'}, u'main': {u'CXX_NAME': u'conv2d_m4_v10_reconf_reducedbitwidth', u'OUTCH': 32, u'MUL_LIST': u'casu', u'INCH': 32, u'SRC_DIR': u'src_conv2d_m4_v10', u'FREQ': 1000}, u'innovus': {u'inn_src': u'DC_ext', u'F_scale': 0.2, u'esw_inn': 0.2, u's_inn': u'dce', u'netlist_inn': u'gate.dc.vhdl'}, u'tool_chain': {u'status': 'catapult_ready', u'index': None, 'spearmint_id_number': 14, 'spearmint_id': 'conv_2024-12-17-13-58-43x14'}}
+evaluating {u'OUTCH': array([8]), u'lp_k_handw': array([2]), u'lp_ci': array([3]), u'lp_co': array([0]), u'FREQ': array([5]), u'lp_q': array([3]), u'lp_wb': array([2]), u'lp_init': array([0])}
+Traceback (most recent call last):
+  File "/opt/Spearmint/spearmint/launcher.py", line 245, in launch
+    result = python_launcher(job)
+  File "/opt/Spearmint/spearmint/launcher.py", line 330, in python_launcher
+    result = module.main(job['id'], params)
+  File "/home/ilacqua/spearmint/examples/conv/conv.py", line 217, in main
+    env_data = read_json( "data.json" )
+  File "/home/ilacqua/spearmint/examples/conv/conv.py", line 129, in evaluate
+    Response = wait_and_read_json("{0}response_Req_{1}.json".format(resp_location, job_id_), timeout)
+  File "/home/ilacqua/spearmint/examples/conv/conv.py", line 66, in wait_and_read_json
+    time.sleep(1)  # Wait for 1 second before checking again
+KeyboardInterrupt
+Problem executing the function
+Job failed in 56385.57 seconds.
+(<type 'exceptions.KeyboardInterrupt'>, KeyboardInterrupt(), <traceback object at 0x7f129a89bc30>)

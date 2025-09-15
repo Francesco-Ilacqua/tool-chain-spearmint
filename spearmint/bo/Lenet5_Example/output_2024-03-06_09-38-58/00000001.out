@@ -1,0 +1,2491 @@
+Job launching after 0.69 seconds in submission.
+Running python job.
+Changed into dir /home/ilacqua/spearmint/examples/Lenet5_Example
+Importing BO.py
+Running BO.main()
+Import libraries
+Set params for training and testing
+Load dataset
+60000
+10000
+Dateset preprocessing
+Create model
+Model: "sequential"
+_________________________________________________________________
+ Layer (type)                Output Shape              Param #   
+=================================================================
+ conv2d (Conv2D)             (None, 28, 28, 13)        338       
+                                                                 
+ max_pooling2d (MaxPooling2D  (None, 14, 14, 13)       0         
+ )                                                               
+                                                                 
+ conv2d_1 (Conv2D)           (None, 10, 10, 17)        5542      
+                                                                 
+ max_pooling2d_1 (MaxPooling  (None, 5, 5, 17)         0         
+ 2D)                                                             
+                                                                 
+ flatten (Flatten)           (None, 425)               0         
+                                                                 
+ dense (Dense)               (None, 63)                26838     
+                                                                 
+ dense_1 (Dense)             (None, 123)               7872      
+                                                                 
+ dense_2 (Dense)             (None, 10)                1240      
+                                                                 
+=================================================================
+Total params: 41,830
+Trainable params: 41,830
+Non-trainable params: 0
+_________________________________________________________________
+Train model
+  1/938 [..............................] - ETA: 10:23 - loss: 2.4623 - accuracy: 0.0938  8/938 [..............................] - ETA: 6s - loss: 2.3194 - accuracy: 0.1387    15/938 [..............................] - ETA: 6s - loss: 2.2762 - accuracy: 0.1719 23/938 [..............................] - ETA: 6s - loss: 2.2429 - accuracy: 0.1963 31/938 [..............................] - ETA: 6s - loss: 2.1987 - accuracy: 0.2389 39/938 [>.............................] - ETA: 6s - loss: 2.1457 - accuracy: 0.2925 47/938 [>.............................] - ETA: 6s - loss: 2.0830 - accuracy: 0.3364 55/938 [>.............................] - ETA: 6s - loss: 2.0060 - accuracy: 0.3759 63/938 [=>............................] - ETA: 5s - loss: 1.9188 - accuracy: 0.4157 71/938 [=>............................] - ETA: 5s - loss: 1.8320 - accuracy: 0.4483 79/938 [=>............................] - ETA: 5s - loss: 1.7483 - accuracy: 0.4739 87/938 [=>............................] - ETA: 5s - loss: 1.6763 - accuracy: 0.4944 95/938 [==>...........................] - ETA: 5s - loss: 1.6114 - accuracy: 0.5143102/938 [==>...........................] - ETA: 5s - loss: 1.5527 - accuracy: 0.5306110/938 [==>...........................] - ETA: 5s - loss: 1.4940 - accuracy: 0.5499118/938 [==>...........................] - ETA: 5s - loss: 1.4355 - accuracy: 0.5678126/938 [===>..........................] - ETA: 5s - loss: 1.3878 - accuracy: 0.5811134/938 [===>..........................] - ETA: 5s - loss: 1.3387 - accuracy: 0.5960142/938 [===>..........................] - ETA: 5s - loss: 1.2986 - accuracy: 0.6077150/938 [===>..........................] - ETA: 5s - loss: 1.2605 - accuracy: 0.6195158/938 [====>.........................] - ETA: 5s - loss: 1.2257 - accuracy: 0.6295166/938 [====>.........................] - ETA: 5s - loss: 1.1911 - accuracy: 0.6395174/938 [====>.........................] - ETA: 5s - loss: 1.1561 - accuracy: 0.6498182/938 [====>.........................] - ETA: 5s - loss: 1.1273 - accuracy: 0.6582190/938 [=====>........................] - ETA: 5s - loss: 1.0990 - accuracy: 0.6668198/938 [=====>........................] - ETA: 4s - loss: 1.0688 - accuracy: 0.6758206/938 [=====>........................] - ETA: 4s - loss: 1.0443 - accuracy: 0.6832214/938 [=====>........................] - ETA: 4s - loss: 1.0201 - accuracy: 0.6901222/938 [======>.......................] - ETA: 4s - loss: 0.9987 - accuracy: 0.6964230/938 [======>.......................] - ETA: 4s - loss: 0.9787 - accuracy: 0.7027238/938 [======>.......................] - ETA: 4s - loss: 0.9595 - accuracy: 0.7086246/938 [======>.......................] - ETA: 4s - loss: 0.9402 - accuracy: 0.7142254/938 [=======>......................] - ETA: 4s - loss: 0.9220 - accuracy: 0.7198262/938 [=======>......................] - ETA: 4s - loss: 0.9071 - accuracy: 0.7243270/938 [=======>......................] - ETA: 4s - loss: 0.8915 - accuracy: 0.7286278/938 [=======>......................] - ETA: 4s - loss: 0.8734 - accuracy: 0.7343286/938 [========>.....................] - ETA: 4s - loss: 0.8574 - accuracy: 0.7392294/938 [========>.....................] - ETA: 4s - loss: 0.8441 - accuracy: 0.7431302/938 [========>.....................] - ETA: 4s - loss: 0.8293 - accuracy: 0.7477310/938 [========>.....................] - ETA: 4s - loss: 0.8174 - accuracy: 0.7515318/938 [=========>....................] - ETA: 4s - loss: 0.8053 - accuracy: 0.7556326/938 [=========>....................] - ETA: 4s - loss: 0.7939 - accuracy: 0.7592334/938 [=========>....................] - ETA: 4s - loss: 0.7824 - accuracy: 0.7624342/938 [=========>....................] - ETA: 3s - loss: 0.7720 - accuracy: 0.7658350/938 [==========>...................] - ETA: 3s - loss: 0.7612 - accuracy: 0.7690358/938 [==========>...................] - ETA: 3s - loss: 0.7516 - accuracy: 0.7719366/938 [==========>...................] - ETA: 3s - loss: 0.7415 - accuracy: 0.7749374/938 [==========>...................] - ETA: 3s - loss: 0.7318 - accuracy: 0.7779382/938 [===========>..................] - ETA: 3s - loss: 0.7211 - accuracy: 0.7811390/938 [===========>..................] - ETA: 3s - loss: 0.7123 - accuracy: 0.7839398/938 [===========>..................] - ETA: 3s - loss: 0.7021 - accuracy: 0.7868406/938 [===========>..................] - ETA: 3s - loss: 0.6938 - accuracy: 0.7892414/938 [============>.................] - ETA: 3s - loss: 0.6867 - accuracy: 0.7913422/938 [============>.................] - ETA: 3s - loss: 0.6778 - accuracy: 0.7939430/938 [============>.................] - ETA: 3s - loss: 0.6716 - accuracy: 0.7956438/938 [=============>................] - ETA: 3s - loss: 0.6651 - accuracy: 0.7976446/938 [=============>................] - ETA: 3s - loss: 0.6581 - accuracy: 0.7998454/938 [=============>................] - ETA: 3s - loss: 0.6513 - accuracy: 0.8021462/938 [=============>................] - ETA: 3s - loss: 0.6457 - accuracy: 0.8038470/938 [==============>...............] - ETA: 3s - loss: 0.6402 - accuracy: 0.8054478/938 [==============>...............] - ETA: 3s - loss: 0.6332 - accuracy: 0.8076486/938 [==============>...............] - ETA: 2s - loss: 0.6271 - accuracy: 0.8094494/938 [==============>...............] - ETA: 2s - loss: 0.6218 - accuracy: 0.8112502/938 [===============>..............] - ETA: 2s - loss: 0.6156 - accuracy: 0.8132510/938 [===============>..............] - ETA: 2s - loss: 0.6093 - accuracy: 0.8151518/938 [===============>..............] - ETA: 2s - loss: 0.6027 - accuracy: 0.8171526/938 [===============>..............] - ETA: 2s - loss: 0.5975 - accuracy: 0.8188534/938 [================>.............] - ETA: 2s - loss: 0.5919 - accuracy: 0.8207542/938 [================>.............] - ETA: 2s - loss: 0.5863 - accuracy: 0.8222550/938 [================>.............] - ETA: 2s - loss: 0.5805 - accuracy: 0.8240558/938 [================>.............] - ETA: 2s - loss: 0.5761 - accuracy: 0.8256566/938 [=================>............] - ETA: 2s - loss: 0.5709 - accuracy: 0.8270574/938 [=================>............] - ETA: 2s - loss: 0.5662 - accuracy: 0.8285582/938 [=================>............] - ETA: 2s - loss: 0.5621 - accuracy: 0.8299590/938 [=================>............] - ETA: 2s - loss: 0.5570 - accuracy: 0.8314598/938 [==================>...........] - ETA: 2s - loss: 0.5528 - accuracy: 0.8327606/938 [==================>...........] - ETA: 2s - loss: 0.5479 - accuracy: 0.8342614/938 [==================>...........] - ETA: 2s - loss: 0.5434 - accuracy: 0.8356622/938 [==================>...........] - ETA: 2s - loss: 0.5392 - accuracy: 0.8368630/938 [===================>..........] - ETA: 2s - loss: 0.5361 - accuracy: 0.8378638/938 [===================>..........] - ETA: 1s - loss: 0.5321 - accuracy: 0.8390646/938 [===================>..........] - ETA: 1s - loss: 0.5280 - accuracy: 0.8404654/938 [===================>..........] - ETA: 1s - loss: 0.5242 - accuracy: 0.8416662/938 [====================>.........] - ETA: 1s - loss: 0.5206 - accuracy: 0.8425670/938 [====================>.........] - ETA: 1s - loss: 0.5178 - accuracy: 0.8432678/938 [====================>.........] - ETA: 1s - loss: 0.5139 - accuracy: 0.8444686/938 [====================>.........] - ETA: 1s - loss: 0.5104 - accuracy: 0.8453694/938 [=====================>........] - ETA: 1s - loss: 0.5065 - accuracy: 0.8465702/938 [=====================>........] - ETA: 1s - loss: 0.5035 - accuracy: 0.8474710/938 [=====================>........] - ETA: 1s - loss: 0.4998 - accuracy: 0.8486718/938 [=====================>........] - ETA: 1s - loss: 0.4967 - accuracy: 0.8496726/938 [======================>.......] - ETA: 1s - loss: 0.4933 - accuracy: 0.8508734/938 [======================>.......] - ETA: 1s - loss: 0.4897 - accuracy: 0.8519742/938 [======================>.......] - ETA: 1s - loss: 0.4858 - accuracy: 0.8531750/938 [======================>.......] - ETA: 1s - loss: 0.4829 - accuracy: 0.8540758/938 [=======================>......] - ETA: 1s - loss: 0.4806 - accuracy: 0.8548766/938 [=======================>......] - ETA: 1s - loss: 0.4775 - accuracy: 0.8556774/938 [=======================>......] - ETA: 1s - loss: 0.4752 - accuracy: 0.8562782/938 [========================>.....] - ETA: 1s - loss: 0.4722 - accuracy: 0.8571790/938 [========================>.....] - ETA: 0s - loss: 0.4689 - accuracy: 0.8581798/938 [========================>.....] - ETA: 0s - loss: 0.4662 - accuracy: 0.8589806/938 [========================>.....] - ETA: 0s - loss: 0.4637 - accuracy: 0.8596814/938 [=========================>....] - ETA: 0s - loss: 0.4610 - accuracy: 0.8603822/938 [=========================>....] - ETA: 0s - loss: 0.4581 - accuracy: 0.8613830/938 [=========================>....] - ETA: 0s - loss: 0.4556 - accuracy: 0.8621838/938 [=========================>....] - ETA: 0s - loss: 0.4531 - accuracy: 0.8629846/938 [==========================>...] - ETA: 0s - loss: 0.4504 - accuracy: 0.8637854/938 [==========================>...] - ETA: 0s - loss: 0.4477 - accuracy: 0.8645862/938 [==========================>...] - ETA: 0s - loss: 0.4448 - accuracy: 0.8654870/938 [==========================>...] - ETA: 0s - loss: 0.4422 - accuracy: 0.8662878/938 [===========================>..] - ETA: 0s - loss: 0.4394 - accuracy: 0.8670886/938 [===========================>..] - ETA: 0s - loss: 0.4372 - accuracy: 0.8677894/938 [===========================>..] - ETA: 0s - loss: 0.4347 - accuracy: 0.8684902/938 [===========================>..] - ETA: 0s - loss: 0.4326 - accuracy: 0.8690910/938 [============================>.] - ETA: 0s - loss: 0.4304 - accuracy: 0.8697918/938 [============================>.] - ETA: 0s - loss: 0.4278 - accuracy: 0.8706926/938 [============================>.] - ETA: 0s - loss: 0.4255 - accuracy: 0.8713934/938 [============================>.] - ETA: 0s - loss: 0.4233 - accuracy: 0.8719938/938 [==============================] - 7s 7ms/step - loss: 0.4221 - accuracy: 0.8723
+training accuracy = 0.8722833395004272
+Test model
+test accuracy = 0.943
+Write feature maps to files
+Extract weights and biases
+Print size of weights and biases
+(5, 5, 1, 13)
+(5, 5, 13, 17)
+(425, 63)
+(63, 123)
+(123, 10)
+13
+17
+63
+123
+10
+Save weights and biases
+
+
+****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2023.2 (64-bit)
+  **** SW Build 4023990 on Oct 11 2023
+  **** IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+  **** SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source /tools/Xilinx/Vitis_HLS/2023.2/scripts/vitis_hls/hls.tcl -notrace
+
+****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2023.2 (64-bit)
+  **** SW Build 4023990 on Oct 11 2023
+  **** IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+  **** SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source /tools/Xilinx/Vitis_HLS/2023.2/scripts/vitis_hls/hls.tcl -notrace
+
+****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2023.2 (64-bit)
+  **** SW Build 4023990 on Oct 11 2023
+  **** IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+  **** SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source /tools/Xilinx/Vitis_HLS/2023.2/scripts/vitis_hls/hls.tcl -notrace
+
+****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2023.2 (64-bit)
+  **** SW Build 4023990 on Oct 11 2023
+  **** IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+  **** SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source /tools/Xilinx/Vitis_HLS/2023.2/scripts/vitis_hls/hls.tcl -notrace
+INFO: [HLS 200-10] Running '/tools/Xilinx/Vitis_HLS/2023.2/bin/unwrapped/lnx64.o/vitis_hls'
+INFO: [HLS 200-10] Running '/tools/Xilinx/Vitis_HLS/2023.2/bin/unwrapped/lnx64.o/vitis_hls'
+INFO: [HLS 200-10] Running '/tools/Xilinx/Vitis_HLS/2023.2/bin/unwrapped/lnx64.o/vitis_hls'
+INFO: [HLS 200-10] Running '/tools/Xilinx/Vitis_HLS/2023.2/bin/unwrapped/lnx64.o/vitis_hls'
+INFO: [HLS 200-10] For user 'ilacqua' on host 'tgr-spearmint' (Linux_x86_64 version 4.14.0-1.el7.elrepo.x86_64) on Wed Mar 06 09:40:37 UTC 2024
+INFO: [HLS 200-10] For user 'ilacqua' on host 'tgr-spearmint' (Linux_x86_64 version 4.14.0-1.el7.elrepo.x86_64) on Wed Mar 06 09:40:37 UTC 2024
+INFO: [HLS 200-10] For user 'ilacqua' on host 'tgr-spearmint' (Linux_x86_64 version 4.14.0-1.el7.elrepo.x86_64) on Wed Mar 06 09:40:37 UTC 2024
+INFO: [HLS 200-10] For user 'ilacqua' on host 'tgr-spearmint' (Linux_x86_64 version 4.14.0-1.el7.elrepo.x86_64) on Wed Mar 06 09:40:37 UTC 2024
+INFO: [HLS 200-10] On os Ubuntu 18.04.6 LTS
+INFO: [HLS 200-10] In directory '/home/ilacqua/spearmint/examples/Lenet5_Example'
+INFO: [HLS 200-10] On os Ubuntu 18.04.6 LTS
+INFO: [HLS 200-10] In directory '/home/ilacqua/spearmint/examples/Lenet5_Example'
+INFO: [HLS 200-10] On os Ubuntu 18.04.6 LTS
+INFO: [HLS 200-10] In directory '/home/ilacqua/spearmint/examples/Lenet5_Example'
+INFO: [HLS 200-2053] The vitis_hls executable is being deprecated. Consider using vitis-run --mode hls --tcl
+INFO: [HLS 200-2053] The vitis_hls executable is being deprecated. Consider using vitis-run --mode hls --tcl
+INFO: [HLS 200-2053] The vitis_hls executable is being deprecated. Consider using vitis-run --mode hls --tcl
+INFO: [HLS 200-10] On os Ubuntu 18.04.6 LTS
+INFO: [HLS 200-10] In directory '/home/ilacqua/spearmint/examples/Lenet5_Example'
+INFO: [HLS 200-2053] The vitis_hls executable is being deprecated. Consider using vitis-run --mode hls --tcl
+Sourcing Tcl script './csim_scripts/csim_script2.tcl'
+Sourcing Tcl script './csim_scripts/csim_script1.tcl'
+Sourcing Tcl script './csim_scripts/csim_script4.tcl'
+Sourcing Tcl script './csim_scripts/csim_script3.tcl'
+INFO: [HLS 200-1510] Running: open_project lenet5_project1 
+INFO: [HLS 200-1510] Running: open_project lenet5_project2 
+INFO: [HLS 200-1510] Running: open_project lenet5_project4 
+INFO: [HLS 200-1510] Running: open_project lenet5_project3 
+INFO: [HLS 200-10] Opening project '/home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project1'.
+INFO: [HLS 200-10] Opening project '/home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project4'.
+INFO: [HLS 200-10] Opening project '/home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project2'.
+INFO: [HLS 200-10] Opening project '/home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project3'.
+INFO: [HLS 200-1510] Running: set_top top_nnet 
+INFO: [HLS 200-1510] Running: set_top top_nnet 
+INFO: [HLS 200-1510] Running: add_files ../hls_src/top_nnet.cpp 
+INFO: [HLS 200-1510] Running: add_files ../hls_src/top_nnet.cpp 
+INFO: [HLS 200-1510] Running: set_top top_nnet 
+INFO: [HLS 200-1510] Running: set_top top_nnet 
+INFO: [HLS 200-10] Adding design file '../hls_src/top_nnet.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files ../hls_src/top_nnet.cpp 
+INFO: [HLS 200-10] Adding design file '../hls_src/top_nnet.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files ../hls_src/top_nnet.cpp 
+INFO: [HLS 200-10] Adding design file '../hls_src/top_nnet.cpp' to the project
+INFO: [HLS 200-10] Adding design file '../hls_src/top_nnet.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files -tb ../hls_src/myproject_tb4.cpp 
+INFO: [HLS 200-1510] Running: add_files -tb ../hls_src/myproject_tb1.cpp 
+INFO: [HLS 200-1510] Running: add_files -tb ../hls_src/myproject_tb3.cpp 
+INFO: [HLS 200-1510] Running: add_files -tb ../hls_src/myproject_tb2.cpp 
+INFO: [HLS 200-10] Adding test bench file '../hls_src/myproject_tb1.cpp' to the project
+INFO: [HLS 200-10] Adding test bench file '../hls_src/myproject_tb4.cpp' to the project
+INFO: [HLS 200-10] Adding test bench file '../hls_src/myproject_tb3.cpp' to the project
+INFO: [HLS 200-10] Adding test bench file '../hls_src/myproject_tb2.cpp' to the project
+INFO: [HLS 200-1510] Running: open_solution solution1 
+INFO: [HLS 200-1510] Running: open_solution solution1 
+INFO: [HLS 200-10] Opening solution '/home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project3/solution1'.
+INFO: [HLS 200-10] Opening solution '/home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project2/solution1'.
+INFO: [HLS 200-1510] Running: open_solution solution1 
+INFO: [HLS 200-10] Opening solution '/home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project4/solution1'.
+INFO: [HLS 200-1510] Running: open_solution solution1 
+INFO: [HLS 200-10] Opening solution '/home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project1/solution1'.
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg484-1'
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg484-1'
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg484-1'
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg484-1'
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1464] Running solution command: config_interface -m_axi_latency=0
+INFO: [HLS 200-1510] Running: set_part xc7z020clg484-1 
+INFO: [HLS 200-1464] Running solution command: config_interface -m_axi_latency=0
+INFO: [HLS 200-1510] Running: set_part xc7z020clg484-1 
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1464] Running solution command: config_interface -m_axi_latency=0
+INFO: [HLS 200-1510] Running: set_part xc7z020clg484-1 
+INFO: [HLS 200-1464] Running solution command: config_interface -m_axi_latency=0
+INFO: [HLS 200-1510] Running: set_part xc7z020clg484-1 
+INFO: [HLS 200-1510] Running: create_clock -period 10 -name default 
+INFO: [HLS 200-1510] Running: csim_design 
+INFO: [HLS 200-1510] Running: create_clock -period 10 -name default 
+INFO: [HLS 200-1510] Running: csim_design 
+INFO: [HLS 200-1510] Running: create_clock -period 10 -name default 
+INFO: [HLS 200-1510] Running: csim_design 
+INFO: [HLS 200-1510] Running: create_clock -period 10 -name default 
+INFO: [HLS 200-1510] Running: csim_design 
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch GCC as the compiler.
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch GCC as the compiler.
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch GCC as the compiler.
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch GCC as the compiler.
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+   Compiling ../../../../../hls_src/myproject_tb3.cpp in debug mode
+   Compiling ../../../../../hls_src/top_nnet.cpp in debug mode
+   Generating csim.exe
+   Compiling ../../../../../hls_src/myproject_tb1.cpp in debug mode
+   Compiling ../../../../../hls_src/top_nnet.cpp in debug mode
+   Generating csim.exe
+   Compiling ../../../../../hls_src/myproject_tb2.cpp in debug mode
+   Compiling ../../../../../hls_src/top_nnet.cpp in debug mode
+   Generating csim.exe
+   Compiling ../../../../../hls_src/myproject_tb4.cpp in debug mode
+   Compiling ../../../../../hls_src/top_nnet.cpp in debug mode
+   Generating csim.exe
+Sw out = 7
+Hw out = 3
+False detection in sample 6
+Sw out = 9
+Hw out = 3
+False detection in sample 9
+Sw out = 4
+Hw out = 3
+False detection in sample 10
+Sw out = 4
+Hw out = 6
+False detection in sample 12
+Sw out = 0
+Hw out = 3
+False detection in sample 13
+Sw out = 2
+Hw out = 3
+False detection in sample 14
+Sw out = 5
+Hw out = 3
+False detection in sample 16
+Sw out = 7
+Hw out = 9
+False detection in sample 21
+Sw out = 9
+Hw out = 1
+False detection in sample 23
+Sw out = 4
+Hw out = 3
+False detection in sample 24
+Sw out = 5
+Hw out = 0
+False detection in sample 29
+Sw out = 8
+Hw out = 1
+False detection in sample 31
+Sw out = 5
+Hw out = 3
+False detection in sample 35
+Sw out = 8
+Hw out = 3
+False detection in sample 37
+Sw out = 9
+Hw out = 3
+False detection in sample 38
+Sw out = 4
+Hw out = 5
+False detection in sample 39
+Sw out = 8
+Hw out = 3
+False detection in sample 43
+Sw out = 2
+Hw out = 3
+False detection in sample 46
+Sw out = 5
+Hw out = 1
+False detection in sample 47
+Sw out = 2
+Hw out = 3
+False detection in sample 49
+Sw out = 8
+Hw out = 3
+False detection in sample 50
+Sw out = 4
+Hw out = 5
+False detection in sample 52
+Sw out = 4
+Hw out = 5
+False detection in sample 53
+Sw out = 0
+Hw out = 3
+False detection in sample 54
+Sw out = 8
+Hw out = 3
+False detection in sample 55
+Sw out = 8
+Hw out = 3
+False detection in sample 56
+Sw out = 7
+Hw out = 3
+False detection in sample 60
+Sw out = 2
+Hw out = 3
+False detection in sample 66
+Sw out = 6
+Hw out = 5
+False detection in sample 70
+Sw out = 0
+Hw out = 3
+False detection in sample 71
+Sw out = 7
+Hw out = 9
+False detection in sample 75
+Sw out = 4
+Hw out = 1
+False detection in sample 77
+Sw out = 2
+Hw out = 3
+False detection in sample 78
+Sw out = 2
+Hw out = 3
+False detection in sample 80
+Sw out = 7
+Hw out = 1
+False detection in sample 82
+Sw out = 9
+Hw out = 7
+False detection in sample 83
+Sw out = 8
+Hw out = 0
+False detection in sample 89
+Sw out = 7
+Hw out = 3
+False detection in sample 92
+Sw out = 8
+Hw out = 1
+False detection in sample 94
+Sw out = 0
+Hw out = 3
+False detection in sample 95
+Sw out = 7
+Hw out = 3
+False detection in sample 96
+Sw out = 7
+Hw out = 1
+False detection in sample 102
+Sw out = 7
+Hw out = 3
+False detection in sample 103
+Sw out = 5
+Hw out = 3
+False detection in sample 107
+Sw out = 7
+Hw out = 1
+False detection in sample 109
+Sw out = 6
+Hw out = 5
+False detection in sample 110
+Sw out = 6
+Hw out = 2
+False detection in sample 111
+Sw out = 9
+Hw out = 3
+False detection in sample 112
+Sw out = 2
+Hw out = 3
+False detection in sample 113
+Sw out = 5
+Hw out = 3
+False detection in sample 116
+Sw out = 6
+Hw out = 0
+False detection in sample 120
+Sw out = 8
+Hw out = 9
+False detection in sample 122
+Sw out = 2
+Hw out = 3
+False detection in sample 123
+Sw out = 2
+Hw out = 3
+False detection in sample 125
+Sw out = 8
+Hw out = 3
+False detection in sample 126
+Sw out = 8
+Hw out = 6
+False detection in sample 127
+Sw out = 8
+Hw out = 3
+False detection in sample 128
+Sw out = 8
+Hw out = 3
+False detection in sample 129
+Sw out = 7
+Hw out = 3
+False detection in sample 130
+Sw out = 4
+Hw out = 3
+False detection in sample 131
+Sw out = 9
+Hw out = 3
+False detection in sample 132
+Sw out = 0
+Hw out = 2
+False detection in sample 134
+Sw out = 2
+Hw out = 3
+False detection in sample 138
+Sw out = 9
+Hw out = 3
+False detection in sample 143
+Sw out = 0
+Hw out = 5
+False detection in sample 146
+Sw out = 7
+Hw out = 3
+False detection in sample 148
+Sw out = 8
+Hw out = 3
+False detection in sample 149
+Sw out = 4
+Hw out = 5
+False detection in sample 151
+Sw out = 4
+Hw out = 5
+False detection in sample 152
+Sw out = 0
+Hw out = 3
+False detection in sample 154
+Sw out = 2
+Hw out = 3
+False detection in sample 155
+Sw out = 9
+Hw out = 7
+False detection in sample 156
+Sw out = 4
+Hw out = 5
+False detection in sample 160
+Sw out = 7
+Hw out = 3
+False detection in sample 161
+Sw out = 9
+Hw out = 3
+False detection in sample 163
+Sw out = 8
+Hw out = 3
+False detection in sample 164
+Sw out = 8
+Hw out = 1
+False detection in sample 165
+Sw out = 2
+Hw out = 1
+False detection in sample 169
+Sw out = 2
+Hw out = 3
+False detection in sample 171
+Sw out = 2
+Hw out = 9
+False detection in sample 176
+Sw out = 9
+Hw out = 3
+False detection in sample 178
+Sw out = 4
+Hw out = 3
+False detection in sample 181
+Sw out = 0
+Hw out = 3
+False detection in sample 182
+Sw out = 2
+Hw out = 3
+False detection in sample 189
+Sw out = 6
+Hw out = 5
+False detection in sample 190
+Sw out = 6
+Hw out = 2
+False detection in sample 193
+Sw out = 3
+Hw out = 1
+False detection in sample 194
+Sw out = 2
+Hw out = 3
+False detection in sample 195
+Sw out = 7
+Hw out = 3
+False detection in sample 196
+Sw out = 8
+Hw out = 9
+False detection in sample 197
+Sw out = 7
+Hw out = 9
+False detection in sample 200
+Sw out = 6
+Hw out = 2
+False detection in sample 202
+Sw out = 9
+Hw out = 3
+False detection in sample 204
+Sw out = 1
+Hw out = 3
+False detection in sample 206
+Sw out = 4
+Hw out = 5
+False detection in sample 209
+Sw out = 7
+Hw out = 1
+False detection in sample 210
+Sw out = 9
+Hw out = 3
+False detection in sample 212
+Sw out = 6
+Hw out = 0
+False detection in sample 215
+Sw out = 4
+Hw out = 3
+False detection in sample 219
+Sw out = 6
+Hw out = 2
+False detection in sample 223
+Sw out = 2
+Hw out = 3
+False detection in sample 225
+Sw out = 5
+Hw out = 3
+False detection in sample 228
+Sw out = 2
+Hw out = 1
+False detection in sample 230
+Sw out = 8
+Hw out = 3
+False detection in sample 233
+Sw out = 2
+Hw out = 3
+False detection in sample 240
+Sw out = 0
+Hw out = 3
+False detection in sample 243
+Sw out = 2
+Hw out = 3
+False detection in sample 246
+Sw out = 0
+Hw out = 5
+False detection in sample 247
+Sw out = 8
+Hw out = 0
+False detection in sample 248
+Sw out = 9
+Hw out = 3
+False detection in sample 249
+Total number of false detections = 110
+<error>0.440000
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+INFO: [HLS 200-111] Finished Command csim_design CPU user time: 235.65 seconds. CPU system time: 1.11 seconds. Elapsed time: 242.66 seconds; current allocated memory: 0.000 MB.
+INFO: [HLS 200-112] Total CPU user time: 237.85 seconds. Total CPU system time: 1.32 seconds. Total elapsed time: 246.09 seconds; peak allocated memory: 304.348 MB.
+INFO: [Common 17-206] Exiting vitis_hls at Wed Mar  6 09:44:42 2024...
+Sw out = 4
+Hw out = 9
+False detection in sample 0
+Sw out = 9
+Hw out = 7
+False detection in sample 2
+Sw out = 7
+Hw out = 3
+False detection in sample 4
+Sw out = 7
+Hw out = 3
+False detection in sample 5
+Sw out = 2
+Hw out = 3
+False detection in sample 6
+Sw out = 8
+Hw out = 1
+False detection in sample 7
+Sw out = 2
+Hw out = 3
+False detection in sample 8
+Sw out = 8
+Hw out = 3
+False detection in sample 10
+Sw out = 5
+Hw out = 3
+False detection in sample 11
+Sw out = 9
+Hw out = 3
+False detection in sample 14
+Sw out = 8
+Hw out = 3
+False detection in sample 18
+Sw out = 0
+Hw out = 3
+False detection in sample 19
+Sw out = 9
+Hw out = 3
+False detection in sample 24
+Sw out = 4
+Hw out = 5
+False detection in sample 25
+Sw out = 8
+Hw out = 9
+False detection in sample 27
+Sw out = 2
+Hw out = 3
+False detection in sample 28
+Sw out = 7
+Hw out = 2
+False detection in sample 32
+Sw out = 9
+Hw out = 3
+False detection in sample 34
+Sw out = 2
+Hw out = 3
+False detection in sample 35
+Sw out = 4
+Hw out = 6
+False detection in sample 37
+Sw out = 5
+Hw out = 3
+False detection in sample 39
+Sw out = 8
+Hw out = 5
+False detection in sample 40
+Sw out = 9
+Hw out = 3
+False detection in sample 42
+Sw out = 0
+Hw out = 3
+False detection in sample 44
+Sw out = 4
+Hw out = 5
+False detection in sample 45
+Sw out = 2
+Hw out = 3
+False detection in sample 48
+Sw out = 8
+Hw out = 3
+False detection in sample 49
+Sw out = 4
+Hw out = 1
+False detection in sample 50
+Sw out = 7
+Hw out = 3
+False detection in sample 51
+Sw out = 2
+Hw out = 1
+False detection in sample 53
+Sw out = 0
+Hw out = 3
+False detection in sample 55
+Sw out = 7
+Hw out = 2
+False detection in sample 57
+Sw out = 3
+Hw out = 5
+False detection in sample 63
+Sw out = 5
+Hw out = 3
+False detection in sample 67
+Sw out = 2
+Hw out = 3
+False detection in sample 68
+Sw out = 9
+Hw out = 1
+False detection in sample 70
+Sw out = 2
+Hw out = 3
+False detection in sample 71
+Sw out = 9
+Hw out = 7
+False detection in sample 72
+Sw out = 5
+Hw out = 3
+False detection in sample 83
+Sw out = 9
+Hw out = 3
+False detection in sample 86
+Sw out = 7
+Hw out = 3
+False detection in sample 87
+Sw out = 8
+Hw out = 3
+False detection in sample 88
+Sw out = 5
+Hw out = 3
+False detection in sample 90
+Sw out = 6
+Hw out = 1
+False detection in sample 91
+Sw out = 8
+Hw out = 5
+False detection in sample 94
+Sw out = 0
+Hw out = 9
+False detection in sample 96
+Sw out = 5
+Hw out = 3
+False detection in sample 102
+Sw out = 8
+Hw out = 3
+False detection in sample 105
+Sw out = 4
+Hw out = 5
+False detection in sample 110
+Sw out = 2
+Hw out = 3
+False detection in sample 112
+Sw out = 2
+Hw out = 3
+False detection in sample 113
+Sw out = 6
+Hw out = 2
+False detection in sample 118
+Sw out = 7
+Hw out = 3
+False detection in sample 120
+Sw out = 0
+Hw out = 3
+False detection in sample 122
+Sw out = 8
+Hw out = 9
+False detection in sample 123
+Sw out = 8
+Hw out = 9
+False detection in sample 124
+Sw out = 4
+Hw out = 5
+False detection in sample 129
+Sw out = 0
+Hw out = 5
+False detection in sample 130
+Sw out = 7
+Hw out = 3
+False detection in sample 133
+Sw out = 6
+Hw out = 5
+False detection in sample 134
+Sw out = 6
+Hw out = 3
+False detection in sample 136
+Sw out = 9
+Hw out = 8
+False detection in sample 139
+Sw out = 2
+Hw out = 3
+False detection in sample 140
+Sw out = 8
+Hw out = 9
+False detection in sample 141
+Sw out = 9
+Hw out = 3
+False detection in sample 144
+Sw out = 5
+Hw out = 3
+False detection in sample 145
+Sw out = 4
+Hw out = 5
+False detection in sample 148
+Sw out = 4
+Hw out = 3
+False detection in sample 149
+Sw out = 2
+Hw out = 3
+False detection in sample 150
+Sw out = 8
+Hw out = 1
+False detection in sample 151
+Sw out = 8
+Hw out = 0
+False detection in sample 153
+Sw out = 2
+Hw out = 3
+False detection in sample 154
+Sw out = 4
+Hw out = 3
+False detection in sample 155
+Sw out = 5
+Hw out = 3
+False detection in sample 156
+Sw out = 7
+Hw out = 3
+False detection in sample 161
+Sw out = 5
+Hw out = 3
+False detection in sample 162
+Sw out = 9
+Hw out = 3
+False detection in sample 164
+Sw out = 2
+Hw out = 3
+False detection in sample 168
+Sw out = 4
+Hw out = 1
+False detection in sample 170
+Sw out = 2
+Hw out = 3
+False detection in sample 171
+Sw out = 2
+Hw out = 3
+False detection in sample 173
+Sw out = 0
+Hw out = 3
+False detection in sample 174
+Sw out = 9
+Hw out = 3
+False detection in sample 176
+Sw out = 4
+Hw out = 2
+False detection in sample 178
+Sw out = 8
+Hw out = 9
+False detection in sample 179
+Sw out = 8
+Hw out = 2
+False detection in sample 181
+Sw out = 4
+Hw out = 5
+False detection in sample 182
+Sw out = 9
+Hw out = 3
+False detection in sample 184
+Sw out = 8
+Hw out = 1
+False detection in sample 185
+Sw out = 8
+Hw out = 4
+False detection in sample 186
+Sw out = 7
+Hw out = 3
+False detection in sample 188
+Sw out = 6
+Hw out = 5
+False detection in sample 189
+Sw out = 0
+Hw out = 1
+False detection in sample 193
+Sw out = 6
+Hw out = 5
+False detection in sample 195
+Sw out = 6
+Hw out = 5
+False detection in sample 196
+Sw out = 4
+Hw out = 9
+False detection in sample 197
+Sw out = 9
+Hw out = 3
+False detection in sample 198
+Sw out = 2
+Hw out = 1
+False detection in sample 202
+Sw out = 2
+Hw out = 1
+False detection in sample 206
+Sw out = 6
+Hw out = 5
+False detection in sample 207
+Sw out = 8
+Hw out = 3
+False detection in sample 208
+Sw out = 0
+Hw out = 3
+False detection in sample 209
+Sw out = 8
+Hw out = 3
+False detection in sample 216
+Sw out = 2
+Hw out = 3
+False detection in sample 217
+Sw out = 7
+Hw out = 3
+False detection in sample 218
+Sw out = 5
+Hw out = 3
+False detection in sample 219
+Sw out = 8
+Hw out = 9
+False detection in sample 220
+Sw out = 9
+Hw out = 1
+False detection in sample 221
+Sw out = 8
+Hw out = 9
+False detection in sample 224
+Sw out = 4
+Hw out = 5
+False detection in sample 225
+Sw out = 2
+Hw out = 3
+False detection in sample 227
+Sw out = 5
+Hw out = 3
+False detection in sample 228
+Sw out = 9
+Hw out = 3
+False detection in sample 229
+Sw out = 9
+Hw out = 3
+False detection in sample 231
+Sw out = 7
+Hw out = 3
+False detection in sample 232
+Sw out = 5
+Hw out = 1
+False detection in sample 233
+Sw out = 8
+Hw out = 3
+False detection in sample 236
+Sw out = 9
+Hw out = 7
+False detection in sample 237
+Sw out = 9
+Hw out = 3
+False detection in sample 238
+Sw out = 2
+Hw out = 3
+False detection in sample 242
+Sw out = 8
+Hw out = 3
+False detection in sample 245
+Sw out = 9
+Hw out = 3
+False detection in sample 246
+Sw out = 4
+Hw out = 8
+False detection in sample 247
+Sw out = 6
+Hw out = 1
+False detection in sample 249
+Total number of false detections = 124
+<error>0.496000
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+INFO: [HLS 200-111] Finished Command csim_design CPU user time: 238.29 seconds. CPU system time: 1.12 seconds. Elapsed time: 244.2 seconds; current allocated memory: 0.000 MB.
+INFO: [HLS 200-112] Total CPU user time: 240.52 seconds. Total CPU system time: 1.35 seconds. Total elapsed time: 247.62 seconds; peak allocated memory: 304.348 MB.
+INFO: [Common 17-206] Exiting vitis_hls at Wed Mar  6 09:44:43 2024...
+Sw out = 4
+Hw out = 5
+False detection in sample 4
+Sw out = 4
+Hw out = 5
+False detection in sample 6
+Sw out = 9
+Hw out = 3
+False detection in sample 7
+Sw out = 0
+Hw out = 3
+False detection in sample 10
+Sw out = 6
+Hw out = 0
+False detection in sample 11
+Sw out = 0
+Hw out = 9
+False detection in sample 13
+Sw out = 7
+Hw out = 3
+False detection in sample 17
+Sw out = 4
+Hw out = 5
+False detection in sample 19
+Sw out = 4
+Hw out = 1
+False detection in sample 24
+Sw out = 4
+Hw out = 5
+False detection in sample 27
+Sw out = 0
+Hw out = 3
+False detection in sample 28
+Sw out = 4
+Hw out = 2
+False detection in sample 33
+Sw out = 7
+Hw out = 3
+False detection in sample 34
+Sw out = 2
+Hw out = 3
+False detection in sample 35
+Sw out = 7
+Hw out = 3
+False detection in sample 36
+Sw out = 2
+Hw out = 1
+False detection in sample 38
+Sw out = 7
+Hw out = 3
+False detection in sample 41
+Sw out = 2
+Hw out = 1
+False detection in sample 43
+Sw out = 5
+Hw out = 3
+False detection in sample 45
+Sw out = 1
+Hw out = 3
+False detection in sample 46
+Sw out = 2
+Hw out = 1
+False detection in sample 47
+Sw out = 4
+Hw out = 5
+False detection in sample 49
+Sw out = 6
+Hw out = 1
+False detection in sample 50
+Sw out = 4
+Hw out = 5
+False detection in sample 56
+Sw out = 9
+Hw out = 7
+False detection in sample 58
+Sw out = 5
+Hw out = 1
+False detection in sample 59
+Sw out = 8
+Hw out = 3
+False detection in sample 61
+Sw out = 9
+Hw out = 3
+False detection in sample 62
+Sw out = 7
+Hw out = 3
+False detection in sample 64
+Sw out = 4
+Hw out = 3
+False detection in sample 65
+Sw out = 6
+Hw out = 1
+False detection in sample 66
+Sw out = 4
+Hw out = 5
+False detection in sample 67
+Sw out = 0
+Hw out = 3
+False detection in sample 69
+Sw out = 2
+Hw out = 3
+False detection in sample 72
+Sw out = 9
+Hw out = 3
+False detection in sample 73
+Sw out = 7
+Hw out = 1
+False detection in sample 75
+Sw out = 2
+Hw out = 3
+False detection in sample 77
+Sw out = 9
+Hw out = 3
+False detection in sample 78
+Sw out = 7
+Hw out = 3
+False detection in sample 79
+Sw out = 7
+Hw out = 1
+False detection in sample 83
+Sw out = 8
+Hw out = 4
+False detection in sample 84
+Sw out = 6
+Hw out = 5
+False detection in sample 91
+Sw out = 6
+Hw out = 2
+False detection in sample 98
+Sw out = 6
+Hw out = 1
+False detection in sample 100
+Sw out = 5
+Hw out = 3
+False detection in sample 102
+Sw out = 4
+Hw out = 5
+False detection in sample 103
+Sw out = 9
+Hw out = 3
+False detection in sample 104
+Sw out = 2
+Hw out = 3
+False detection in sample 106
+Sw out = 9
+Hw out = 3
+False detection in sample 108
+Sw out = 4
+Hw out = 0
+False detection in sample 109
+Sw out = 7
+Hw out = 1
+False detection in sample 111
+Sw out = 7
+Hw out = 2
+False detection in sample 114
+Sw out = 4
+Hw out = 2
+False detection in sample 115
+Sw out = 4
+Hw out = 3
+False detection in sample 116
+Sw out = 4
+Hw out = 5
+False detection in sample 117
+Sw out = 9
+Hw out = 3
+False detection in sample 118
+Sw out = 5
+Hw out = 3
+False detection in sample 120
+Sw out = 4
+Hw out = 0
+False detection in sample 121
+Sw out = 6
+Hw out = 1
+False detection in sample 123
+Sw out = 7
+Hw out = 3
+False detection in sample 124
+Sw out = 9
+Hw out = 3
+False detection in sample 125
+Sw out = 0
+Hw out = 3
+False detection in sample 126
+Sw out = 7
+Hw out = 3
+False detection in sample 133
+Sw out = 0
+Hw out = 3
+False detection in sample 136
+Sw out = 4
+Hw out = 0
+False detection in sample 139
+Sw out = 6
+Hw out = 1
+False detection in sample 140
+Sw out = 7
+Hw out = 9
+False detection in sample 144
+Sw out = 8
+Hw out = 9
+False detection in sample 146
+Sw out = 2
+Hw out = 3
+False detection in sample 147
+Sw out = 2
+Hw out = 3
+False detection in sample 149
+Sw out = 9
+Hw out = 3
+False detection in sample 151
+Sw out = 5
+Hw out = 0
+False detection in sample 153
+Sw out = 6
+Hw out = 2
+False detection in sample 156
+Sw out = 0
+Hw out = 9
+False detection in sample 157
+Sw out = 4
+Hw out = 5
+False detection in sample 159
+Sw out = 4
+Hw out = 2
+False detection in sample 166
+Sw out = 5
+Hw out = 3
+False detection in sample 167
+Sw out = 4
+Hw out = 5
+False detection in sample 169
+Sw out = 4
+Hw out = 5
+False detection in sample 170
+Sw out = 7
+Hw out = 3
+False detection in sample 171
+Sw out = 2
+Hw out = 3
+False detection in sample 172
+Sw out = 7
+Hw out = 1
+False detection in sample 175
+Sw out = 8
+Hw out = 9
+False detection in sample 177
+Sw out = 5
+Hw out = 3
+False detection in sample 182
+Sw out = 0
+Hw out = 3
+False detection in sample 183
+Sw out = 8
+Hw out = 3
+False detection in sample 184
+Sw out = 9
+Hw out = 6
+False detection in sample 185
+Sw out = 5
+Hw out = 3
+False detection in sample 187
+Sw out = 9
+Hw out = 3
+False detection in sample 193
+Sw out = 0
+Hw out = 3
+False detection in sample 194
+Sw out = 3
+Hw out = 1
+False detection in sample 195
+Sw out = 2
+Hw out = 3
+False detection in sample 199
+Sw out = 9
+Hw out = 5
+False detection in sample 206
+Sw out = 5
+Hw out = 3
+False detection in sample 207
+Sw out = 2
+Hw out = 3
+False detection in sample 208
+Sw out = 9
+Hw out = 4
+False detection in sample 209
+Sw out = 4
+Hw out = 3
+False detection in sample 210
+Sw out = 5
+Hw out = 1
+False detection in sample 211
+Sw out = 9
+Hw out = 3
+False detection in sample 212
+Sw out = 6
+Hw out = 5
+False detection in sample 217
+Sw out = 2
+Hw out = 3
+False detection in sample 221
+Sw out = 2
+Hw out = 3
+False detection in sample 222
+Sw out = 7
+Hw out = 3
+False detection in sample 223
+Sw out = 2
+Hw out = 3
+False detection in sample 225
+Sw out = 4
+Hw out = 1
+False detection in sample 227
+Sw out = 7
+Hw out = 1
+False detection in sample 229
+Sw out = 8
+Hw out = 9
+False detection in sample 233
+Sw out = 7
+Hw out = 3
+False detection in sample 234
+Sw out = 9
+Hw out = 3
+False detection in sample 235
+Sw out = 4
+Hw out = 5
+False detection in sample 238
+Sw out = 9
+Hw out = 3
+False detection in sample 241
+Sw out = 8
+Hw out = 9
+False detection in sample 242
+Sw out = 7
+Hw out = 3
+False detection in sample 243
+Sw out = 2
+Hw out = 3
+False detection in sample 244
+Sw out = 0
+Hw out = 3
+False detection in sample 246
+Sw out = 4
+Hw out = 2
+False detection in sample 247
+Sw out = 2
+Hw out = 3
+False detection in sample 249
+Total number of false detections = 117
+<error>0.468000
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+INFO: [HLS 200-111] Finished Command csim_design CPU user time: 238.96 seconds. CPU system time: 1.08 seconds. Elapsed time: 244.73 seconds; current allocated memory: 0.000 MB.
+INFO: [HLS 200-112] Total CPU user time: 241.05 seconds. Total CPU system time: 1.31 seconds. Total elapsed time: 248.14 seconds; peak allocated memory: 304.348 MB.
+INFO: [Common 17-206] Exiting vitis_hls at Wed Mar  6 09:44:44 2024...
+Sw out = 9
+Hw out = 3
+False detection in sample 1
+Sw out = 5
+Hw out = 3
+False detection in sample 2
+Sw out = 2
+Hw out = 3
+False detection in sample 3
+Sw out = 6
+Hw out = 5
+False detection in sample 8
+Sw out = 5
+Hw out = 3
+False detection in sample 9
+Sw out = 7
+Hw out = 3
+False detection in sample 10
+Sw out = 4
+Hw out = 1
+False detection in sample 11
+Sw out = 2
+Hw out = 3
+False detection in sample 13
+Sw out = 2
+Hw out = 3
+False detection in sample 16
+Sw out = 8
+Hw out = 3
+False detection in sample 20
+Sw out = 9
+Hw out = 3
+False detection in sample 21
+Sw out = 8
+Hw out = 3
+False detection in sample 27
+Sw out = 4
+Hw out = 0
+False detection in sample 32
+Sw out = 4
+Hw out = 6
+False detection in sample 33
+Sw out = 4
+Hw out = 5
+False detection in sample 35
+Sw out = 2
+Hw out = 1
+False detection in sample 36
+Sw out = 8
+Hw out = 1
+False detection in sample 38
+Sw out = 2
+Hw out = 3
+False detection in sample 39
+Sw out = 4
+Hw out = 5
+False detection in sample 41
+Sw out = 8
+Hw out = 1
+False detection in sample 42
+Sw out = 8
+Hw out = 2
+False detection in sample 43
+Sw out = 0
+Hw out = 3
+False detection in sample 45
+Sw out = 2
+Hw out = 3
+False detection in sample 49
+Sw out = 7
+Hw out = 3
+False detection in sample 50
+Sw out = 7
+Hw out = 3
+False detection in sample 51
+Sw out = 8
+Hw out = 6
+False detection in sample 53
+Sw out = 4
+Hw out = 0
+False detection in sample 55
+Sw out = 4
+Hw out = 5
+False detection in sample 56
+Sw out = 7
+Hw out = 3
+False detection in sample 57
+Sw out = 0
+Hw out = 3
+False detection in sample 61
+Sw out = 9
+Hw out = 3
+False detection in sample 62
+Sw out = 8
+Hw out = 3
+False detection in sample 63
+Sw out = 0
+Hw out = 3
+False detection in sample 64
+Sw out = 4
+Hw out = 9
+False detection in sample 65
+Sw out = 6
+Hw out = 2
+False detection in sample 66
+Sw out = 0
+Hw out = 3
+False detection in sample 67
+Sw out = 3
+Hw out = 5
+False detection in sample 69
+Sw out = 4
+Hw out = 9
+False detection in sample 71
+Sw out = 3
+Hw out = 2
+False detection in sample 78
+Sw out = 7
+Hw out = 3
+False detection in sample 79
+Sw out = 0
+Hw out = 3
+False detection in sample 81
+Sw out = 8
+Hw out = 3
+False detection in sample 82
+Sw out = 2
+Hw out = 3
+False detection in sample 83
+Sw out = 7
+Hw out = 3
+False detection in sample 85
+Sw out = 4
+Hw out = 5
+False detection in sample 89
+Sw out = 8
+Hw out = 0
+False detection in sample 91
+Sw out = 9
+Hw out = 8
+False detection in sample 93
+Sw out = 8
+Hw out = 3
+False detection in sample 96
+Sw out = 9
+Hw out = 3
+False detection in sample 99
+Sw out = 6
+Hw out = 5
+False detection in sample 100
+Sw out = 8
+Hw out = 2
+False detection in sample 101
+Sw out = 8
+Hw out = 3
+False detection in sample 103
+Sw out = 7
+Hw out = 3
+False detection in sample 105
+Sw out = 8
+Hw out = 3
+False detection in sample 106
+Sw out = 0
+Hw out = 3
+False detection in sample 108
+Sw out = 2
+Hw out = 3
+False detection in sample 109
+Sw out = 4
+Hw out = 1
+False detection in sample 110
+Sw out = 2
+Hw out = 3
+False detection in sample 113
+Sw out = 9
+Hw out = 3
+False detection in sample 116
+Sw out = 7
+Hw out = 3
+False detection in sample 117
+Sw out = 8
+Hw out = 9
+False detection in sample 121
+Sw out = 4
+Hw out = 3
+False detection in sample 122
+Sw out = 7
+Hw out = 3
+False detection in sample 126
+Sw out = 2
+Hw out = 3
+False detection in sample 129
+Sw out = 9
+Hw out = 3
+False detection in sample 130
+Sw out = 8
+Hw out = 9
+False detection in sample 131
+Sw out = 2
+Hw out = 3
+False detection in sample 132
+Sw out = 9
+Hw out = 3
+False detection in sample 134
+Sw out = 8
+Hw out = 3
+False detection in sample 141
+Sw out = 0
+Hw out = 5
+False detection in sample 142
+Sw out = 2
+Hw out = 3
+False detection in sample 143
+Sw out = 2
+Hw out = 1
+False detection in sample 146
+Sw out = 7
+Hw out = 3
+False detection in sample 149
+Sw out = 6
+Hw out = 5
+False detection in sample 150
+Sw out = 2
+Hw out = 1
+False detection in sample 153
+Sw out = 8
+Hw out = 3
+False detection in sample 155
+Sw out = 7
+Hw out = 4
+False detection in sample 158
+Sw out = 2
+Hw out = 1
+False detection in sample 159
+Sw out = 4
+Hw out = 2
+False detection in sample 160
+Sw out = 9
+Hw out = 3
+False detection in sample 162
+Sw out = 8
+Hw out = 3
+False detection in sample 164
+Sw out = 7
+Hw out = 3
+False detection in sample 166
+Sw out = 7
+Hw out = 1
+False detection in sample 167
+Sw out = 4
+Hw out = 5
+False detection in sample 168
+Sw out = 9
+Hw out = 0
+False detection in sample 171
+Sw out = 5
+Hw out = 3
+False detection in sample 174
+Sw out = 7
+Hw out = 3
+False detection in sample 176
+Sw out = 9
+Hw out = 3
+False detection in sample 178
+Sw out = 7
+Hw out = 3
+False detection in sample 179
+Sw out = 9
+Hw out = 3
+False detection in sample 181
+Sw out = 7
+Hw out = 3
+False detection in sample 184
+Sw out = 6
+Hw out = 0
+False detection in sample 188
+Sw out = 7
+Hw out = 1
+False detection in sample 189
+Sw out = 2
+Hw out = 3
+False detection in sample 190
+Sw out = 8
+Hw out = 3
+False detection in sample 191
+Sw out = 5
+Hw out = 1
+False detection in sample 192
+Sw out = 4
+Hw out = 5
+False detection in sample 197
+Sw out = 7
+Hw out = 3
+False detection in sample 202
+Sw out = 7
+Hw out = 3
+False detection in sample 203
+Sw out = 0
+Hw out = 3
+False detection in sample 204
+Sw out = 7
+Hw out = 3
+False detection in sample 205
+Sw out = 9
+Hw out = 3
+False detection in sample 206
+Sw out = 4
+Hw out = 9
+False detection in sample 207
+Sw out = 4
+Hw out = 5
+False detection in sample 208
+Sw out = 8
+Hw out = 3
+False detection in sample 209
+Sw out = 5
+Hw out = 3
+False detection in sample 210
+Sw out = 4
+Hw out = 5
+False detection in sample 212
+Sw out = 0
+Hw out = 3
+False detection in sample 213
+Sw out = 8
+Hw out = 3
+False detection in sample 214
+Sw out = 2
+Hw out = 3
+False detection in sample 215
+Sw out = 0
+Hw out = 3
+False detection in sample 217
+Sw out = 8
+Hw out = 3
+False detection in sample 218
+Sw out = 4
+Hw out = 6
+False detection in sample 219
+Sw out = 5
+Hw out = 6
+False detection in sample 220
+Sw out = 0
+Hw out = 3
+False detection in sample 221
+Sw out = 4
+Hw out = 5
+False detection in sample 222
+Sw out = 6
+Hw out = 1
+False detection in sample 224
+Sw out = 7
+Hw out = 3
+False detection in sample 226
+Sw out = 2
+Hw out = 3
+False detection in sample 228
+Sw out = 2
+Hw out = 3
+False detection in sample 231
+Sw out = 9
+Hw out = 3
+False detection in sample 233
+Sw out = 4
+Hw out = 3
+False detection in sample 236
+Sw out = 2
+Hw out = 3
+False detection in sample 238
+Sw out = 4
+Hw out = 9
+False detection in sample 240
+Sw out = 2
+Hw out = 3
+False detection in sample 241
+Sw out = 0
+Hw out = 3
+False detection in sample 242
+Sw out = 2
+Hw out = 3
+False detection in sample 244
+Sw out = 4
+Hw out = 5
+False detection in sample 248
+Total number of false detections = 128
+<error>0.512000
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+INFO: [HLS 200-111] Finished Command csim_design CPU user time: 238.79 seconds. CPU system time: 1.13 seconds. Elapsed time: 244.88 seconds; current allocated memory: 0.000 MB.
+INFO: [HLS 200-112] Total CPU user time: 240.95 seconds. Total CPU system time: 1.37 seconds. Total elapsed time: 248.26 seconds; peak allocated memory: 304.348 MB.
+INFO: [Common 17-206] Exiting vitis_hls at Wed Mar  6 09:44:44 2024...
+
+
+****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2023.2 (64-bit)
+  **** SW Build 4023990 on Oct 11 2023
+  **** IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+  **** SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source /tools/Xilinx/Vitis_HLS/2023.2/scripts/vitis_hls/hls.tcl -notrace
+INFO: [HLS 200-10] Running '/tools/Xilinx/Vitis_HLS/2023.2/bin/unwrapped/lnx64.o/vitis_hls'
+INFO: [HLS 200-10] For user 'ilacqua' on host 'tgr-spearmint' (Linux_x86_64 version 4.14.0-1.el7.elrepo.x86_64) on Wed Mar 06 09:44:46 UTC 2024
+INFO: [HLS 200-10] On os Ubuntu 18.04.6 LTS
+INFO: [HLS 200-10] In directory '/home/ilacqua/spearmint/examples/Lenet5_Example'
+INFO: [HLS 200-2053] The vitis_hls executable is being deprecated. Consider using vitis-run --mode hls --tcl
+Sourcing Tcl script './synt_scripts/synt_script.tcl'
+INFO: [HLS 200-1510] Running: open_project lenet5_project 
+INFO: [HLS 200-10] Opening project '/home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project'.
+INFO: [HLS 200-1510] Running: set_top top_nnet 
+INFO: [HLS 200-1510] Running: add_files ../hls_src/top_nnet.cpp 
+INFO: [HLS 200-10] Adding design file '../hls_src/top_nnet.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files -tb ../hls_src/myproject_tb.cpp 
+INFO: [HLS 200-10] Adding test bench file '../hls_src/myproject_tb.cpp' to the project
+INFO: [HLS 200-1510] Running: open_solution solution1 
+INFO: [HLS 200-10] Opening solution '/home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project/solution1'.
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 16.355ns.
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg484-1'
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1464] Running solution command: config_interface -m_axi_latency=0
+INFO: [HLS 200-1510] Running: set_part xc7z020clg484-1 
+INFO: [HLS 200-1510] Running: create_clock -period 16.35546875 -name default 
+INFO: [HLS 200-1510] Running: csynth_design 
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 0.07 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.09 seconds; current allocated memory: 301.605 MB.
+INFO: [HLS 200-10] Analyzing design file '../hls_src/top_nnet.cpp' ... 
+WARNING: [HLS 207-5583] '#pragma HLS unroll' can only be applied inside loop body (../hls_src/nnet_utils/nnet_dense.h:58:9)
+WARNING: [HLS 214-113] Either use an argument of the function or declare the variable inside the dataflow loop body (../hls_src/top_nnet.cpp:198:73)
+Resolution: For help on HLS 214-113 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=214-113.html
+WARNING: [HLS 214-113] Either use an argument of the function or declare the variable inside the dataflow loop body (../hls_src/top_nnet.cpp:198:81)
+Resolution: For help on HLS 214-113 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=214-113.html
+WARNING: [HLS 214-113] Either use an argument of the function or declare the variable inside the dataflow loop body (../hls_src/top_nnet.cpp:202:79)
+Resolution: For help on HLS 214-113 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=214-113.html
+WARNING: [HLS 214-113] Either use an argument of the function or declare the variable inside the dataflow loop body (../hls_src/top_nnet.cpp:202:86)
+Resolution: For help on HLS 214-113 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=214-113.html
+WARNING: [HLS 214-113] Either use an argument of the function or declare the variable inside the dataflow loop body (../hls_src/top_nnet.cpp:203:74)
+Resolution: For help on HLS 214-113 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=214-113.html
+WARNING: [HLS 214-113] Either use an argument of the function or declare the variable inside the dataflow loop body (../hls_src/top_nnet.cpp:203:81)
+Resolution: For help on HLS 214-113 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=214-113.html
+WARNING: [HLS 214-113] Either use an argument of the function or declare the variable inside the dataflow loop body (../hls_src/top_nnet.cpp:204:74)
+Resolution: For help on HLS 214-113 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=214-113.html
+WARNING: [HLS 214-113] Either use an argument of the function or declare the variable inside the dataflow loop body (../hls_src/top_nnet.cpp:204:81)
+Resolution: For help on HLS 214-113 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=214-113.html
+WARNING: [HLS 214-114] Since the only kind of statements allowed in a canonical dataflow region are variable declarations and function calls, the compiler may not be able to correctly handle the region (../hls_src/top_nnet.cpp:168:9)
+Resolution: For help on HLS 214-114 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=214-114.html
+WARNING: [HLS 214-169] There are a total of 4 such instances of non-canonical statements in the dataflow region (../hls_src/top_nnet.cpp:168:9)
+Resolution: For help on HLS 214-169 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=214-169.html
+WARNING: [HLS 200-471] Dataflow form checks found 10 issue(s) in file ../hls_src/top_nnet.cpp
+Resolution: For help on HLS 200-471 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-471.html
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 30.71 seconds. CPU system time: 1.21 seconds. Elapsed time: 33.57 seconds; current allocated memory: 306.711 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+WARNING: [HLS 200-1995] There were 202,425 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details: /home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 3,324 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details: /home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,759 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details: /home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,609 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details: /home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,537 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details: /home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,741 instructions in the design after the 'Array/Struct (step 1)' phase of compilation. See the Design Size Report for more details: /home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,548 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details: /home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,548 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details: /home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,548 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details: /home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,573 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details: /home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,542 instructions in the design after the 'Performance (step 1)' phase of compilation. See the Design Size Report for more details: /home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 8,585 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details: /home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 8,585 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details: /home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 8,585 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details: /home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 8,544 instructions in the design after the 'HW Transforms' phase of compilation. See the Design Size Report for more details: /home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 8,649 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details: /home/ilacqua/spearmint/examples/Lenet5_Example/projects/lenet5_project/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_253_11' is marked as complete unroll implied by the pipeline pragma (/tools/Xilinx/Vitis_HLS/2023.2/common/technology/autopilot/etc/hls_exp_apfixed.h:253:36)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_249_10' is marked as complete unroll implied by the pipeline pragma (/tools/Xilinx/Vitis_HLS/2023.2/common/technology/autopilot/etc/hls_exp_apfixed.h:249:36)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_243_9' is marked as complete unroll implied by the pipeline pragma (/tools/Xilinx/Vitis_HLS/2023.2/common/technology/autopilot/etc/hls_exp_apfixed.h:243:31)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_178_8' is marked as complete unroll implied by the pipeline pragma (/tools/Xilinx/Vitis_HLS/2023.2/common/technology/autopilot/etc/hls_exp_apfixed.h:178:35)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_170_7' is marked as complete unroll implied by the pipeline pragma (/tools/Xilinx/Vitis_HLS/2023.2/common/technology/autopilot/etc/hls_exp_apfixed.h:170:27)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_66_1' is marked as complete unroll implied by the pipeline pragma (../hls_src/nnet_utils/nnet_conv2d.h:66:25)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_253_11' (/tools/Xilinx/Vitis_HLS/2023.2/common/technology/autopilot/etc/hls_exp_apfixed.h:253:36) in function 'exp_reduce::exp<19, 9>' completely with a factor of 19 (/tools/Xilinx/Vitis_HLS/2023.2/common/technology/autopilot/etc/hls_exp_apfixed.h:14:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_249_10' (/tools/Xilinx/Vitis_HLS/2023.2/common/technology/autopilot/etc/hls_exp_apfixed.h:249:36) in function 'exp_reduce::exp<19, 9>' completely with a factor of 3 (/tools/Xilinx/Vitis_HLS/2023.2/common/technology/autopilot/etc/hls_exp_apfixed.h:14:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_243_9' (/tools/Xilinx/Vitis_HLS/2023.2/common/technology/autopilot/etc/hls_exp_apfixed.h:243:31) in function 'exp_reduce::exp<19, 9>' completely with a factor of 3 (/tools/Xilinx/Vitis_HLS/2023.2/common/technology/autopilot/etc/hls_exp_apfixed.h:14:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_178_8' (/tools/Xilinx/Vitis_HLS/2023.2/common/technology/autopilot/etc/hls_exp_apfixed.h:178:35) in function 'exp_reduce::exp<19, 9>' completely with a factor of 22 (/tools/Xilinx/Vitis_HLS/2023.2/common/technology/autopilot/etc/hls_exp_apfixed.h:14:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_170_7' (/tools/Xilinx/Vitis_HLS/2023.2/common/technology/autopilot/etc/hls_exp_apfixed.h:170:27) in function 'exp_reduce::exp<19, 9>' completely with a factor of 8 (/tools/Xilinx/Vitis_HLS/2023.2/common/technology/autopilot/etc/hls_exp_apfixed.h:14:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_66_1' (../hls_src/nnet_utils/nnet_conv2d.h:66:25) in function 'nnet::conv_2d<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_cv2>' completely with a factor of 1 (../hls_src/nnet_utils/nnet_conv2d.h:37:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_79_2' (../hls_src/nnet_utils/nnet_conv2d.h:79:22) in function 'nnet::conv_2d<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_cv2>' completely with a factor of 1 (../hls_src/nnet_utils/nnet_conv2d.h:37:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_66_1' (../hls_src/nnet_utils/nnet_conv2d.h:66:25) in function 'nnet::conv_2d<ap_ufixed<8, 1, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_cv1>' completely with a factor of 8 (../hls_src/nnet_utils/nnet_conv2d.h:37:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_79_2' (../hls_src/nnet_utils/nnet_conv2d.h:79:22) in function 'nnet::conv_2d<ap_ufixed<8, 1, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_cv1>' completely with a factor of 8 (../hls_src/nnet_utils/nnet_conv2d.h:37:0)
+INFO: [HLS 214-178] Inlining function 'ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0> nnet::pool_op<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, 4>(ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>*)' into 'void nnet::max_pooling<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_pooling1>(ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>*, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>*)' (../hls_src/nnet_utils/nnet_pooling.h:29:0)
+INFO: [HLS 214-178] Inlining function 'ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0> nnet::pool_op<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, 4>(ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>*)' into 'void nnet::max_pooling<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_pooling2>(ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>*, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>*)' (../hls_src/nnet_utils/nnet_pooling.h:29:0)
+INFO: [HLS 214-248] Applying array_partition to 'bt_cv1': Cyclic partitioning with factor 8 on dimension 1. (../hls_src/weights_arrays/b_cv1.h:14:0)
+INFO: [HLS 214-248] Applying array_partition to 'wt_cv1': Cyclic partitioning with factor 8 on dimension 1. (../hls_src/weights_arrays/w_cv1.h:12:0)
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_21_1> at ../hls_src/nnet_utils/nnet_pooling.h:21:20 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< Bias_init> at ../hls_src/nnet_utils/nnet_conv2d.h:52:12 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< ConvFilt> at ../hls_src/nnet_utils/nnet_conv2d.h:58:13 
+INFO: [HLS 214-291] Loop 'ConvFiltHeight' is marked as complete unroll implied by the pipeline pragma (../hls_src/nnet_utils/nnet_conv2d.h:59:20)
+INFO: [HLS 214-291] Loop 'ConvFiltWidth' is marked as complete unroll implied by the pipeline pragma (../hls_src/nnet_utils/nnet_conv2d.h:60:20)
+INFO: [HLS 214-186] Unrolling loop 'ConvFiltHeight' (../hls_src/nnet_utils/nnet_conv2d.h:59:20) in function 'nnet::conv_2d<ap_ufixed<8, 1, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_cv1>' completely with a factor of 5 (../hls_src/nnet_utils/nnet_conv2d.h:37:0)
+INFO: [HLS 214-186] Unrolling loop 'ConvFiltWidth' (../hls_src/nnet_utils/nnet_conv2d.h:60:20) in function 'nnet::conv_2d<ap_ufixed<8, 1, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_cv1>' completely with a factor of 5 (../hls_src/nnet_utils/nnet_conv2d.h:37:0)
+INFO: [HLS 214-115] Multiple burst reads of length 5 and bit width 8 has been inferred on bundle 'gmem0'. These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings. (../hls_src/nnet_utils/nnet_conv2d.h:60:20)
+INFO: [HLS 214-115] Multiple burst reads of length 17 and bit width 8 in loop 'Bias_init'(../hls_src/nnet_utils/nnet_conv2d.h:52:12) has been inferred on bundle 'gmem2'. These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings. (../hls_src/nnet_utils/nnet_conv2d.h:52:12)
+INFO: [HLS 214-115] Multiple burst writes of length 10 and bit width 8 in loop 'VITIS_LOOP_83_1'(../hls_src/nnet_utils/nnet_dense.h:83:23) has been inferred on bundle 'gmem0'. These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings. (../hls_src/nnet_utils/nnet_dense.h:83:23)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 8.1 seconds. CPU system time: 0.53 seconds. Elapsed time: 14.93 seconds; current allocated memory: 308.055 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0 seconds; current allocated memory: 308.055 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0.22 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.24 seconds; current allocated memory: 319.008 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0.2 seconds. CPU system time: 0 seconds. Elapsed time: 0.21 seconds; current allocated memory: 321.129 MB.
+INFO: [XFORM 203-712] Applying dataflow to function 'top_nnet' (../hls_src/top_nnet.cpp:28:1), detected/extracted 8 process function(s): 
+	 'entry_proc'
+	 'nnet::conv_2d<ap_ufixed<8, 1, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_cv1>'
+	 'nnet::max_pooling<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_pooling1>'
+	 'nnet::conv_2d<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_cv2>'
+	 'nnet::max_pooling<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_pooling2>'
+	 'nnet::dense<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_dense1>'
+	 'nnet::dense<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_dense2>'
+	 'nnet::dense<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_ufixed<8, 1, (ap_q_mode)5, (ap_o_mode)0, 0>, config_dense3>'.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (/tools/Xilinx/Vitis_HLS/2023.2/common/technology/autopilot/etc/hls_exp_apfixed.h:163:31) to (/tools/Xilinx/Vitis_HLS/2023.2/common/technology/autopilot/etc/hls_exp_apfixed.h:927:1) in function 'exp_reduce::exp<19, 9>'... converting 5 basic blocks.
+INFO: [XFORM 203-11] Balancing expressions in function 'nnet::conv_2d<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_cv2>' (../hls_src/nnet_utils/nnet_conv2d.h:40:16)...4 expression(s) balanced.
+INFO: [XFORM 203-11] Balancing expressions in function 'exp_reduce::exp<19, 9>' (/tools/Xilinx/Vitis_HLS/2023.2/common/technology/autopilot/etc/hls_exp_apfixed.h:163:1)...5 expression(s) balanced.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0.88 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.94 seconds; current allocated memory: 349.984 MB.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_48_4'(../hls_src/nnet_utils/nnet_pooling.h:48:24) and 'VITIS_LOOP_50_5'(../hls_src/nnet_utils/nnet_pooling.h:50:25) in function 'nnet::max_pooling<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_pooling2>' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_48_4'(../hls_src/nnet_utils/nnet_pooling.h:48:24) and 'VITIS_LOOP_50_5'(../hls_src/nnet_utils/nnet_pooling.h:50:25) in function 'nnet::max_pooling<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_pooling1>' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'Product2'(../hls_src/nnet_utils/nnet_dense.h:53:15) and 'Product1'(../hls_src/nnet_utils/nnet_dense.h:55:16) in function 'nnet::dense<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_ufixed<8, 1, (ap_q_mode)5, (ap_o_mode)0, 0>, config_dense3>' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'Product2'(../hls_src/nnet_utils/nnet_dense.h:53:15) and 'Product1'(../hls_src/nnet_utils/nnet_dense.h:55:16) in function 'nnet::dense<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_dense2>' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'Product2'(../hls_src/nnet_utils/nnet_dense.h:53:15) and 'Product1'(../hls_src/nnet_utils/nnet_dense.h:55:16) in function 'nnet::dense<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_dense1>' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'ConvOutWidth'(../hls_src/nnet_utils/nnet_conv2d.h:57:22) and 'ConvFilt'(../hls_src/nnet_utils/nnet_conv2d.h:58:13) in function 'nnet::conv_2d<ap_ufixed<8, 1, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_cv1>' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'ConvOutHeight'(../hls_src/nnet_utils/nnet_conv2d.h:56:19) and 'ConvOutWidth'(../hls_src/nnet_utils/nnet_conv2d.h:57:22) in function 'nnet::conv_2d<ap_ufixed<8, 1, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_cv1>' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'ConvFiltWidth'(../hls_src/nnet_utils/nnet_conv2d.h:60:20) and 'ConvChan'(../hls_src/nnet_utils/nnet_conv2d.h:61:16) in function 'nnet::conv_2d<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_cv2>' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'ConvFiltHeight'(../hls_src/nnet_utils/nnet_conv2d.h:59:20) and 'ConvFiltWidth'(../hls_src/nnet_utils/nnet_conv2d.h:60:20) in function 'nnet::conv_2d<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_cv2>' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'ConvFilt'(../hls_src/nnet_utils/nnet_conv2d.h:58:13) and 'ConvFiltHeight'(../hls_src/nnet_utils/nnet_conv2d.h:59:20) in function 'nnet::conv_2d<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_cv2>' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'ConvOutWidth'(../hls_src/nnet_utils/nnet_conv2d.h:57:22) and 'ConvFilt'(../hls_src/nnet_utils/nnet_conv2d.h:58:13) in function 'nnet::conv_2d<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_cv2>' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'ConvOutHeight'(../hls_src/nnet_utils/nnet_conv2d.h:56:19) and 'ConvOutWidth'(../hls_src/nnet_utils/nnet_conv2d.h:57:22) in function 'nnet::conv_2d<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_cv2>' into perfectly nested loops.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_48_4' (../hls_src/nnet_utils/nnet_pooling.h:48:24) in function 'nnet::max_pooling<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_pooling2>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_41_2' (../hls_src/nnet_utils/nnet_pooling.h:41:22) in function 'nnet::max_pooling<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_pooling2>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_39_1' (../hls_src/nnet_utils/nnet_pooling.h:39:21) in function 'nnet::max_pooling<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_pooling2>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_48_4' (../hls_src/nnet_utils/nnet_pooling.h:48:24) in function 'nnet::max_pooling<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_pooling1>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_41_2' (../hls_src/nnet_utils/nnet_pooling.h:41:22) in function 'nnet::max_pooling<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_pooling1>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_39_1' (../hls_src/nnet_utils/nnet_pooling.h:39:21) in function 'nnet::max_pooling<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_pooling1>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'Product2' (../hls_src/nnet_utils/nnet_dense.h:53:15) in function 'nnet::dense<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_ufixed<8, 1, (ap_q_mode)5, (ap_o_mode)0, 0>, config_dense3>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'Product2' (../hls_src/nnet_utils/nnet_dense.h:53:15) in function 'nnet::dense<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_dense2>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'Product2' (../hls_src/nnet_utils/nnet_dense.h:53:15) in function 'nnet::dense<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_dense1>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'ConvOutWidth' (../hls_src/nnet_utils/nnet_conv2d.h:57:22) in function 'nnet::conv_2d<ap_ufixed<8, 1, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_cv1>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'ConvOutHeight' (../hls_src/nnet_utils/nnet_conv2d.h:56:19) in function 'nnet::conv_2d<ap_ufixed<8, 1, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_cv1>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'ConvFiltWidth' (../hls_src/nnet_utils/nnet_conv2d.h:60:20) in function 'nnet::conv_2d<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_cv2>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'ConvFiltHeight' (../hls_src/nnet_utils/nnet_conv2d.h:59:20) in function 'nnet::conv_2d<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_cv2>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'ConvFilt' (../hls_src/nnet_utils/nnet_conv2d.h:58:13) in function 'nnet::conv_2d<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_cv2>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'ConvOutWidth' (../hls_src/nnet_utils/nnet_conv2d.h:57:22) in function 'nnet::conv_2d<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_cv2>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'ConvOutHeight' (../hls_src/nnet_utils/nnet_conv2d.h:56:19) in function 'nnet::conv_2d<ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, ap_fixed<15, 8, (ap_q_mode)5, (ap_o_mode)0, 0>, config_cv2>'.
+WARNING: [HLS 200-1449] Process conv_2d<ap_fixed<15, 8, 5, 0, 0>, ap_fixed<15, 8, 5, 0, 0>, config_cv2> has both a predecessor and reads an input from its caller (see the GUI dataflow viewer). This may lead to lower throughput. Consider copying this input via a predecessor process.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0.42 seconds. CPU system time: 0.05 seconds. Elapsed time: 0.48 seconds; current allocated memory: 578.297 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'top_nnet' ...
+WARNING: [SYN 201-103] Legalizing function name 'conv_2d<ap_ufixed,ap_fixed<15,8,5,0,0>,config_cv1>_Pipeline_Bias_init' to 'conv_2d_ap_ufixed_ap_fixed_15_8_5_0_0_config_cv1_Pipeline_Bias_init'.
+WARNING: [SYN 201-103] Legalizing function name 'conv_2d<ap_ufixed<8, 1, 5, 0, 0>, ap_fixed<15, 8, 5, 0, 0>, config_cv1>' to 'conv_2d_ap_ufixed_8_1_5_0_0_ap_fixed_15_8_5_0_0_config_cv1_s'.
+WARNING: [SYN 201-103] Legalizing function name 'max_pooling_Pipeline_VITIS_LOOP_48_4_VITIS_LOOP_50_5.1' to 'max_pooling_Pipeline_VITIS_LOOP_48_4_VITIS_LOOP_50_5_1'.
+WARNING: [SYN 201-103] Legalizing function name 'max_pooling<ap_fixed,ap_fixed,config_pooling1>_Pipeline_VITIS_LOOP_21_1' to 'max_pooling_ap_fixed_ap_fixed_config_pooling1_Pipeline_VITIS_LOOP_21_1'.
+WARNING: [SYN 201-103] Legalizing function name 'max_pooling<ap_fixed<15, 8, 5, 0, 0>, ap_fixed<15, 8, 5, 0, 0>, config_pooling1>' to 'max_pooling_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_pooling1_s'.
+WARNING: [SYN 201-103] Legalizing function name 'conv_2d<ap_fixed,ap_fixed<15,8,5,0,0>,config_cv2>_Pipeline_Bias_init' to 'conv_2d_ap_fixed_ap_fixed_15_8_5_0_0_config_cv2_Pipeline_Bias_init'.
+WARNING: [SYN 201-103] Legalizing function name 'conv_2d<ap_fixed<15, 8, 5, 0, 0>, ap_fixed<15, 8, 5, 0, 0>, config_cv2>' to 'conv_2d_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_cv2_s'.
+WARNING: [SYN 201-103] Legalizing function name 'max_pooling<ap_fixed,ap_fixed,config_pooling2>_Pipeline_VITIS_LOOP_21_1' to 'max_pooling_ap_fixed_ap_fixed_config_pooling2_Pipeline_VITIS_LOOP_21_1'.
+WARNING: [SYN 201-103] Legalizing function name 'max_pooling<ap_fixed<15, 8, 5, 0, 0>, ap_fixed<15, 8, 5, 0, 0>, config_pooling2>' to 'max_pooling_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_pooling2_s'.
+WARNING: [SYN 201-103] Legalizing function name 'dense<ap_fixed,ap_fixed,config_dense1>_Pipeline_Product2_Product1' to 'dense_ap_fixed_ap_fixed_config_dense1_Pipeline_Product2_Product1'.
+WARNING: [SYN 201-103] Legalizing function name 'dense<ap_fixed,ap_fixed<15,8,5,0,0>,config_dense1>_Pipeline_Result' to 'dense_ap_fixed_ap_fixed_15_8_5_0_0_config_dense1_Pipeline_Result'.
+WARNING: [SYN 201-103] Legalizing function name 'dense<ap_fixed<15, 8, 5, 0, 0>, ap_fixed<15, 8, 5, 0, 0>, config_dense1>' to 'dense_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_dense1_s'.
+WARNING: [SYN 201-103] Legalizing function name 'dense<ap_fixed,ap_fixed,config_dense2>_Pipeline_Product2_Product1' to 'dense_ap_fixed_ap_fixed_config_dense2_Pipeline_Product2_Product1'.
+WARNING: [SYN 201-103] Legalizing function name 'dense<ap_fixed,ap_fixed<15,8,5,0,0>,config_dense2>_Pipeline_Result' to 'dense_ap_fixed_ap_fixed_15_8_5_0_0_config_dense2_Pipeline_Result'.
+WARNING: [SYN 201-103] Legalizing function name 'dense<ap_fixed<15, 8, 5, 0, 0>, ap_fixed<15, 8, 5, 0, 0>, config_dense2>' to 'dense_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_dense2_s'.
+WARNING: [SYN 201-103] Legalizing function name 'dense<ap_fixed,ap_ufixed,config_dense3>_Pipeline_Product2_Product1' to 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_Product2_Product1'.
+WARNING: [SYN 201-103] Legalizing function name 'exp<19, 9>' to 'exp_19_9_s'.
+WARNING: [SYN 201-103] Legalizing function name 'dense<ap_fixed,ap_ufixed<8,1,5,0,0>,config_dense3>_Pipeline_Result' to 'dense_ap_fixed_ap_ufixed_8_1_5_0_0_config_dense3_Pipeline_Result'.
+WARNING: [SYN 201-103] Legalizing function name 'dense<ap_fixed,ap_ufixed,config_dense3>_Pipeline_VITIS_LOOP_83_1' to 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_VITIS_LOOP_83_1'.
+WARNING: [SYN 201-103] Legalizing function name 'dense<ap_fixed<15, 8, 5, 0, 0>, ap_ufixed<8, 1, 5, 0, 0>, config_dense3>' to 'dense_ap_fixed_15_8_5_0_0_ap_ufixed_8_1_5_0_0_config_dense3_s'.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'entry_proc' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.09 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.17 seconds; current allocated memory: 579.152 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0 seconds. Elapsed time: 0.02 seconds; current allocated memory: 579.207 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_2d_ap_ufixed_ap_fixed_15_8_5_0_0_config_cv1_Pipeline_Bias_init' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'Bias_init'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'Bias_init'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.03 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 580.461 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.02 seconds; current allocated memory: 580.461 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_2d_Pipeline_ConvOutHeight_ConvOutWidth_ConvFilt' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=empty_75) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_1) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_2) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_3) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_8) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_7) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_6) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_5) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_4) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_9) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_10) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_11) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_16) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_15) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_14) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_13) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_12) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_17) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_18) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_19) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_24) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_23) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_22) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_21) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_20) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-61] Pipelining loop 'ConvOutHeight_ConvOutWidth_ConvFilt'.
+WARNING: [HLS 200-880] The II Violation in module 'conv_2d_Pipeline_ConvOutHeight_ConvOutWidth_ConvFilt' (loop 'ConvOutHeight_ConvOutWidth_ConvFilt'): Unable to enforce a carried dependence constraint (II = 1, distance = 2, offset = 1) between 'store' operation 0 bit ('tmp_addr_5_write_ln73', ../hls_src/nnet_utils/nnet_conv2d.h:73) of variable 'select_ln73_9', ../hls_src/nnet_utils/nnet_conv2d.h:73 on array 'tmp' and 'load' operation 15 bit ('empty_81', ../hls_src/nnet_utils/nnet_conv2d.h:73) on array 'tmp'.
+Resolution: For help on HLS 200-880 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-880.html
+WARNING: [HLS 200-880] The II Violation in module 'conv_2d_Pipeline_ConvOutHeight_ConvOutWidth_ConvFilt' (loop 'ConvOutHeight_ConvOutWidth_ConvFilt'): Unable to enforce a carried dependence constraint (II = 2, distance = 2, offset = 1) between 'store' operation 0 bit ('tmp_addr_5_write_ln73', ../hls_src/nnet_utils/nnet_conv2d.h:73) of variable 'select_ln73_25', ../hls_src/nnet_utils/nnet_conv2d.h:73 on array 'tmp' and 'load' operation 15 bit ('empty_81', ../hls_src/nnet_utils/nnet_conv2d.h:73) on array 'tmp'.
+Resolution: For help on HLS 200-880 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-880.html
+WARNING: [HLS 200-880] The II Violation in module 'conv_2d_Pipeline_ConvOutHeight_ConvOutWidth_ConvFilt' (loop 'ConvOutHeight_ConvOutWidth_ConvFilt'): Unable to enforce a carried dependence constraint (II = 3, distance = 2, offset = 1) between 'store' operation 0 bit ('tmp_addr_5_write_ln73', ../hls_src/nnet_utils/nnet_conv2d.h:73) of variable 'select_ln73_41', ../hls_src/nnet_utils/nnet_conv2d.h:73 on array 'tmp' and 'load' operation 15 bit ('empty_81', ../hls_src/nnet_utils/nnet_conv2d.h:73) on array 'tmp'.
+Resolution: For help on HLS 200-880 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-880.html
+WARNING: [HLS 200-880] The II Violation in module 'conv_2d_Pipeline_ConvOutHeight_ConvOutWidth_ConvFilt' (loop 'ConvOutHeight_ConvOutWidth_ConvFilt'): Unable to enforce a carried dependence constraint (II = 4, distance = 2, offset = 1) between 'store' operation 0 bit ('tmp_addr_5_write_ln73', ../hls_src/nnet_utils/nnet_conv2d.h:73) of variable 'select_ln73_41', ../hls_src/nnet_utils/nnet_conv2d.h:73 on array 'tmp' and 'load' operation 15 bit ('empty_81', ../hls_src/nnet_utils/nnet_conv2d.h:73) on array 'tmp'.
+Resolution: For help on HLS 200-880 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-880.html
+WARNING: [HLS 200-885] The II Violation in module 'conv_2d_Pipeline_ConvOutHeight_ConvOutWidth_ConvFilt' (loop 'ConvOutHeight_ConvOutWidth_ConvFilt'): Unable to schedule bus read operation ('gmem0_addr_3_read_4', ../hls_src/nnet_utils/nnet_conv2d.h:73) on port 'gmem0' (../hls_src/nnet_utils/nnet_conv2d.h:73) due to limited memory ports (II = 19). Please consider using a memory core with more ports or partitioning the array.
+Resolution: For help on HLS 200-885 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-885.html
+WARNING: [HLS 200-885] The II Violation in module 'conv_2d_Pipeline_ConvOutHeight_ConvOutWidth_ConvFilt' (loop 'ConvOutHeight_ConvOutWidth_ConvFilt'): Unable to schedule bus read operation ('gmem0_addr_4_read_3', ../hls_src/nnet_utils/nnet_conv2d.h:73) on port 'gmem0' (../hls_src/nnet_utils/nnet_conv2d.h:73) due to limited memory ports (II = 23). Please consider using a memory core with more ports or partitioning the array.
+Resolution: For help on HLS 200-885 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-885.html
+WARNING: [HLS 200-885] The II Violation in module 'conv_2d_Pipeline_ConvOutHeight_ConvOutWidth_ConvFilt' (loop 'ConvOutHeight_ConvOutWidth_ConvFilt'): Unable to schedule bus read operation ('gmem0_addr_4_read_4', ../hls_src/nnet_utils/nnet_conv2d.h:73) on port 'gmem0' (../hls_src/nnet_utils/nnet_conv2d.h:73) due to limited memory ports (II = 24). Please consider using a memory core with more ports or partitioning the array.
+Resolution: For help on HLS 200-885 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-885.html
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 25, Depth = 39, loop 'ConvOutHeight_ConvOutWidth_ConvFilt'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.62 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.66 seconds; current allocated memory: 588.039 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.12 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.14 seconds; current allocated memory: 588.039 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_2d_ap_ufixed_8_1_5_0_0_ap_fixed_15_8_5_0_0_config_cv1_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.1 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.16 seconds; current allocated memory: 588.039 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.02 seconds; current allocated memory: 588.039 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'max_pooling_Pipeline_VITIS_LOOP_48_4_VITIS_LOOP_50_5_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln56) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_48_4_VITIS_LOOP_50_5'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 5, loop 'VITIS_LOOP_48_4_VITIS_LOOP_50_5'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.07 seconds. CPU system time: 0 seconds. Elapsed time: 0.07 seconds; current allocated memory: 588.039 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.02 seconds; current allocated memory: 588.039 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'max_pooling_ap_fixed_ap_fixed_config_pooling1_Pipeline_VITIS_LOOP_21_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_21_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'VITIS_LOOP_21_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.04 seconds. CPU system time: 0 seconds. Elapsed time: 0.07 seconds; current allocated memory: 588.039 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.03 seconds. CPU system time: 0 seconds. Elapsed time: 0.04 seconds; current allocated memory: 588.039 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'max_pooling_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_pooling1_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln62) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.06 seconds. CPU system time: 0 seconds. Elapsed time: 0.07 seconds; current allocated memory: 588.270 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.03 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 588.270 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_2d_ap_fixed_ap_fixed_15_8_5_0_0_config_cv2_Pipeline_Bias_init' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'Bias_init'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 3, loop 'Bias_init'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.03 seconds. CPU system time: 0 seconds. Elapsed time: 0.04 seconds; current allocated memory: 588.734 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.02 seconds; current allocated memory: 588.734 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_2d_Pipeline_ConvOutHeight_ConvOutWidth_ConvFilt_ConvFiltHeight_ConvFiltWidt' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln81) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_4) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln73_2) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln65) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln65_1) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-61] Pipelining loop 'ConvOutHeight_ConvOutWidth_ConvFilt_ConvFiltHeight_ConvFiltWidth_ConvChan'.
+WARNING: [HLS 200-885] The II Violation in module 'conv_2d_Pipeline_ConvOutHeight_ConvOutWidth_ConvFilt_ConvFiltHeight_ConvFiltWidt' (loop 'ConvOutHeight_ConvOutWidth_ConvFilt_ConvFiltHeight_ConvFiltWidth_ConvChan'): Unable to schedule bus request operation ('gmem2_load_req', ../hls_src/nnet_utils/nnet_conv2d.h:90) on port 'gmem2' (../hls_src/nnet_utils/nnet_conv2d.h:90) due to limited memory ports (II = 1). Please consider using a memory core with more ports or partitioning the array.
+Resolution: For help on HLS 200-885 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2023.2%20English&url=ug1448-hls-guidance&resourceid=200-885.html
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 2, Depth = 19, loop 'ConvOutHeight_ConvOutWidth_ConvFilt_ConvFiltHeight_ConvFiltWidth_ConvChan'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.16 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.17 seconds; current allocated memory: 592.184 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.05 seconds. CPU system time: 0 seconds. Elapsed time: 0.05 seconds; current allocated memory: 592.184 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_2d_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_cv2_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.04 seconds. CPU system time: 0 seconds. Elapsed time: 0.05 seconds; current allocated memory: 592.184 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 592.184 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'max_pooling_Pipeline_VITIS_LOOP_48_4_VITIS_LOOP_50_5' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_48_4_VITIS_LOOP_50_5'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 3, loop 'VITIS_LOOP_48_4_VITIS_LOOP_50_5'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.04 seconds. CPU system time: 0 seconds. Elapsed time: 0.05 seconds; current allocated memory: 592.184 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.03 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 592.184 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'max_pooling_ap_fixed_ap_fixed_config_pooling2_Pipeline_VITIS_LOOP_21_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_21_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'VITIS_LOOP_21_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.03 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.04 seconds; current allocated memory: 592.184 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.03 seconds. CPU system time: 0 seconds. Elapsed time: 0.02 seconds; current allocated memory: 592.184 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'max_pooling_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_pooling2_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.06 seconds. CPU system time: 0 seconds. Elapsed time: 0.06 seconds; current allocated memory: 592.336 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.04 seconds; current allocated memory: 592.336 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'dense_ap_fixed_ap_fixed_config_dense1_Pipeline_Product2_Product1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln63) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-61] Pipelining loop 'Product2_Product1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 5, loop 'Product2_Product1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.05 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.07 seconds; current allocated memory: 593.012 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.04 seconds; current allocated memory: 593.012 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'dense_ap_fixed_ap_fixed_15_8_5_0_0_config_dense1_Pipeline_Result' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'Result'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'Result'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.05 seconds. CPU system time: 0 seconds. Elapsed time: 0.05 seconds; current allocated memory: 593.727 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 593.727 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'dense_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_dense1_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.03 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 593.727 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 593.727 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'dense_ap_fixed_ap_fixed_config_dense2_Pipeline_Product2_Product1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln62) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-61] Pipelining loop 'Product2_Product1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 6, loop 'Product2_Product1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.07 seconds. CPU system time: 0 seconds. Elapsed time: 0.08 seconds; current allocated memory: 594.188 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.03 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 594.188 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'dense_ap_fixed_ap_fixed_15_8_5_0_0_config_dense2_Pipeline_Result' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'Result'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'Result'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.04 seconds. CPU system time: 0 seconds. Elapsed time: 0.04 seconds; current allocated memory: 594.719 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.03 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 594.719 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'dense_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_dense2_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.04 seconds. CPU system time: 0 seconds. Elapsed time: 0.04 seconds; current allocated memory: 594.719 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.03 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 594.719 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_Product2_Product1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'Product2_Product1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 3, loop 'Product2_Product1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.06 seconds. CPU system time: 0 seconds. Elapsed time: 0.06 seconds; current allocated memory: 595.418 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.04 seconds. CPU system time: 0 seconds. Elapsed time: 0.04 seconds; current allocated memory: 595.418 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'exp_19_9_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining function 'exp<19, 9>'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 4, function 'exp<19, 9>'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.09 seconds. CPU system time: 0 seconds. Elapsed time: 0.09 seconds; current allocated memory: 595.945 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.04 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.04 seconds; current allocated memory: 595.945 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'dense_ap_fixed_ap_ufixed_8_1_5_0_0_config_dense3_Pipeline_Result' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'Result'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 5, loop 'Result'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.05 seconds. CPU system time: 0 seconds. Elapsed time: 0.06 seconds; current allocated memory: 596.664 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.04 seconds. CPU system time: 0 seconds. Elapsed time: 0.04 seconds; current allocated memory: 596.664 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_VITIS_LOOP_83_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_83_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 7, loop 'VITIS_LOOP_83_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.06 seconds. CPU system time: 0 seconds. Elapsed time: 0.06 seconds; current allocated memory: 597.039 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 597.039 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'dense_ap_fixed_15_8_5_0_0_ap_ufixed_8_1_5_0_0_config_dense3_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.04 seconds. CPU system time: 0 seconds. Elapsed time: 0.05 seconds; current allocated memory: 597.434 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.03 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 597.434 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'top_nnet' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.04 seconds. CPU system time: 0 seconds. Elapsed time: 0.04 seconds; current allocated memory: 598.062 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.04 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.04 seconds; current allocated memory: 598.062 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'entry_proc' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'entry_proc'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.05 seconds. CPU system time: 0 seconds. Elapsed time: 0.06 seconds; current allocated memory: 598.062 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_2d_ap_ufixed_ap_fixed_15_8_5_0_0_config_cv1_Pipeline_Bias_init' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SYN 201-210] Renamed object name 'conv_2d_ap_ufixed_ap_fixed_15_8_5_0_0_config_cv1_Pipeline_Bias_init_bt_cv1_5_ROM_AUTO_1R' to 'conv_2d_ap_ufixed_ap_fixed_15_8_5_0_0_config_cv1_Pipeline_Bias_init_bt_cv1_5_bkb' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_2d_ap_ufixed_ap_fixed_15_8_5_0_0_config_cv1_Pipeline_Bias_init_bt_cv1_6_ROM_AUTO_1R' to 'conv_2d_ap_ufixed_ap_fixed_15_8_5_0_0_config_cv1_Pipeline_Bias_init_bt_cv1_6_cud' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_2d_ap_ufixed_ap_fixed_15_8_5_0_0_config_cv1_Pipeline_Bias_init_bt_cv1_7_ROM_AUTO_1R' to 'conv_2d_ap_ufixed_ap_fixed_15_8_5_0_0_config_cv1_Pipeline_Bias_init_bt_cv1_7_dEe' due to the length limit 80
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'conv_2d_ap_ufixed_ap_fixed_15_8_5_0_0_config_cv1_Pipeline_Bias_init' pipeline 'Bias_init' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_17_3_11_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_2d_ap_ufixed_ap_fixed_15_8_5_0_0_config_cv1_Pipeline_Bias_init'.
+INFO: [RTMG 210-279] Implementing memory 'top_nnet_conv_2d_ap_ufixed_ap_fixed_15_8_5_0_0_config_cv1_Pipeline_Bias_init_bt_cv1_5_bkb' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.06 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.08 seconds; current allocated memory: 598.551 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_2d_Pipeline_ConvOutHeight_ConvOutWidth_ConvFilt' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'conv_2d_Pipeline_ConvOutHeight_ConvOutWidth_ConvFilt' pipeline 'ConvOutHeight_ConvOutWidth_ConvFilt' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_11ns_8ns_25s_26_4_1': 25 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_5ns_4ns_14ns_14_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_4ns_6ns_9_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_5ns_10ns_14_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_2d_Pipeline_ConvOutHeight_ConvOutWidth_ConvFilt'.
+INFO: [RTMG 210-279] Implementing memory 'top_nnet_conv_2d_Pipeline_ConvOutHeight_ConvOutWidth_ConvFilt_wt_cv1_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.17 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.22 seconds; current allocated memory: 605.223 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_2d_ap_ufixed_8_1_5_0_0_ap_fixed_15_8_5_0_0_config_cv1_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SYN 201-210] Renamed object name 'conv_2d_ap_ufixed_8_1_5_0_0_ap_fixed_15_8_5_0_0_config_cv1_s_bt_cv1_0_ROM_AUTO_1R' to 'conv_2d_ap_ufixed_8_1_5_0_0_ap_fixed_15_8_5_0_0_config_cv1_s_bt_cv1_0_ROM_AUTeOg' due to the length limit 80
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_2d_ap_ufixed_8_1_5_0_0_ap_fixed_15_8_5_0_0_config_cv1_s'.
+INFO: [RTMG 210-279] Implementing memory 'top_nnet_conv_2d_ap_ufixed_8_1_5_0_0_ap_fixed_15_8_5_0_0_config_cv1_s_bt_cv1_0_ROM_AUTeOg' using auto ROMs.
+INFO: [RTMG 210-278] Implementing memory 'top_nnet_conv_2d_ap_ufixed_8_1_5_0_0_ap_fixed_15_8_5_0_0_config_cv1_s_tmp_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.27 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.42 seconds; current allocated memory: 620.055 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'max_pooling_Pipeline_VITIS_LOOP_48_4_VITIS_LOOP_50_5_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'max_pooling_Pipeline_VITIS_LOOP_48_4_VITIS_LOOP_50_5_1' pipeline 'VITIS_LOOP_48_4_VITIS_LOOP_50_5' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_5ns_4ns_4ns_9_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_5ns_10ns_14_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'max_pooling_Pipeline_VITIS_LOOP_48_4_VITIS_LOOP_50_5_1'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.08 seconds. CPU system time: 0 seconds. Elapsed time: 0.15 seconds; current allocated memory: 620.055 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'max_pooling_ap_fixed_ap_fixed_config_pooling1_Pipeline_VITIS_LOOP_21_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'max_pooling_ap_fixed_ap_fixed_config_pooling1_Pipeline_VITIS_LOOP_21_1' pipeline 'VITIS_LOOP_21_1' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'max_pooling_ap_fixed_ap_fixed_config_pooling1_Pipeline_VITIS_LOOP_21_1'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.06 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.09 seconds; current allocated memory: 620.191 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'max_pooling_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_pooling1_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SYN 201-210] Renamed object name 'max_pooling_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_pooling1_s_pool_RAM_AUTO_1R1W' to 'max_pooling_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_pooling1_s_pool_RAfYi' due to the length limit 80
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_4ns_4ns_4ns_8_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_4ns_9ns_12_1_1': 2 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'max_pooling_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_pooling1_s'.
+INFO: [RTMG 210-278] Implementing memory 'top_nnet_max_pooling_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_pooling1_s_pool_RAfYi' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.07 seconds. CPU system time: 0.01 seconds. Elapsed time: 4.1 seconds; current allocated memory: 621.387 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_2d_ap_fixed_ap_fixed_15_8_5_0_0_config_cv2_Pipeline_Bias_init' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'conv_2d_ap_fixed_ap_fixed_15_8_5_0_0_config_cv2_Pipeline_Bias_init' pipeline 'Bias_init' pipeline type 'loop pipeline'
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_2d_ap_fixed_ap_fixed_15_8_5_0_0_config_cv2_Pipeline_Bias_init/m_axi_gmem2_ARVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_2d_ap_fixed_ap_fixed_15_8_5_0_0_config_cv2_Pipeline_Bias_init/m_axi_gmem2_ARADDR' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_2d_ap_fixed_ap_fixed_15_8_5_0_0_config_cv2_Pipeline_Bias_init/m_axi_gmem2_ARID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_2d_ap_fixed_ap_fixed_15_8_5_0_0_config_cv2_Pipeline_Bias_init/m_axi_gmem2_ARLEN' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_2d_ap_fixed_ap_fixed_15_8_5_0_0_config_cv2_Pipeline_Bias_init/m_axi_gmem2_ARSIZE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_2d_ap_fixed_ap_fixed_15_8_5_0_0_config_cv2_Pipeline_Bias_init/m_axi_gmem2_ARBURST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_2d_ap_fixed_ap_fixed_15_8_5_0_0_config_cv2_Pipeline_Bias_init/m_axi_gmem2_ARLOCK' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_2d_ap_fixed_ap_fixed_15_8_5_0_0_config_cv2_Pipeline_Bias_init/m_axi_gmem2_ARCACHE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_2d_ap_fixed_ap_fixed_15_8_5_0_0_config_cv2_Pipeline_Bias_init/m_axi_gmem2_ARPROT' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_2d_ap_fixed_ap_fixed_15_8_5_0_0_config_cv2_Pipeline_Bias_init/m_axi_gmem2_ARQOS' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_2d_ap_fixed_ap_fixed_15_8_5_0_0_config_cv2_Pipeline_Bias_init/m_axi_gmem2_ARREGION' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'conv_2d_ap_fixed_ap_fixed_15_8_5_0_0_config_cv2_Pipeline_Bias_init/m_axi_gmem2_ARUSER' to 0.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_2d_ap_fixed_ap_fixed_15_8_5_0_0_config_cv2_Pipeline_Bias_init'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.11 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.27 seconds; current allocated memory: 623.090 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_2d_Pipeline_ConvOutHeight_ConvOutWidth_ConvFilt_ConvFiltHeight_ConvFiltWidt' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'conv_2d_Pipeline_ConvOutHeight_ConvOutWidth_ConvFilt_ConvFiltHeight_ConvFiltWidt' pipeline 'ConvOutHeight_ConvOutWidth_ConvFilt_ConvFiltHeight_ConvFiltWidth_ConvChan' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'ama_addmuladd_4ns_3ns_4ns_4ns_8_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'ama_addmuladd_4ns_3ns_8ns_8ns_12_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_14ns_8s_21s_23_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_3ns_4ns_4ns_7_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_4ns_8ns_9ns_11_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_5ns_10ns_14_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_2d_Pipeline_ConvOutHeight_ConvOutWidth_ConvFilt_ConvFiltHeight_ConvFiltWidt'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.11 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.2 seconds; current allocated memory: 625.703 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_2d_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_cv2_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_2d_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_cv2_s'.
+INFO: [RTMG 210-278] Implementing memory 'top_nnet_conv_2d_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_cv2_s_tmp_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.14 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.15 seconds; current allocated memory: 630.684 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'max_pooling_Pipeline_VITIS_LOOP_48_4_VITIS_LOOP_50_5' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'max_pooling_Pipeline_VITIS_LOOP_48_4_VITIS_LOOP_50_5' pipeline 'VITIS_LOOP_48_4_VITIS_LOOP_50_5' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mul_4ns_9ns_11_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'max_pooling_Pipeline_VITIS_LOOP_48_4_VITIS_LOOP_50_5'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.08 seconds. CPU system time: 0 seconds. Elapsed time: 0.12 seconds; current allocated memory: 632.359 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'max_pooling_ap_fixed_ap_fixed_config_pooling2_Pipeline_VITIS_LOOP_21_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'max_pooling_ap_fixed_ap_fixed_config_pooling2_Pipeline_VITIS_LOOP_21_1' pipeline 'VITIS_LOOP_21_1' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'max_pooling_ap_fixed_ap_fixed_config_pooling2_Pipeline_VITIS_LOOP_21_1'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.07 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.12 seconds; current allocated memory: 633.160 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'max_pooling_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_pooling2_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SYN 201-210] Renamed object name 'max_pooling_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_pooling2_s_pool_RAM_AUTO_1R1W' to 'max_pooling_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_pooling2_s_pool_RAg8j' due to the length limit 80
+INFO: [RTGEN 206-100] Generating core module 'mul_3ns_8ns_9_1_1': 2 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'max_pooling_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_pooling2_s'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.07 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.14 seconds; current allocated memory: 634.656 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'dense_ap_fixed_ap_fixed_config_dense1_Pipeline_Product2_Product1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SYN 201-210] Renamed object name 'dense_ap_fixed_ap_fixed_config_dense1_Pipeline_Product2_Product1_wt_fc1_ROM_AUTO_1R' to 'dense_ap_fixed_ap_fixed_config_dense1_Pipeline_Product2_Product1_wt_fc1_ROM_Ahbi' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'dense_ap_fixed_ap_fixed_config_dense1_Pipeline_Product2_Product1_bt_fc1_ROM_AUTO_1R' to 'dense_ap_fixed_ap_fixed_config_dense1_Pipeline_Product2_Product1_bt_fc1_ROM_Aibs' due to the length limit 80
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'dense_ap_fixed_ap_fixed_config_dense1_Pipeline_Product2_Product1' pipeline 'Product2_Product1' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_14ns_11ns_26s_27_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'dense_ap_fixed_ap_fixed_config_dense1_Pipeline_Product2_Product1'.
+INFO: [RTMG 210-279] Implementing memory 'top_nnet_dense_ap_fixed_ap_fixed_config_dense1_Pipeline_Product2_Product1_wt_fc1_ROM_Ahbi' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'top_nnet_dense_ap_fixed_ap_fixed_config_dense1_Pipeline_Product2_Product1_bt_fc1_ROM_Aibs' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.14 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.17 seconds; current allocated memory: 640.793 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'dense_ap_fixed_ap_fixed_15_8_5_0_0_config_dense1_Pipeline_Result' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'dense_ap_fixed_ap_fixed_15_8_5_0_0_config_dense1_Pipeline_Result' pipeline 'Result' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'dense_ap_fixed_ap_fixed_15_8_5_0_0_config_dense1_Pipeline_Result'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.1 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.11 seconds; current allocated memory: 640.793 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'dense_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_dense1_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'dense_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_dense1_s'.
+INFO: [RTMG 210-278] Implementing memory 'top_nnet_dense_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_dense1_s_acc_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.06 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.11 seconds; current allocated memory: 640.793 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'dense_ap_fixed_ap_fixed_config_dense2_Pipeline_Product2_Product1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SYN 201-210] Renamed object name 'dense_ap_fixed_ap_fixed_config_dense2_Pipeline_Product2_Product1_wt_fc2_ROM_AUTO_1R' to 'dense_ap_fixed_ap_fixed_config_dense2_Pipeline_Product2_Product1_wt_fc2_ROM_AjbC' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'dense_ap_fixed_ap_fixed_config_dense2_Pipeline_Product2_Product1_bt_fc2_ROM_AUTO_1R' to 'dense_ap_fixed_ap_fixed_config_dense2_Pipeline_Product2_Product1_bt_fc2_ROM_AkbM' due to the length limit 80
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'dense_ap_fixed_ap_fixed_config_dense2_Pipeline_Product2_Product1' pipeline 'Product2_Product1' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_6ns_7ns_7ns_13_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_14ns_11ns_25_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'dense_ap_fixed_ap_fixed_config_dense2_Pipeline_Product2_Product1'.
+INFO: [RTMG 210-279] Implementing memory 'top_nnet_dense_ap_fixed_ap_fixed_config_dense2_Pipeline_Product2_Product1_wt_fc2_ROM_AjbC' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'top_nnet_dense_ap_fixed_ap_fixed_config_dense2_Pipeline_Product2_Product1_bt_fc2_ROM_AkbM' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.09 seconds. CPU system time: 0 seconds. Elapsed time: 0.11 seconds; current allocated memory: 640.793 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'dense_ap_fixed_ap_fixed_15_8_5_0_0_config_dense2_Pipeline_Result' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'dense_ap_fixed_ap_fixed_15_8_5_0_0_config_dense2_Pipeline_Result' pipeline 'Result' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'dense_ap_fixed_ap_fixed_15_8_5_0_0_config_dense2_Pipeline_Result'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.07 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.11 seconds; current allocated memory: 641.461 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'dense_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_dense2_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'dense_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_dense2_s'.
+INFO: [RTMG 210-278] Implementing memory 'top_nnet_dense_ap_fixed_15_8_5_0_0_ap_fixed_15_8_5_0_0_config_dense2_s_acc_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.06 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.25 seconds; current allocated memory: 643.184 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_Product2_Product1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SYN 201-210] Renamed object name 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_Product2_Product1_wt_fc3_ROM_AUTO_1R' to 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_Product2_Product1_wt_fc3_ROM_lbW' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_Product2_Product1_bt_fc3_ROM_AUTO_1R' to 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_Product2_Product1_bt_fc3_ROM_mb6' due to the length limit 80
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_Product2_Product1' pipeline 'Product2_Product1' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mul_14ns_11ns_25_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_Product2_Product1'.
+INFO: [RTMG 210-279] Implementing memory 'top_nnet_dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_Product2_Product1_wt_fc3_ROM_lbW' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'top_nnet_dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_Product2_Product1_bt_fc3_ROM_mb6' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.07 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.17 seconds; current allocated memory: 644.070 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'exp_19_9_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'exp_19_9_s' pipeline 'exp<19, 9>' pipeline type 'function pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mul_25ns_18ns_43_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_25ns_25ns_50_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'exp_19_9_s'.
+INFO: [RTMG 210-279] Implementing memory 'top_nnet_exp_19_9_s_f_x_lsb_table_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'top_nnet_exp_19_9_s_exp_x_msb_2_m_1_table_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'top_nnet_exp_19_9_s_exp_x_msb_1_table_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.11 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.16 seconds; current allocated memory: 644.980 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'dense_ap_fixed_ap_ufixed_8_1_5_0_0_config_dense3_Pipeline_Result' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'dense_ap_fixed_ap_ufixed_8_1_5_0_0_config_dense3_Pipeline_Result' pipeline 'Result' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'dense_ap_fixed_ap_ufixed_8_1_5_0_0_config_dense3_Pipeline_Result'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.08 seconds. CPU system time: 0 seconds. Elapsed time: 0.12 seconds; current allocated memory: 647.156 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_VITIS_LOOP_83_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_VITIS_LOOP_83_1' pipeline 'VITIS_LOOP_83_1' pipeline type 'loop pipeline'
+WARNING: [RTGEN 206-101] Setting dangling out port 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_VITIS_LOOP_83_1/m_axi_gmem0_AWVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_VITIS_LOOP_83_1/m_axi_gmem0_AWADDR' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_VITIS_LOOP_83_1/m_axi_gmem0_AWID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_VITIS_LOOP_83_1/m_axi_gmem0_AWLEN' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_VITIS_LOOP_83_1/m_axi_gmem0_AWSIZE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_VITIS_LOOP_83_1/m_axi_gmem0_AWBURST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_VITIS_LOOP_83_1/m_axi_gmem0_AWLOCK' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_VITIS_LOOP_83_1/m_axi_gmem0_AWCACHE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_VITIS_LOOP_83_1/m_axi_gmem0_AWPROT' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_VITIS_LOOP_83_1/m_axi_gmem0_AWQOS' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_VITIS_LOOP_83_1/m_axi_gmem0_AWREGION' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_VITIS_LOOP_83_1/m_axi_gmem0_AWUSER' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_VITIS_LOOP_83_1/m_axi_gmem0_BREADY' to 0.
+INFO: [RTGEN 206-100] Generating core module 'mul_18ns_19s_37_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'dense_ap_fixed_ap_ufixed_config_dense3_Pipeline_VITIS_LOOP_83_1'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.13 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.2 seconds; current allocated memory: 649.055 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'dense_ap_fixed_15_8_5_0_0_ap_ufixed_8_1_5_0_0_config_dense3_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'sdiv_22ns_19s_22_26_seq_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'dense_ap_fixed_15_8_5_0_0_ap_ufixed_8_1_5_0_0_config_dense3_s'.
+INFO: [RTMG 210-278] Implementing memory 'top_nnet_dense_ap_fixed_15_8_5_0_0_ap_ufixed_8_1_5_0_0_config_dense3_s_acc_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.09 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.22 seconds; current allocated memory: 650.461 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'top_nnet' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+INFO: [RTGEN 206-500] Setting interface mode on port 'top_nnet/gmem0' to 'm_axi'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'top_nnet/gmem2' to 'm_axi'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'top_nnet/conv2d_input' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'top_nnet/layer5_out' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'top_nnet/wt_cv2' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'top_nnet/bt_cv2' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'top_nnet' to 'ap_ctrl_hs'.
+INFO: [RTGEN 206-100] Bundling port 'conv2d_input', 'layer5_out', 'wt_cv2' and 'bt_cv2' to AXI-Lite port control.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'top_nnet'.
+INFO: [HLS 200-740] Implementing PIPO top_nnet_layer1_out_RAM_AUTO_1R1W using a separate memory for each block
+INFO: [RTMG 210-278] Implementing memory 'top_nnet_layer1_out_RAM_AUTO_1R1W_memcore' using auto RAMs.
+INFO: [HLS 200-741] Implementing PIPO top_nnet_layer1_out_pool_RAM_AUTO_1R1W using a single memory for all blocks
+INFO: [RTMG 210-278] Implementing memory 'top_nnet_layer1_out_pool_RAM_AUTO_1R1W_memcore' using auto RAMs.
+INFO: [HLS 200-741] Implementing PIPO top_nnet_layer2_out_RAM_AUTO_1R1W using a single memory for all blocks
+INFO: [RTMG 210-278] Implementing memory 'top_nnet_layer2_out_RAM_AUTO_1R1W_memcore' using auto RAMs.
+INFO: [HLS 200-741] Implementing PIPO top_nnet_layer2_out_pool_RAM_AUTO_1R1W using a single memory for all blocks
+INFO: [RTMG 210-278] Implementing memory 'top_nnet_layer2_out_pool_RAM_AUTO_1R1W_memcore' using auto RAMs.
+INFO: [HLS 200-741] Implementing PIPO top_nnet_layer3_out_RAM_AUTO_1R1W using a single memory for all blocks
+INFO: [RTMG 210-278] Implementing memory 'top_nnet_layer3_out_RAM_AUTO_1R1W_memcore' using auto RAMs.
+INFO: [HLS 200-741] Implementing PIPO top_nnet_layer4_out_RAM_AUTO_1R1W using a single memory for all blocks
+INFO: [RTMG 210-278] Implementing memory 'top_nnet_layer4_out_RAM_AUTO_1R1W_memcore' using auto RAMs.
+INFO: [RTMG 210-285] Implementing FIFO 'layer5_out_c_U(top_nnet_fifo_w64_d8_S)' using Shift Registers.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.19 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.58 seconds; current allocated memory: 653.148 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 0.75 seconds. CPU system time: 0.06 seconds. Elapsed time: 1.2 seconds; current allocated memory: 655.707 MB.
+INFO: [HLS 200-1603] Design has inferred MAXI bursts and missed bursts, see Vitis HLS GUI synthesis summary report for detailed information.
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 1.87 seconds. CPU system time: 0.03 seconds. Elapsed time: 2.14 seconds; current allocated memory: 671.430 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for top_nnet.
+INFO: [VLOG 209-307] Generating Verilog RTL for top_nnet.
+INFO: [HLS 200-790] **** Loop Constraint Status: All loop constraints were satisfied.
+INFO: [HLS 200-789] **** Estimated Fmax: 83.76 MHz
+INFO: [HLS 200-111] Finished Command csynth_design CPU user time: 48.69 seconds. CPU system time: 2.31 seconds. Elapsed time: 65.79 seconds; current allocated memory: 370.094 MB.
+INFO: [HLS 200-112] Total CPU user time: 50.65 seconds. Total CPU system time: 2.51 seconds. Total elapsed time: 67.87 seconds; peak allocated memory: 671.699 MB.
+INFO: [Common 17-206] Exiting vitis_hls at Wed Mar  6 09:45:53 2024...
+Got result {'DSP': 179.0, 'Latency': 14827091.856, 'FF': 99412.0, 'LUT': 40911.0, 'BRAM': 201.0, 'clk_meet': 0.008999999999998565, 'Hw_error': 6.349005205742606e+20, 'Interval': 13193180.011, 'error_meet': -37.9}
+Completed successfully in 404.82 seconds. [{'DSP': 179.0, 'Latency': 14827091.856, 'FF': 99412.0, 'LUT': 40911.0, 'BRAM': 201.0, 'clk_meet': 0.008999999999998565, 'Hw_error': 6.349005205742606e+20, 'Interval': 13193180.011, 'error_meet': -37.9}]
+('pars:', {u'USE_DATAFLOW': array([1]), u'fc1': array([63]), u'fc2': array([123]), u'CV1_UNROLL_FACTOR': array([3]), u'fixed_total': array([19, 15, 12]), u'clk': array([ 16.35546875]), u'fixed_integer': array([9, 8]), u'NumFiltConv2': array([17]), u'KernelSize': array([2]), u'ON_CHIP': array([1, 0, 1, 1, 1]), u'NumFiltConv1': array([13]), u'CV2_UNROLL_FACTOR': array([0])})

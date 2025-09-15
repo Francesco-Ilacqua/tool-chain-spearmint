@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/opt/Spearmint/spearmint/launcher.py", line 192, in <module>
+    from spearmint.utils.database.mongodb import MongoDB
+  File "/opt/Spearmint/spearmint/utils/database/mongodb.py", line 187, in <module>
+    import pymongo
+  File "/home/ilacqua/.local/lib/python2.7/site-packages/pymongo/__init__.py", line 114, in <module>
+    from pymongo.collection import ReturnDocument
+  File "/home/ilacqua/.local/lib/python2.7/site-packages/pymongo/collection.py", line 20, in <module>
+    from bson.code import Code
+  File "/home/ilacqua/.local/lib/python2.7/site-packages/bson/__init__.py", line 91, in <module>
+    from bson.decimal128 import Decimal128
+  File "/home/ilacqua/.local/lib/python2.7/site-packages/bson/decimal128.py", line 139, in <module>
+    class Decimal128(object):
+KeyboardInterrupt

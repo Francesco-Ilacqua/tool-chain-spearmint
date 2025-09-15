@@ -1,0 +1,6 @@
+LP ci_Val,LP ci_Occ,LP co_Val,LP co_Occ,LP k handw_Val,LP k handw_Occ,LP init_Val,LP init_Occ,LP q_Val,LP q_Occ,LP wb_Val,LP wb_Occ,outch_Val,outch_Occ,inch_Val,inch_Occ,FREQ_Val,FREQ_Occ
+II-1,50.0,II-1,45.24,II-0,45.24,II-1,50.0,II-0,78.57,HU,53.57,4.0,92.86,32.0,100.0,400,40.48
+II-2,46.43,II-0,29.76,II-2,29.76,HU,30.95,II-1,20.24,II-1,36.9,16.0,3.57,,,200,25.0
+II-0,3.57,HU,20.24,II-1,25.0,II-0,13.1,HU,1.19,FU,8.33,8.0,3.57,,,1000,14.29
+,,FU,4.76,,,FU,5.95,,,II-0,1.19,,,,,800,13.1
+,,,,,,,,,,,,,,,,600,7.14

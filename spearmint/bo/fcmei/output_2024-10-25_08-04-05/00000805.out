@@ -1,0 +1,63 @@
+Job launching after 0.44 seconds in submission.
+Running python job.
+Changed into dir /home/ilacqua/spearmint/examples/fcmei
+Importing fcmei.py
+Running fcmei.main()
+('\n----job_id----\n', 805, '\n---params---\n', {u'lp_k': array([1]), u'OUTCH': array([8]), u'lp_c': array([2]), u'FREQ': array([2]), u'lp_q': array([3]), u'lp_wb': array([1]), u'lp_init': array([3])}, '\n')
+generating new query
+{u'lp_k': array([1]), u'OUTCH': array([8]), u'lp_c': array([2]), u'FREQ': array([2]), u'lp_q': array([3]), u'lp_wb': array([1]), u'lp_init': array([3])}
+/home/ilacqua/spearmint/examples/fcmei/fcmei.json
+ok
+{u'catapult': {u's_cata': u'catapult_fcmei_reducedbitwidth.tcl', u'GOAL': u'latency', u'lp_k': 4, u'dc_int_rtl': 0, u'power_pro': 0, u'lp_c': 4, u'lp_wb': 4, u'lp_init': 4, u'lp_q': 4, u'CatapultFreq': 100}, u'catapult_report': {u'power_pro': None, u'main': {u'latency': {u'en_quant_tb_0': u'14316', u'en_quant_tb_1': u'14356'}, u'slack': 0.009472999999999843, u'area': 8856.3}}, u'tool_chain': {u'status': u'end', u'index': 0}, u'innovus_report': {u'Gates': 24745.0, u'TNS': 0.0, u'power': {u'total': 0.9993, u'internal': 0.2826, u'switching': 0.6374, u'leakage': 0.0794}, u'Density': 0.29527, u'Violating Paths': 0.0, u'Cells': 8642.0, u'Area': 8908.4, u'WNS': 25.109, u'All Paths': 553.0}, u'innovus': {u'inn_src': u'DC_ext', u'F_scale': 0.25, u'esw_inn': 0.2, u'netlist_inn': u'gate.dc.vhdl', u's_inn': u'dce'}, u'DC_ext': {u'esw_dce': 0.2, u's_dce': u'concat_dc_base.tcl', u'saif_en': 0, u'netlist_DCE': u'rtl.vhdl'}, u'DC_ext_report': {u'dc_slack_status': u'MET', u'power': {u'total': 0.752, u'switch': 0.233, u'internal': 0.453, u'leakage': 0.066}, u'dc_slack_value': 2.41, u'area': 9051.88813}, u'main': {u'CXX_NAME': u'fcmei_v3_reconf_reducedbitwidth', u'OUTCH': 4, u'MUL_LIST': u'casu', u'INCH': 1024, u'SRC_DIR': u'src_fcmei_v3', u'FREQ': 100}}
+ciao
+ok3
+final request
+{u'catapult': {u's_cata': u'catapult_fcmei_reducedbitwidth.tcl', u'GOAL': u'latency', u'lp_k': 4, u'dc_int_rtl': 0, u'power_pro': 0, u'lp_c': 2, u'lp_wb': 1, u'lp_init': 4, 'lp_k_handw': 1, u'lp_q': 4, u'CatapultFreq': 400}, u'catapult_report': {u'power_pro': None, u'main': {u'latency': {u'en_quant_tb_0': u'14316', u'en_quant_tb_1': u'14356'}, u'slack': 0.009472999999999843, u'area': 8856.3}}, u'tool_chain': {u'status': 'catapult_ready', u'index': 0, 'spearmint_id_number': 805, 'spearmint_id': 'fc_2024-10-02-09-46-20x805'}, u'innovus_report': {u'Gates': 24745.0, u'TNS': 0.0, u'power': {u'total': 0.9993, u'internal': 0.2826, u'switching': 0.6374, u'leakage': 0.0794}, u'Density': 0.29527, u'Violating Paths': 0.0, u'Cells': 8642.0, u'Area': 8908.4, u'WNS': 25.109, u'All Paths': 553.0}, u'innovus': {u'inn_src': u'DC_ext', u'F_scale': 0.25, u'esw_inn': 0.2, u'netlist_inn': u'gate.dc.vhdl', u's_inn': u'dce'}, u'DC_ext': {u'esw_dce': 0.2, u's_dce': u'concat_dc_base.tcl', u'saif_en': 0, u'netlist_DCE': u'rtl.vhdl'}, u'DC_ext_report': {u'dc_slack_status': u'MET', u'power': {u'total': 0.752, u'switch': 0.233, u'internal': 0.453, u'leakage': 0.066}, u'dc_slack_value': 2.41, u'area': 9051.88813}, u'main': {u'CXX_NAME': u'fcmei_v3_reconf_reducedbitwidth', u'OUTCH': 32, u'MUL_LIST': u'casu', u'INCH': 1024, u'SRC_DIR': u'src_fcmei_v3', u'FREQ': 400}}
+evaluating {u'lp_k': array([1]), u'OUTCH': array([8]), u'lp_c': array([2]), u'FREQ': array([2]), u'lp_q': array([3]), u'lp_wb': array([1]), u'lp_init': array([3])}
+----
+{u'catapult': {u's_cata': u'catapult_fcmei_reducedbitwidth.tcl', u'GOAL': u'latency', u'lp_k': 4, u'dc_int_rtl': 0, u'CatapultFreq': 400, u'lp_c': 2, u'lp_k_handw': 1, u'power_pro': 0, u'lp_init': 4, u'lp_q': 4, u'lp_wb': 1}, u'catapult_report': {u'power_pro': None, u'main': {u'latency': {u'en_quant_tb_0': u'10504', u'en_quant_tb_1': u'10739'}, u'slack': 0.012120999999999604, u'area': 37087.8}}, u'tool_chain': {u'status': u'end', u'index': 4, u'spearmint_id_number': 805, u'req_name': u'Req_fc_2024-10-02-09-46-20x805.json', u'spearmint_id': u'fc_2024-10-02-09-46-20x805', u'hash_id': u'a7619103fdf163da1ed13db301bf1693762628c54aef2eb13395d553ae71f677'}, u'innovus_report': {u'Gates': 83386.0, u'TNS': 0.0, u'power': {u'total': 4.943, u'internal': 1.999, u'switching': 2.642, u'leakage': 0.3019}, u'Density': 0.30672, u'Violating Paths': 0.0, u'Cells'Got result {'Latency': 332909.0, 'error': 1, 'Power': 4.943, 'Area': 0.0940837168}
+Completed successfully in 12164.33 seconds. [{'Latency': 332909.0, 'error': 1, 'Power': 4.943, 'Area': 0.0940837168}]
+: 28662.0, u'Area': 30019.0, u'WNS': 3.214, u'All Paths': 3524.0}, u'innovus': {u'inn_src': u'DC_ext', u'F_scale': 0.25, u'esw_inn': 0.2, u's_inn': u'dce', u'netlist_inn': u'gate.dc.vhdl'}, u'DC_ext': {u'esw_dce': 0.2, u's_dce': u'concat_dc_base.tcl', u'saif_en': 0, u'netlist_DCE': u'rtl.vhdl'}, u'DC_ext_report': {u'dc_slack_status': u'MET', u'power': {u'total': 7.992, u'switch': 1.063, u'internal': 6.7, u'leakage': 0.228}, u'dc_slack_value': 0.0, u'area': 29366.045268}, u'main': {u'CXX_NAME': u'fcmei_v3_reconf_reducedbitwidth', u'OUTCH': 32, u'MUL_LIST': u'casu', u'INCH': 1024, u'SRC_DIR': u'src_fcmei_v3', u'FREQ': 400}}
+----
+('--AREA: ', 30019.0)
+('adj area [mm^2] : ', 0.0940837168)
+('--power: ', 4.943)
+('adj power [mw]: ', 4.943)
+('lat0, lat1 : ', 10504, 10739)
+('ciaone : ', 31.0, 0.0)
+('adj latency [in ns]: ', 332909.0)
+ok4
+ok5
+ok6
+ok7
+ok8
+Traceback (most recent call last):
+  File "/opt/Spearmint/spearmint/launcher.py", line 401, in <module>
+    main()
+  File "/opt/Spearmint/spearmint/launcher.py", line 221, in main
+    launch(options.db_address, options.experiment_name, options.job_id)
+  File "/opt/Spearmint/spearmint/launcher.py", line 306, in launch
+    db.save(job, experiment_name, 'jobs', {'id' : job_id})
+  File "/opt/Spearmint/spearmint/utils/database/mongodb.py", line 224, in save
+    return dbcollection.find_and_modify(field_filters, save_doc, upsert=True)
+  File "/home/ilacqua/.local/lib/python2.7/site-packages/pymongo/collection.py", line 3786, in find_and_modify
+    write_concern.acknowledged, _find_and_modify, None
+  File "/home/ilacqua/.local/lib/python2.7/site-packages/pymongo/mongo_client.py", line 1643, in _retryable_write
+    with self._tmp_session(session) as s:
+  File "/opt/miniconda3/envs/spearmint/lib/python2.7/contextlib.py", line 17, in __enter__
+    return self.gen.next()
+  File "/home/ilacqua/.local/lib/python2.7/site-packages/pymongo/mongo_client.py", line 2040, in _tmp_session
+    s = self._ensure_session(session)
+  File "/home/ilacqua/.local/lib/python2.7/site-packages/pymongo/mongo_client.py", line 2027, in _ensure_session
+    return self.__start_session(True, causal_consistency=False)
+  File "/home/ilacqua/.local/lib/python2.7/site-packages/pymongo/mongo_client.py", line 1976, in __start_session
+    server_session = self._get_server_session()
+  File "/home/ilacqua/.local/lib/python2.7/site-packages/pymongo/mongo_client.py", line 2013, in _get_server_session
+    return self._topology.get_server_session()
+  File "/home/ilacqua/.local/lib/python2.7/site-packages/pymongo/topology.py", line 525, in get_server_session
+    session_timeout = self._check_session_support()
+  File "/home/ilacqua/.local/lib/python2.7/site-packages/pymongo/topology.py", line 508, in _check_session_support
+    any_server_selector, self._settings.server_selection_timeout, None
+  File "/home/ilacqua/.local/lib/python2.7/site-packages/pymongo/topology.py", line 228, in _select_servers_loop
+    % (self._error_message(selector), timeout, self.description)
+pymongo.errors.ServerSelectionTimeoutError: 127.0.0.1:27012: [Errno 111] Connection refused, Timeout: 30s, Topology Description: <TopologyDescription id: 6729f26a7405f9514c33ece5, topology_type: Single, servers: [<ServerDescription ('127.0.0.1', 27012) server_type: Unknown, rtt: None, error=AutoReconnect('127.0.0.1:27012: [Errno 111] Connection refused',)>]>

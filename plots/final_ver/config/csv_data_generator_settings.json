@@ -1,0 +1,859 @@
+{
+    "fc": {
+        "config": {
+            "Latency": {
+                "group": "spearmint-output",
+                "new_name": "Latency",
+                "translation": ""
+            },
+            "Power": {
+                "group": "spearmint-output",
+                "new_name": "Power",
+                "translation": ""
+            },
+            "Area": {
+                "group": "spearmint-output",
+                "new_name": "Area",
+                "translation": ""
+            },
+            "iteration": {
+                "group": "iteration",
+                "new_name": "iteration",
+                "translation": ""
+            },
+            "error": {
+                "group": "",
+                "new_name": "error",
+                "translation": ""
+            },
+            "resp_dict.catapult.s_cata": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.catapult.GOAL": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.catapult.lp_k": {
+                "group": "input",
+                "new_name": "loop k",
+                "translation": "loop"
+            },
+            "resp_dict.catapult.dc_int_rtl": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.catapult.power_pro": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.catapult.lp_c": {
+                "group": "input",
+                "new_name": "LP c",
+                "translation": "loop"
+            },
+            "resp_dict.catapult.lp_k_handw": {
+                "group": "input",
+                "new_name": "LP k handw",
+                "translation": "loop"
+            },
+            "resp_dict.catapult.CatapultFreq": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.catapult.lp_init": {
+                "group": "input",
+                "new_name": "LP init",
+                "translation": "loop"
+            },
+            "resp_dict.catapult.lp_q": {
+                "group": "input",
+                "new_name": "LP q",
+                "translation": "loop"
+            },
+            "resp_dict.catapult.lp_wb": {
+                "group": "input",
+                "new_name": "LP wb",
+                "translation": "loop"
+            },
+            "resp_dict.catapult_report.power_pro": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.catapult_report.main.latency.en_quant_tb_0": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.catapult_report.main.latency.en_quant_tb_1": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.catapult_report.main.slack": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.catapult_report.main.area": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.tool_chain.status": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.tool_chain.index": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.Gates": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.TNS": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.power.total": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.power.internal": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.power.switching": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.power.leakage": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.Density": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.Violating Paths": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.Cells": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.Area": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.WNS": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.All Paths": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus.inn_src": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus.F_scale": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus.esw_inn": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus.s_inn": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus.netlist_inn": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.DC_ext.esw_dce": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.DC_ext.s_dce": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.DC_ext.saif_en": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.DC_ext.netlist_DCE": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.DC_ext_report.dc_slack_status": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.DC_ext_report.power.total": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.DC_ext_report.power.switch": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.DC_ext_report.power.internal": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.DC_ext_report.power.leakage": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.DC_ext_report.dc_slack_value": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.DC_ext_report.area": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.main.CXX_NAME": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.main.OUTCH": {
+                "group": "input",
+                "new_name": "outch",
+                "translation": ""
+            },
+            "resp_dict.main.MUL_LIST": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.main.INCH": {
+                "group": "input",
+                "new_name": "inch",
+                "translation": ""
+            },
+            "resp_dict.main.SRC_DIR": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.main.FREQ": {
+                "group": "input",
+                "new_name": "FREQ",
+                "translation": ""
+            },
+            "resp_dict.tool_chain.version": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.tool_chain.spearmint_id": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.tool_chain.spearmint_id_number": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "index": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.tool_chain.hash_id": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.tool_chain.req_name": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_A_P_L": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_Latency_Power": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_Latency_Area": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_Power_Area": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_A_P_L_%": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_Latency_Power_%": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_Latency_Area_%": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_Power_Area_%": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_A_P_L_%_norm": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_Latency_Power_%_norm": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_Latency_Area_%_norm": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_Power_Area_%_norm": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            }
+        },
+        "table_groups": {
+            "pareto_A_P_L": {
+                "column_groups": [
+                    "iteration",
+                    "input",
+                    "spearmint-output"
+                ],
+                "column_single": null,
+                "column_filter": "pareto_A_P_L"
+            },
+            "pareto_Latency_Power": {
+                "column_groups": [
+                    "iteration",
+                    "input",
+                    "spearmint-output"
+                ],
+                "column_single": null,
+                "column_filter": "pareto_Latency_Power"
+            },
+            "pareto_Latency_Area": {
+                "column_groups": [
+                    "iteration",
+                    "input",
+                    "spearmint-output"
+                ],
+                "column_single": null,
+                "column_filter": "pareto_Latency_Area"
+            },
+            "pareto_Power_Area": {
+                "column_groups": [
+                    "iteration",
+                    "input",
+                    "spearmint-output"
+                ],
+                "column_single": null,
+                "column_filter": "pareto_Power_Area"
+            }
+        },
+        "translation": {
+            "loop": {
+                "0": "FU",
+                "1": "HU",
+                "2": "II-2",
+                "3": "II-1",
+                "4": "II-0"
+            }
+        }
+    },
+    "conv": {
+        "config": {
+            "Latency": {
+                "group": "spearmint-output",
+                "new_name": "Latency",
+                "translation": ""
+            },
+            "Power": {
+                "group": "spearmint-output",
+                "new_name": "Power",
+                "translation": ""
+            },
+            "Area": {
+                "group": "spearmint-output",
+                "new_name": "Area",
+                "translation": ""
+            },
+            "iteration": {
+                "group": "iteration",
+                "new_name": "iteration",
+                "translation": ""
+            },
+            "error": {
+                "group": "",
+                "new_name": "error",
+                "translation": ""
+            },
+            "resp_dict.catapult.s_cata": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.catapult.GOAL": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.catapult.lp_k": {
+                "group": "input",
+                "new_name": "loop k",
+                "translation": "loop"
+            },
+            "resp_dict.catapult.dc_int_rtl": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.catapult.power_pro": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.catapult.lp_ci": {
+                "group": "input",
+                "new_name": "LP ci",
+                "translation": "loop"
+            },
+            "resp_dict.catapult.lp_co": {
+                "group": "input",
+                "new_name": "LP co",
+                "translation": "loop"
+            },
+            "resp_dict.catapult.lp_k_handw": {
+                "group": "input",
+                "new_name": "LP k handw",
+                "translation": "loop"
+            },
+            "resp_dict.catapult.CatapultFreq": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.catapult.lp_init": {
+                "group": "input",
+                "new_name": "LP init",
+                "translation": "loop"
+            },
+            "resp_dict.catapult.lp_q": {
+                "group": "input",
+                "new_name": "LP q",
+                "translation": "loop"
+            },
+            "resp_dict.catapult.lp_wb": {
+                "group": "input",
+                "new_name": "LP wb",
+                "translation": "loop"
+            },
+            "resp_dict.catapult_report.power_pro": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.catapult_report.main.latency.en_quant_tb_0": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.catapult_report.main.latency.en_quant_tb_1": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.catapult_report.main.slack": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.catapult_report.main.area": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.tool_chain.status": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.tool_chain.index": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.Gates": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.TNS": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.power.total": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.power.internal": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.power.switching": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.power.leakage": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.Density": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.Violating Paths": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.Cells": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.Area": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.WNS": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus_report.All Paths": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus.inn_src": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus.F_scale": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus.esw_inn": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus.s_inn": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.innovus.netlist_inn": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.DC_ext.esw_dce": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.DC_ext.s_dce": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.DC_ext.saif_en": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.DC_ext.netlist_DCE": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.DC_ext_report.dc_slack_status": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.DC_ext_report.power.total": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.DC_ext_report.power.switch": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.DC_ext_report.power.internal": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.DC_ext_report.power.leakage": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.DC_ext_report.dc_slack_value": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.DC_ext_report.area": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.main.CXX_NAME": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.main.OUTCH": {
+                "group": "input",
+                "new_name": "outch",
+                "translation": ""
+            },
+            "resp_dict.main.MUL_LIST": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.main.INCH": {
+                "group": "input",
+                "new_name": "inch",
+                "translation": ""
+            },
+            "resp_dict.main.SRC_DIR": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.main.FREQ": {
+                "group": "input",
+                "new_name": "FREQ",
+                "translation": ""
+            },
+            "resp_dict.tool_chain.version": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.tool_chain.spearmint_id": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.tool_chain.spearmint_id_number": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "index": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.tool_chain.hash_id": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "resp_dict.tool_chain.req_name": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_A_P_L": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_Latency_Power": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_Latency_Area": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_Power_Area": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_A_P_L_%": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_Latency_Power_%": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_Latency_Area_%": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_Power_Area_%": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_A_P_L_%_norm": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_Latency_Power_%_norm": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_Latency_Area_%_norm": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            },
+            "pareto_Power_Area_%_norm": {
+                "group": "",
+                "new_name": "",
+                "translation": ""
+            }
+        },
+        "table_groups": {
+            "pareto_A_P_L": {
+                "column_groups": [
+                    "iteration",
+                    "input",
+                    "spearmint-output"
+                ],
+                "column_single": null,
+                "column_filter": "pareto_A_P_L"
+            },
+            "pareto_Latency_Power": {
+                "column_groups": [
+                    "iteration",
+                    "input",
+                    "spearmint-output"
+                ],
+                "column_single": null,
+                "column_filter": "pareto_Latency_Power"
+            },
+            "pareto_Latency_Area": {
+                "column_groups": [
+                    "iteration",
+                    "input",
+                    "spearmint-output"
+                ],
+                "column_single": null,
+                "column_filter": "pareto_Latency_Area"
+            },
+            "pareto_Power_Area": {
+                "column_groups": [
+                    "iteration",
+                    "input",
+                    "spearmint-output"
+                ],
+                "column_single": null,
+                "column_filter": "pareto_Power_Area"
+            }
+        },
+        "translation": {
+            "loop": {
+                "0": "FU",
+                "1": "HU",
+                "2": "II-2",
+                "3": "II-1",
+                "4": "II-0"
+            }
+        }
+    }
+}

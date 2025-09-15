@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/opt/Spearmint/spearmint/launcher.py", line 192, in <module>
+    from spearmint.utils.database.mongodb import MongoDB
+  File "/opt/Spearmint/spearmint/utils/database/mongodb.py", line 187, in <module>
+    import pymongo
+  File "/home/ilacqua/.local/lib/python2.7/site-packages/pymongo/__init__.py", line 117, in <module>
+    from pymongo.mongo_client import MongoClient
+  File "/home/ilacqua/.local/lib/python2.7/site-packages/pymongo/mongo_client.py", line 44, in <module>
+    from pymongo import (
+  File "/home/ilacqua/.local/lib/python2.7/site-packages/pymongo/database.py", line 38, in <module>
+    from pymongo.son_manipulator import SONManipulator
+  File "/home/ilacqua/.local/lib/python2.7/site-packages/pymongo/son_manipulator.py", line 34, in <module>
+    """
+KeyboardInterrupt

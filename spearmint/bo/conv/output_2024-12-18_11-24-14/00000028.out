@@ -1,0 +1,46 @@
+Job launching after 0.28 seconds in submission.
+Running python job.
+Changed into dir /home/ilacqua/spearmint/examples/conv
+Importing conv.py
+Traceback (most recent call last):
+  File "/opt/Spearmint/spearmint/launcher.py", line 245, in launch
+    result = python_launcher(job)
+  File "/opt/Spearmint/spearmint/launcher.py", line 327, in python_launcher
+    module  = __import__(main_file)
+  File "/home/ilacqua/spearmint/examples/conv/conv.py", line 141
+    print("info read :" info)
+                           ^
+SyntaxError: invalid syntax
+Problem executing the function
+Job failed in 0.00 seconds.
+Error in atexit._run_exitfuncs:
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/spearmint/lib/python2.7/atexit.py", line 24, in _run_exitfuncs
+    func(*targs, **kargs)
+  File "/home/ilacqua/.local/lib/python2.7/site-packages/pymongo/monitor.py", line 433, in _shutdown_resources
+    shutdown()
+  File "/home/ilacqua/.local/lib/python2.7/site-packages/pymongo/periodic_executor.py", line 181, in _shutdown_executors
+    executor.join(1)
+  File "/home/ilacqua/.local/lib/python2.7/site-packages/pymongo/periodic_executor.py", line 99, in join
+    self._thread.join(timeout)
+  File "/opt/miniconda3/envs/spearmint/lib/python2.7/threading.py", line 951, in join
+    self.__block.wait(delay)
+  File "/opt/miniconda3/envs/spearmint/lib/python2.7/threading.py", line 359, in wait
+    _sleep(delay)
+KeyboardInterrupt
+Error in sys.exitfunc:
+(<type 'exceptions.SyntaxError'>, SyntaxError('invalid syntax', ('/home/ilacqua/spearmint/examples/conv/conv.py', 141, 28, '    print("info read :" info)\n')), <traceback object at 0x7f4902a6d6e0>)
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/spearmint/lib/python2.7/atexit.py", line 24, in _run_exitfuncs
+    func(*targs, **kargs)
+  File "/home/ilacqua/.local/lib/python2.7/site-packages/pymongo/monitor.py", line 433, in _shutdown_resources
+    shutdown()
+  File "/home/ilacqua/.local/lib/python2.7/site-packages/pymongo/periodic_executor.py", line 181, in _shutdown_executors
+    executor.join(1)
+  File "/home/ilacqua/.local/lib/python2.7/site-packages/pymongo/periodic_executor.py", line 99, in join
+    self._thread.join(timeout)
+  File "/opt/miniconda3/envs/spearmint/lib/python2.7/threading.py", line 951, in join
+    self.__block.wait(delay)
+  File "/opt/miniconda3/envs/spearmint/lib/python2.7/threading.py", line 359, in wait
+    _sleep(delay)
+KeyboardInterrupt

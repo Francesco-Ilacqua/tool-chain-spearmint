@@ -1,0 +1,29 @@
+Job launching after 0.28 seconds in submission.
+Running python job.
+Changed into dir /home/ilacqua/spearmint/examples/conv
+Importing conv.py
+Running conv.main()
+('\n----job_id----\n', 10, '\n---params---\n', {u'OUTCH': array([2]), u'lp_k_handw': array([4]), u'lp_ci': array([4]), u'lp_co': array([2]), u'FREQ': array([8]), u'lp_q': array([0]), u'lp_wb': array([3]), u'lp_init': array([1])}, '\n')
+generating new query
+{u'OUTCH': array([2]), u'lp_k_handw': array([4]), u'lp_ci': array([4]), u'lp_co': array([2]), u'FREQ': array([8]), u'lp_q': array([0]), u'lp_wb': array([3]), u'lp_init': array([1])}
+/home/ilacqua/spearmint/examples/conv/conv2d.json
+ok
+{u'catapult': {u's_cata': u'catapult_conv2d_reducedbitwidth_c.tcl', u'GOAL': u'latency', u'dc_int_rtl': 0, u'power_pro': 0, u'CatapultFreq': 600, u'lp_k_handw': 3, u'lp_ci': 3, u'lp_co': 2, u'lp_init': 1, u'lp_q': 4, u'lp_wb': 1}, u'DC_ext': {u'esw_dce': 0.2, u's_dce': u'concat_dc_base.tcl', u'saif_en': 0, u'netlist_DCE': u'rtl.vhdl'}, u'main': {u'CXX_NAME': u'conv2d_m4_v10_reconf_reducedbitwidth', u'OUTCH': 8, u'MUL_LIST': u'casu', u'INCH': 32, u'SRC_DIR': u'src_conv2d_m4_v10', u'FREQ': 600}, u'innovus': {u'inn_src': u'DC_ext', u'F_scale': 0.2, u'esw_inn': 0.2, u's_inn': u'dce', u'netlist_inn': u'gate.dc.vhdl'}, u'tool_chain': {u'status': u'catapult_ready', u'index': None}}
+ciao
+ok3
+final request
+{u'catapult': {u's_cata': u'catapult_conv2d_reducedbitwidth_c.tcl', u'GOAL': u'latency', u'dc_int_rtl': 0, u'power_pro': 0, u'CatapultFreq': 1600, u'lp_k_handw': 4, u'lp_ci': 4, u'lp_co': 3, u'lp_init': 1, u'lp_q': 0, u'lp_wb': 4}, u'DC_ext': {u'esw_dce': 0.2, u's_dce': u'concat_dc_base.tcl', u'saif_en': 0, u'netlist_DCE': u'rtl.vhdl'}, u'main': {u'CXX_NAME': u'conv2d_m4_v10_reconf_reducedbitwidth', u'OUTCH': 8, u'MUL_LIST': u'casu', u'INCH': 32, u'SRC_DIR': u'src_conv2d_m4_v10', u'FREQ': 1600}, u'innovus': {u'inn_src': u'DC_ext', u'F_scale': 0.2, u'esw_inn': 0.2, u's_inn': u'dce', u'netlist_inn': u'gate.dc.vhdl'}, u'tool_chain': {u'status': 'catapult_ready', u'index': None, 'spearmint_id_number': 10, 'spearmint_id': 'conv_2024-12-18-10-07-48x10'}}
+evaluating {u'OUTCH': array([2]), u'lp_k_handw': array([4]), u'lp_ci': array([4]), u'lp_co': array([2]), u'FREQ': array([8]), u'lp_q': array([0]), u'lp_wb': array([3]), u'lp_init': array([1])}
+----
+{u'catapult': {u's_cata': u'catapult_conv2d_reducedbitwidth_c.tcl', u'power_pro': 0, u'GOAL': u'latency', u'dc_int_rtl': 0, u'CatapultFreq': 1600, u'lp_k_handw': 4, u'lp_ci': 4, u'lp_co': 3, u'lp_init': 1, u'lp_q': 0, u'lp_wb': 4}, u'catapult_report': {u'power_pro': None, u'main': {u'latency': {u'en_quant_tb_0': u'1178744687', u'en_quant_tb_1': u'1176184687'}, u'slack': -0.10222200000000004, u'area': 47902.8}, u'from': u'files'}, u'tool_chain': {u'status': u'end', u'index': 9, u'spearmint_id_number': 10, u'innovus_dir': u'innovus/d7df3f58d50d5e27be8cb823c5890e01/c17e8e3fae4e4b0df0fefe1247aef682/c09d2001d5ef48ba0e6e6fb3cb8fa4cb/e8b29cf6294c010c8aa8403b31c1e732', u'DC_ext_dir': u'DC_ext/d7df3f58d50d5e27be8cb823c5890e01/c17e8e3fae4e4b0df0fefe1247aef682/c09d2001d5ef48ba0e6e6fb3cb8fa4cb', u'catapult_dir': u'catapult/d7df3f58d50d5e27be8cb823c5890e01/c17e8e3fae4e4b0df0fefe1247aef682', u'req_name': u'Req_conv_2024-12-18-10-07-48x10.json', u'spearmint_id': u'conv_2024-12-18-10-07-48x10', u'hash_id': u'fcb48986ce03838b00b9c36e4f9b98bc33a3e3bb8c1d1848bacc1b1916c5661e'}, u'innovus_report': {u'Gates': 128907.0, u'from': u'files', u'TNS': 0.0, u'power': {u'total': 25.65, u'internal': 8.46, u'switching': 16.71, u'leakage': 0.4835}, u'Density': 0.273, u'Violating Paths': 0.0, u'Cells': 48793.0, u'Area': 46406.7, u'WNS': 0.101, u'All Paths': 2766.0}, u'innovus': {u'inn_src': u'DC_ext', u'F_scale': 0.2, u'esw_inn': 0.2, u's_inn': u'dce', u'netlist_inn': u'gate.dc.vhdl'}, u'DC_ext': {u'esw_dce': 0.2, u's_dce': u'concat_dc_base.tcl', u'saif_en': 0, u'netlist_DCE': u'rtl.vhdl'}, u'DC_ext_report': {u'dc_slack_status': u'VIOALATED', u'from': u'files', u'power': {u'total': 66.56, u'switch': 24.287, u'internal': 41.681, u'leakage': 0.592}, u'dc_slack_value': -0.07, u'area': 50998.368758}, u'main': {u'CXX_NAME': u'conv2d_m4_v10_reconf_reducedbitwidth', u'OUTCH': 8, u'MUL_LIST': u'casu', u'INCH': 32, u'SRC_DIR': u'src_conv2d_m4_v10',Got result None
+ u'FREQ': 1600}}
+----
+'notes'
+An error occurred
+Traceback (most recent call last):
+  File "/opt/Spearmint/spearmint/launcher.py", line 254, in launch
+    if np.isnan(result):
+TypeError: ufunc 'isnan' not supported for the input types, and the inputs could not be safely coerced to any supported types according to the casting rule ''safe''
+Problem executing the function
+Job failed in 22.03 seconds.
+(<type 'exceptions.TypeError'>, TypeError("ufunc 'isnan' not supported for the input types, and the inputs could not be safely coerced to any supported types according to the casting rule ''safe''",), <traceback object at 0x7f0d98189a50>)

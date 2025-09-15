@@ -1,0 +1,40 @@
+{
+    "catapult": {
+        "lp_wb": 1,
+        "s_cata": "catapult_conv2d_reducedbitwidth_c.tcl",
+        "GOAL": "latency",
+        "dc_int_rtl": 0,
+        "power_pro": 0,
+        "lp_k_handw": 3,
+        "lp_ci": 3,
+        "lp_co": 2,
+        "lp_init": 1,
+        "lp_q": 4,
+        "CatapultFreq": 600
+    },
+    "DC_ext": {
+        "esw_dce": 0.2,
+        "s_dce": "concat_dc_base.tcl",
+        "saif_en": 0,
+        "netlist_DCE": "rtl.vhdl"
+    },
+    "main": {
+        "CXX_NAME": "conv2d_m4_v10_reconf_reducedbitwidth",
+        "OUTCH": 8,
+        "MUL_LIST": "casu",
+        "INCH": 32,
+        "SRC_DIR": "src_conv2d_m4_v10",
+        "FREQ": 600
+    },
+    "innovus": {
+        "inn_src": "DC_ext",
+        "F_scale": 0.2,
+        "esw_inn": 0.2,
+        "netlist_inn": "gate.dc.vhdl",
+        "s_inn": "dce"
+    },
+    "tool_chain": {
+        "status": "catapult_ready",
+        "index": null
+    }
+}

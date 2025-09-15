@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/opt/Spearmint/spearmint/launcher.py", line 193, in <module>
+    from spearmint.utils.parsing import DEFAULT_TASK_NAME, DEFAULT_CONSTRAINT_NAME
+  File "/opt/Spearmint/spearmint/utils/parsing.py", line 200, in <module>
+    from spearmint.utils.priors       import *
+  File "/opt/Spearmint/spearmint/utils/priors.py", line 188, in <module>
+    import scipy.stats as sps
+  File "/opt/miniconda3/envs/spearmint/lib/python2.7/site-packages/scipy/stats/__init__.py", line 367, in <module>
+    from .stats import *
+  File "/opt/miniconda3/envs/spearmint/lib/python2.7/site-packages/scipy/stats/stats.py", line 172, in <module>
+    import scipy.special as special
+  File "/opt/miniconda3/envs/spearmint/lib/python2.7/site-packages/scipy/special/__init__.py", line 643, in <module>
+    from .basic import *
+  File "/opt/miniconda3/envs/spearmint/lib/python2.7/site-packages/scipy/special/basic.py", line 19, in <module>
+    from . import orthogonal
+  File "/opt/miniconda3/envs/spearmint/lib/python2.7/site-packages/scipy/special/orthogonal.py", line 83, in <module>
+    from scipy import linalg
+  File "/opt/miniconda3/envs/spearmint/lib/python2.7/site-packages/scipy/linalg/__init__.py", line 191, in <module>
+    from .basic import *
+  File "/opt/miniconda3/envs/spearmint/lib/python2.7/site-packages/scipy/linalg/basic.py", line 7, in <module>
+    from __future__ import division, print_function, absolute_import
+KeyboardInterrupt

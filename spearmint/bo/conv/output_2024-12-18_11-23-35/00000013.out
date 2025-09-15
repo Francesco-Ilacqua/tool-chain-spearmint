@@ -1,0 +1,16 @@
+Job launching after 0.36 seconds in submission.
+Running python job.
+Changed into dir /home/ilacqua/spearmint/examples/conv
+Importing conv.py
+Traceback (most recent call last):
+  File "/opt/Spearmint/spearmint/launcher.py", line 245, in launch
+    result = python_launcher(job)
+  File "/opt/Spearmint/spearmint/launcher.py", line 327, in python_launcher
+    module  = __import__(main_file)
+  File "/home/ilacqua/spearmint/examples/conv/conv.py", line 141
+    print("info read :" info)
+                           ^
+SyntaxError: invalid syntax
+Problem executing the function
+Job failed in 0.00 seconds.
+(<type 'exceptions.SyntaxError'>, SyntaxError('invalid syntax', ('/home/ilacqua/spearmint/examples/conv/conv.py', 141, 28, '    print("info read :" info)\n')), <traceback object at 0x7f2d48275910>)

@@ -1,0 +1,8 @@
+Job launching after 15.58 seconds in submission.
+Running python job.
+Changed into dir /home/urbinati/Spearmint/examples/moo
+Importing branin_con.py
+Running branin_con.main()
+Got result {'branin_1': 36.582608462117506, 'branin_2': -36.582608462117506}
+Completed successfully in 0.03 seconds. [{'branin_1': 36.582608462117506, 'branin_2': -36.582608462117506}]
+Evaluating at (0.960160, 0.000000)

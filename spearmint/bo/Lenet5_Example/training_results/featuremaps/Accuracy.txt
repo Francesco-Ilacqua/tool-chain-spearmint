@@ -1,0 +1,2 @@
+<Train_error>0.127717
+<Test_error>0.057000

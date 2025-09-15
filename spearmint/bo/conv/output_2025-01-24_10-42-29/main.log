@@ -1,0 +1,2768 @@
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1090 data for Latency task...
+Fitting GP to 1090 data for error task...
+Fitting GP to 1090 data for Power task...
+Fitting GP to 1090 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 48 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-24 11:16:40
+Status: 1 pending, 1090 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1122
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1090 data for Latency task...
+Fitting GP to 1090 data for error task...
+Fitting GP to 1090 data for Power task...
+Fitting GP to 1090 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 48 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        1           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        2           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-24 11:44:57
+Status: 1 pending, 1091 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1123
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1091 data for Latency task...
+Fitting GP to 1091 data for error task...
+Fitting GP to 1091 data for Power task...
+Fitting GP to 1091 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 38 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        2           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-24 12:15:02
+Status: 1 pending, 1092 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1124
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1092 data for Latency task...
+Fitting GP to 1092 data for error task...
+Fitting GP to 1092 data for Power task...
+Fitting GP to 1092 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 49 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        2           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-24 12:45:12
+Status: 1 pending, 1093 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1125
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1093 data for Latency task...
+Fitting GP to 1093 data for error task...
+Fitting GP to 1093 data for Power task...
+Fitting GP to 1093 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 47 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-24 13:16:41
+Status: 1 pending, 1094 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1126
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1094 data for Latency task...
+Fitting GP to 1094 data for error task...
+Fitting GP to 1094 data for Power task...
+Fitting GP to 1094 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 50 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-24 13:48:13
+Status: 1 pending, 1095 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1127
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1095 data for Latency task...
+Fitting GP to 1095 data for error task...
+Fitting GP to 1095 data for Power task...
+Fitting GP to 1095 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 50 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        2           
+Current time: 2025-01-24 14:22:23
+Status: 1 pending, 1096 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1128
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1096 data for Latency task...
+Fitting GP to 1096 data for error task...
+Fitting GP to 1096 data for Power task...
+Fitting GP to 1096 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 47 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-24 14:56:16
+Status: 1 pending, 1097 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1129
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1097 data for Latency task...
+Fitting GP to 1097 data for error task...
+Fitting GP to 1097 data for Power task...
+Fitting GP to 1097 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 46 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        1           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        2           
+Current time: 2025-01-24 15:28:14
+Status: 1 pending, 1098 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1130
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1098 data for Latency task...
+Fitting GP to 1098 data for error task...
+Fitting GP to 1098 data for Power task...
+Fitting GP to 1098 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 45 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-24 16:00:23
+Status: 1 pending, 1099 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1131
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1099 data for Latency task...
+Fitting GP to 1099 data for error task...
+Fitting GP to 1099 data for Power task...
+Fitting GP to 1099 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 47 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-24 16:35:41
+Status: 1 pending, 1100 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1132
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1100 data for Latency task...
+Fitting GP to 1100 data for error task...
+Fitting GP to 1100 data for Power task...
+Fitting GP to 1100 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 41 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        2           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        2           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-24 17:07:17
+Status: 1 pending, 1101 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1133
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1101 data for Latency task...
+Fitting GP to 1101 data for error task...
+Fitting GP to 1101 data for Power task...
+Fitting GP to 1101 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 43 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-24 17:42:36
+Status: 1 pending, 1102 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1134
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1102 data for Latency task...
+Fitting GP to 1102 data for error task...
+Fitting GP to 1102 data for Power task...
+Fitting GP to 1102 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 45 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-24 18:15:30
+Status: 1 pending, 1103 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1135
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1103 data for Latency task...
+Fitting GP to 1103 data for error task...
+Fitting GP to 1103 data for Power task...
+Fitting GP to 1103 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 45 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-24 18:51:56
+Status: 1 pending, 1104 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1136
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1104 data for Latency task...
+Fitting GP to 1104 data for error task...
+Fitting GP to 1104 data for Power task...
+Fitting GP to 1104 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 43 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        2           
+Current time: 2025-01-24 19:25:46
+Status: 1 pending, 1105 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1137
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1105 data for Latency task...
+Fitting GP to 1105 data for error task...
+Fitting GP to 1105 data for Power task...
+Fitting GP to 1105 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 47 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        1           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-24 19:55:03
+Status: 1 pending, 1106 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1138
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1106 data for Latency task...
+Fitting GP to 1106 data for error task...
+Fitting GP to 1106 data for Power task...
+Fitting GP to 1106 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 46 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-24 20:21:00
+Status: 1 pending, 1107 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1139
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1107 data for Latency task...
+Fitting GP to 1107 data for error task...
+Fitting GP to 1107 data for Power task...
+Fitting GP to 1107 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 50 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-24 20:49:09
+Status: 1 pending, 1108 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1140
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1108 data for Latency task...
+Fitting GP to 1108 data for error task...
+Fitting GP to 1108 data for Power task...
+Fitting GP to 1108 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 44 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-24 21:19:14
+Status: 1 pending, 1109 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1141
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1109 data for Latency task...
+Fitting GP to 1109 data for error task...
+Fitting GP to 1109 data for Power task...
+Fitting GP to 1109 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 48 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-24 21:48:02
+Status: 1 pending, 1110 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1142
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1110 data for Latency task...
+Fitting GP to 1110 data for error task...
+Fitting GP to 1110 data for Power task...
+Fitting GP to 1110 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 44 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-24 22:22:54
+Status: 1 pending, 1111 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1143
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1111 data for Latency task...
+Fitting GP to 1111 data for error task...
+Fitting GP to 1111 data for Power task...
+Fitting GP to 1111 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 52 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-24 22:56:19
+Status: 1 pending, 1112 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1144
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1112 data for Latency task...
+Fitting GP to 1112 data for error task...
+Fitting GP to 1112 data for Power task...
+Fitting GP to 1112 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 48 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-24 23:24:37
+Status: 1 pending, 1113 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1145
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1113 data for Latency task...
+Fitting GP to 1113 data for error task...
+Fitting GP to 1113 data for Power task...
+Fitting GP to 1113 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 44 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        2           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-24 23:56:01
+Status: 1 pending, 1114 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1146
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1114 data for Latency task...
+Fitting GP to 1114 data for error task...
+Fitting GP to 1114 data for Power task...
+Fitting GP to 1114 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 46 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-25 00:27:57
+Status: 1 pending, 1115 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1147
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1115 data for Latency task...
+Fitting GP to 1115 data for error task...
+Fitting GP to 1115 data for Power task...
+Fitting GP to 1115 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 44 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-25 00:57:49
+Status: 1 pending, 1116 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1148
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1116 data for Latency task...
+Fitting GP to 1116 data for error task...
+Fitting GP to 1116 data for Power task...
+Fitting GP to 1116 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 47 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-25 01:26:54
+Status: 1 pending, 1117 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1149
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1117 data for Latency task...
+Fitting GP to 1117 data for error task...
+Fitting GP to 1117 data for Power task...
+Fitting GP to 1117 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 48 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        4           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-25 01:53:40
+Status: 1 pending, 1118 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1150
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1118 data for Latency task...
+Fitting GP to 1118 data for error task...
+Fitting GP to 1118 data for Power task...
+Fitting GP to 1118 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 46 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        2           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-25 02:18:37
+Status: 2 pending, 1118 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1150, 1151
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1118 data for Latency task...
+Fitting GP to 1118 data for error task...
+Fitting GP to 1118 data for Power task...
+Fitting GP to 1118 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 46 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        1           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        2           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        2           
+Current time: 2025-01-25 02:45:27
+Status: 1 pending, 1120 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1152
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1120 data for Latency task...
+Fitting GP to 1120 data for error task...
+Fitting GP to 1120 data for Power task...
+Fitting GP to 1120 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 39 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-25 03:11:36
+Status: 1 pending, 1121 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1153
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1121 data for Latency task...
+Fitting GP to 1121 data for error task...
+Fitting GP to 1121 data for Power task...
+Fitting GP to 1121 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 48 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        1           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-25 03:36:50
+Status: 1 pending, 1122 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1154
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1122 data for Latency task...
+Fitting GP to 1122 data for error task...
+Fitting GP to 1122 data for Power task...
+Fitting GP to 1122 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 46 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-25 04:02:05
+Status: 1 pending, 1123 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1155
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1123 data for Latency task...
+Fitting GP to 1123 data for error task...
+Fitting GP to 1123 data for Power task...
+Fitting GP to 1123 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 48 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-25 04:27:32
+Status: 1 pending, 1124 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1156
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1124 data for Latency task...
+Fitting GP to 1124 data for error task...
+Fitting GP to 1124 data for Power task...
+Fitting GP to 1124 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 47 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-25 04:50:06
+Status: 1 pending, 1125 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1157
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1125 data for Latency task...
+Fitting GP to 1125 data for error task...
+Fitting GP to 1125 data for Power task...
+Fitting GP to 1125 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 47 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        1           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-25 05:14:46
+Status: 1 pending, 1126 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1158
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1126 data for Latency task...
+Fitting GP to 1126 data for error task...
+Fitting GP to 1126 data for Power task...
+Fitting GP to 1126 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 43 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-25 05:43:55
+Status: 1 pending, 1127 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1159
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1127 data for Latency task...
+Fitting GP to 1127 data for error task...
+Fitting GP to 1127 data for Power task...
+Fitting GP to 1127 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 41 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-25 06:10:29
+Status: 1 pending, 1128 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1160
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1128 data for Latency task...
+Fitting GP to 1128 data for error task...
+Fitting GP to 1128 data for Power task...
+Fitting GP to 1128 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 45 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-25 06:34:19
+Status: 1 pending, 1129 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1161
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1129 data for Latency task...
+Fitting GP to 1129 data for error task...
+Fitting GP to 1129 data for Power task...
+Fitting GP to 1129 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 43 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-25 06:59:39
+Status: 1 pending, 1130 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1162
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1130 data for Latency task...
+Fitting GP to 1130 data for error task...
+Fitting GP to 1130 data for Power task...
+Fitting GP to 1130 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 46 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        4           
+                lp_k_handw    int        4           
+                lp_co         int        1           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-25 07:25:47
+Status: 1 pending, 1131 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1163
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1131 data for Latency task...
+Fitting GP to 1131 data for error task...
+Fitting GP to 1131 data for Power task...
+Fitting GP to 1131 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 45 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-25 07:50:35
+Status: 2 pending, 1131 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1163, 1164
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1131 data for Latency task...
+Fitting GP to 1131 data for error task...
+Fitting GP to 1131 data for Power task...
+Fitting GP to 1131 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 45 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        2           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-25 08:16:38
+Status: 1 pending, 1133 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1165
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1133 data for Latency task...
+Fitting GP to 1133 data for error task...
+Fitting GP to 1133 data for Power task...
+Fitting GP to 1133 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 45 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        2           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-25 08:50:03
+Status: 1 pending, 1134 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1166
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1134 data for Latency task...
+Fitting GP to 1134 data for error task...
+Fitting GP to 1134 data for Power task...
+Fitting GP to 1134 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 45 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        2           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-25 09:20:42
+Status: 1 pending, 1135 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1167
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1135 data for Latency task...
+Fitting GP to 1135 data for error task...
+Fitting GP to 1135 data for Power task...
+Fitting GP to 1135 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 43 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        4           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-25 09:43:22
+Status: 1 pending, 1136 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1168
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1136 data for Latency task...
+Fitting GP to 1136 data for error task...
+Fitting GP to 1136 data for Power task...
+Fitting GP to 1136 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 41 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        2           
+Current time: 2025-01-25 10:12:05
+Status: 1 pending, 1137 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1169
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1137 data for Latency task...
+Fitting GP to 1137 data for error task...
+Fitting GP to 1137 data for Power task...
+Fitting GP to 1137 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 43 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-25 10:39:52
+Status: 1 pending, 1138 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1170
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1138 data for Latency task...
+Fitting GP to 1138 data for error task...
+Fitting GP to 1138 data for Power task...
+Fitting GP to 1138 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 44 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-25 11:07:59
+Status: 1 pending, 1139 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1171
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1139 data for Latency task...
+Fitting GP to 1139 data for error task...
+Fitting GP to 1139 data for Power task...
+Fitting GP to 1139 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 46 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-25 11:31:45
+Status: 1 pending, 1140 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1172
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1140 data for Latency task...
+Fitting GP to 1140 data for error task...
+Fitting GP to 1140 data for Power task...
+Fitting GP to 1140 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 48 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-25 11:57:08
+Status: 1 pending, 1141 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1173
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787
+
+Fitting GP to 1141 data for Latency task...
+Fitting GP to 1141 data for error task...
+Fitting GP to 1141 data for Power task...
+Fitting GP to 1141 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 43 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-25 12:24:11
+Status: 1 pending, 1141 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1174
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1141 data for Latency task...
+Fitting GP to 1141 data for error task...
+Fitting GP to 1141 data for Power task...
+Fitting GP to 1141 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 47 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-25 12:50:35
+Status: 1 pending, 1142 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1175
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1142 data for Latency task...
+Fitting GP to 1142 data for error task...
+Fitting GP to 1142 data for Power task...
+Fitting GP to 1142 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 45 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        2           
+Current time: 2025-01-25 13:20:34
+Status: 1 pending, 1143 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1176
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1143 data for Latency task...
+Fitting GP to 1143 data for error task...
+Fitting GP to 1143 data for Power task...
+Fitting GP to 1143 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 45 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        4           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-25 13:47:05
+Status: 1 pending, 1144 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1177
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1144 data for Latency task...
+Fitting GP to 1144 data for error task...
+Fitting GP to 1144 data for Power task...
+Fitting GP to 1144 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 44 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        1           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-25 14:13:04
+Status: 1 pending, 1145 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1178
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1145 data for Latency task...
+Fitting GP to 1145 data for error task...
+Fitting GP to 1145 data for Power task...
+Fitting GP to 1145 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 48 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        4           
+                lp_k_handw    int        4           
+                lp_co         int        1           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-25 14:39:39
+Status: 1 pending, 1146 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1179
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1146 data for Latency task...
+Fitting GP to 1146 data for error task...
+Fitting GP to 1146 data for Power task...
+Fitting GP to 1146 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 44 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-25 15:05:42
+Status: 1 pending, 1147 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1180
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1147 data for Latency task...
+Fitting GP to 1147 data for error task...
+Fitting GP to 1147 data for Power task...
+Fitting GP to 1147 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 39 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-25 15:38:21
+Status: 1 pending, 1148 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1181
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1148 data for Latency task...
+Fitting GP to 1148 data for error task...
+Fitting GP to 1148 data for Power task...
+Fitting GP to 1148 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 48 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-25 16:09:29
+Status: 1 pending, 1149 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1182
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1149 data for Latency task...
+Fitting GP to 1149 data for error task...
+Fitting GP to 1149 data for Power task...
+Fitting GP to 1149 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 45 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-25 16:40:22
+Status: 1 pending, 1150 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1183
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1150 data for Latency task...
+Fitting GP to 1150 data for error task...
+Fitting GP to 1150 data for Power task...
+Fitting GP to 1150 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 48 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        2           
+                lp_init       int        1           
+                lp_ci         int        2           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        2           
+Current time: 2025-01-25 17:08:22
+Status: 1 pending, 1151 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1184
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1151 data for Latency task...
+Fitting GP to 1151 data for error task...
+Fitting GP to 1151 data for Power task...
+Fitting GP to 1151 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 44 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-25 17:39:31
+Status: 1 pending, 1152 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1185
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1152 data for Latency task...
+Fitting GP to 1152 data for error task...
+Fitting GP to 1152 data for Power task...
+Fitting GP to 1152 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 49 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        4           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-25 18:07:04
+Status: 1 pending, 1153 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1186
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1153 data for Latency task...
+Fitting GP to 1153 data for error task...
+Fitting GP to 1153 data for Power task...
+Fitting GP to 1153 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 49 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        1           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-25 18:33:13
+Status: 1 pending, 1154 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1187
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1154 data for Latency task...
+Fitting GP to 1154 data for error task...
+Fitting GP to 1154 data for Power task...
+Fitting GP to 1154 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 42 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-25 19:04:17
+Status: 1 pending, 1155 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1188
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1155 data for Latency task...
+Fitting GP to 1155 data for error task...
+Fitting GP to 1155 data for Power task...
+Fitting GP to 1155 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 50 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        1           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        2           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        2           
+Current time: 2025-01-25 19:32:45
+Status: 1 pending, 1156 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1189
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1156 data for Latency task...
+Fitting GP to 1156 data for error task...
+Fitting GP to 1156 data for Power task...
+Fitting GP to 1156 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 43 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-25 20:03:32
+Status: 1 pending, 1157 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1190
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1157 data for Latency task...
+Fitting GP to 1157 data for error task...
+Fitting GP to 1157 data for Power task...
+Fitting GP to 1157 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 46 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-25 20:31:07
+Status: 1 pending, 1158 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1191
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1158 data for Latency task...
+Fitting GP to 1158 data for error task...
+Fitting GP to 1158 data for Power task...
+Fitting GP to 1158 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 49 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        2           
+Current time: 2025-01-25 21:00:03
+Status: 1 pending, 1159 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1192
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1159 data for Latency task...
+Fitting GP to 1159 data for error task...
+Fitting GP to 1159 data for Power task...
+Fitting GP to 1159 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 47 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        2           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-25 21:28:11
+Status: 1 pending, 1160 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1193
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1160 data for Latency task...
+Fitting GP to 1160 data for error task...
+Fitting GP to 1160 data for Power task...
+Fitting GP to 1160 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 50 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-25 22:01:55
+Status: 1 pending, 1161 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1194
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1161 data for Latency task...
+Fitting GP to 1161 data for error task...
+Fitting GP to 1161 data for Power task...
+Fitting GP to 1161 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 48 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        1           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-25 22:30:11
+Status: 1 pending, 1162 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1195
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1162 data for Latency task...
+Fitting GP to 1162 data for error task...
+Fitting GP to 1162 data for Power task...
+Fitting GP to 1162 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 42 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        1           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-25 22:58:42
+Status: 1 pending, 1163 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1196
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1163 data for Latency task...
+Fitting GP to 1163 data for error task...
+Fitting GP to 1163 data for Power task...
+Fitting GP to 1163 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 49 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-25 23:27:24
+Status: 1 pending, 1164 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1197
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1164 data for Latency task...
+Fitting GP to 1164 data for error task...
+Fitting GP to 1164 data for Power task...
+Fitting GP to 1164 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 43 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-25 23:55:19
+Status: 1 pending, 1165 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1198
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1165 data for Latency task...
+Fitting GP to 1165 data for error task...
+Fitting GP to 1165 data for Power task...
+Fitting GP to 1165 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 44 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-26 00:25:01
+Status: 1 pending, 1166 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1199
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1166 data for Latency task...
+Fitting GP to 1166 data for error task...
+Fitting GP to 1166 data for Power task...
+Fitting GP to 1166 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 47 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        2           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        2           
+Current time: 2025-01-26 00:53:46
+Status: 1 pending, 1167 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1200
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1167 data for Latency task...
+Fitting GP to 1167 data for error task...
+Fitting GP to 1167 data for Power task...
+Fitting GP to 1167 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 50 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        1           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        2           
+Current time: 2025-01-26 01:26:38
+Status: 1 pending, 1168 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1201
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1168 data for Latency task...
+Fitting GP to 1168 data for error task...
+Fitting GP to 1168 data for Power task...
+Fitting GP to 1168 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 50 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        1           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-26 01:58:46
+Status: 1 pending, 1169 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1202
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1169 data for Latency task...
+Fitting GP to 1169 data for error task...
+Fitting GP to 1169 data for Power task...
+Fitting GP to 1169 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 45 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        4           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-26 02:29:41
+Status: 1 pending, 1170 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1203
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1170 data for Latency task...
+Fitting GP to 1170 data for error task...
+Fitting GP to 1170 data for Power task...
+Fitting GP to 1170 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 48 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        2           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        2           
+Current time: 2025-01-26 02:57:13
+Status: 1 pending, 1171 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1204
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1171 data for Latency task...
+Fitting GP to 1171 data for error task...
+Fitting GP to 1171 data for Power task...
+Fitting GP to 1171 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 50 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        2           
+Current time: 2025-01-26 03:25:04
+Status: 1 pending, 1172 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1205
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1172 data for Latency task...
+Fitting GP to 1172 data for error task...
+Fitting GP to 1172 data for Power task...
+Fitting GP to 1172 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 48 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        1           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        2           
+                lp_q          int        3           
+Current time: 2025-01-26 03:50:34
+Status: 1 pending, 1173 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1206
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1173 data for Latency task...
+Fitting GP to 1173 data for error task...
+Fitting GP to 1173 data for Power task...
+Fitting GP to 1173 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 48 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
+Optimizing PESMC with L-BFGS (numerically estimating gradients)
+
+Suggestion: task(s) Latency,error,Power,Area at location
+                NAME          TYPE       VALUE
+                ----          ----       -----
+                FREQ          int        5           
+                OUTCH         int        1           
+                lp_init       int        2           
+                lp_ci         int        3           
+                lp_k_handw    int        4           
+                lp_co         int        2           
+                lp_wb         int        1           
+                lp_q          int        3           
+Current time: 2025-01-26 04:22:24
+Status: 1 pending, 1174 complete.
+ID(s) of pending job(s) for Latency, error, Power, Area: 1207
+** Failed jobs(s) for Latency, error, Power, Area: 1, 10, 13, 14, 15, 19, 20, 25, 40, 304, 310, 340, 372, 395, 409, 423, 439, 441, 446, 462, 464, 474, 477, 488, 528, 556, 606, 617, 673, 692, 787, 1173
+
+Fitting GP to 1174 data for Latency task...
+Fitting GP to 1174 data for error task...
+Fitting GP to 1174 data for Power task...
+Fitting GP to 1174 data for Area task...
+
+Solving Multi-objective global optimization of posterior means with constraints!
+
+Constrained Multi-objective Global Optimization finished. 				Size of the pareto set: 48 opt.
+
+
+Getting suggestion for Latency, error, Power, Area...
+
+Computing PESMC for Latency, error, Power, Area.
+This might take a while...
