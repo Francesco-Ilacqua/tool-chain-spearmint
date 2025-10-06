@@ -22,7 +22,7 @@ def generic_acc_run(acc_name):
         plot_pareto_advancement(show=False)
         plot_2d_pareto(show_plot=False)
         plot_tex.slave(df=give_df())
-        plot_3d_pareto(show=False)
+        plot_3d_pareto(show=False, with_video=True)
         save_df_data(file_name=f"data/{acc_name}_out.csv")
 
     # performs main run
@@ -41,6 +41,6 @@ def generic_acc_run(acc_name):
     copy_tex_files(f"_final_{acc_name}", "tex")
     
 
-generic_acc_run("fc")
+# generic_acc_run("fc")
 generic_acc_run("conv")
 print(f"--- {time.time() - start_time:.2f} seconds ---")

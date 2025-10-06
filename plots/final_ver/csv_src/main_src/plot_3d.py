@@ -1,8 +1,15 @@
 import numpy as np
 import matplotlib.pyplot as plt
 
+from .plot_3d_animation import animate_3d_with_flags
 
-def plot_3d_with_flags(df, colA, colL, colP, flag, zoom_on_pareto=True):
+
+def plot_3d_with_flags(df, colA, colL, colP, flag, zoom_on_pareto=True, with_video=False, save_path=False):
+    # input()
+    if with_video and (save_path != False):
+        animate_3d_with_flags(df, colA, colL, colP, flag, zoom_on_pareto, save_path=save_path)
+
+
     fig = plt.figure(figsize=(10, 6))
     ax = fig.add_subplot(111, projection='3d')
 

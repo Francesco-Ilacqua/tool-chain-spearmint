@@ -7,12 +7,14 @@ here are generated pareto sets and exported set points for plots and animations
 import pandas as pd
 import shutil
 import os
+import numpy as np
 # function modules
 from .main_src.data_downloader import download_data
 from .main_src.df_pareto_cols import pareto_2d, pareto_3d
 from .main_src.plot_3d import plot_3d_with_flags
 from .main_src.plot_iteration_step import plot_pareto_number
 from .main_src.plot_2d import plot_external_conditional
+from .main_src.plot_2d_animation import animate_pareto_stepwise
 from .csv_dropped import detect_duplicates, plot_error_progression
 
 acc_name=""
@@ -138,6 +140,7 @@ def plot_2d_pareto(show_plot=False ):
         os.makedirs(output_folder_plot)
     col_color="iteration"
     flag_zoom_list = [ "all", "pareto_APL", "pareto" ]
+    video = True
     
     for log in [ True ]:
         for flag_zoom in flag_zoom_list:
@@ -145,10 +148,35 @@ def plot_2d_pareto(show_plot=False ):
             plot_external_conditional(df, col_name_1="Area", col_name_2=latency_col_name, col_name_3="Power", col_flag=LA_col_name, col_color=col_color, zoom_on_pareto=flag_zoom, show_plot=show_plot, save_path=output_folder_plot, loglog=log, latency_col_name=latency_col_name, ALP_col_name=ALP_col_name)
             plot_external_conditional(df, col_name_1='Area', col_name_2='Power', col_name_3=latency_col_name, col_flag=PA_col_name, col_color=col_color, zoom_on_pareto=flag_zoom, show_plot=show_plot, save_path=output_folder_plot, loglog=log, latency_col_name=latency_col_name, ALP_col_name=ALP_col_name)
 
+    if video:
+        # whitelist_cols = ["Power", "Area", latency_col_name, LP_col_name, LA_col_name, PA_col_name, ALP_col_name]
+        # df_clean = df[whitelist_cols].copy()
+        # df_clean = df_clean.dropna()
+        # df_clean = df_clean[
+        #     df_clean["Power"].apply(lambda x: isinstance(x, (int, float))) &
+        #     df_clean["Area"].apply(lambda x: isinstance(x, (int, float))) &
+        #     df_clean[latency_col_name].apply(lambda x: isinstance(x, (int, float))) &
+        #     df_clean[LP_col_name].apply(lambda x: isinstance(x, (bool, np.bool_))) &
+        #     df_clean[LA_col_name].apply(lambda x: isinstance(x, (bool, np.bool_))) &
+        #     df_clean[PA_col_name].apply(lambda x: isinstance(x, (bool, np.bool_))) &
+        #     df_clean[ALP_col_name].apply(lambda x: isinstance(x, (bool, np.bool_)))
+        # 
+        # print(f"📊 Righe valide rimaste: {len(df_clean)} / {len(df)}")
+        # print("stop1")
+        #exit()
+        # for col in df.columns:
+        #     print(col)
+        # input()
+        animate_pareto_stepwise(df, col_name_1="Power", col_name_2=latency_col_name,  col_flag=LP_col_name, ALP_col_name=ALP_col_name, outdir="frames2d_PL", video_name="./plots/2d_LP.mp4", fps=60, hold_secs=2)
+        animate_pareto_stepwise(df, col_name_1="Area", col_name_2=latency_col_name,   col_flag=LA_col_name, ALP_col_name=ALP_col_name, outdir="frames2d_LA", video_name="./plots/2d_LA.mp4", fps=60, hold_secs=2)
+        animate_pareto_stepwise(df, col_name_1='Area', col_name_2='Power',            col_flag=PA_col_name, ALP_col_name=ALP_col_name, outdir="frames2d_AP", video_name="./plots/2d_AP.mp4", fps=60, hold_secs=2)
+        #animate_pareto_stepwise(df_real, col_name_1="Power", col_name_2="Latency", col_flag="pareto_Latency_Power", ALP_col_name="pareto_A_P_L", outdir="frames2d_real", video_name="real.mp4", fps=60, hold_secs=2)
 
-def plot_3d_pareto(show=False):
+
+def plot_3d_pareto(show=False, with_video=False):
     if show:
-        plot_3d_with_flags(df, 'Area', latency_col_name, 'Power', ALP_col_name)
+        save_path_my= "./plots/animation.mp4"
+        plot_3d_with_flags(df, 'Area', latency_col_name, 'Power', ALP_col_name, with_video=with_video, save_path=save_path_my)
 
 
 def save_df_data(file_name=f'{output_folder_data}/df_output.csv'):
